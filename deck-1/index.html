@@ -24,7 +24,7 @@
       <div class="ts-meta">
         <div><span>Presented by</span>Muhammad Amir Azib bin Masri<br>2025101653</div>
         <div><span>Supervisor</span>Dr Nor Shahida binti Mohamad Yusop</div>
-        <div><span>Course · Period</span><em class="ph">[ISI: Kod kursus]</em><br>March 2026 – July 2026</div>
+        <div><span>Period</span>March 2026 – July 2026</div>
       </div>
       <footer class="slide-foot"></footer>
     </div>
@@ -42,7 +42,7 @@
         <li>Literature Review &amp; Existing Systems</li>
         <li>Methodology (RAD)</li>
         <li>Proposed System: Tech Stack &amp; Features</li>
-        <li>Database, UI &amp; Testing</li>
+        <li>Requirements, Design &amp; Testing</li>
         <li>Conclusion</li>
       </ol>
     </div>
@@ -289,42 +289,47 @@
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 11 · Database -->
+  <!-- 11 · Requirements -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · User Design</span></div>
-    <h2 class="slide-title">Database Design</h2>
-    <div class="slide-body cols">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Phase 2</span></div>
+    <h2 class="slide-title">Requirement Gathering &amp; Modelling</h2>
+    <div class="slide-body cols-wide">
       <ul class="points">
-        <li><b>Conceptual model</b> <small>Based on the domain class diagram</small></li>
-        <li><b>Logical model</b> <small>Adds columns and data types for each table</small></li>
-        <li><b>Physical model</b> <small>Tables created in Supabase (PostgreSQL)</small></li>
-        <li>Main tables: <em class="ph">[ISI: Senarai table utama]</em></li>
+        <li>Face-to-face, semi-structured interview with Puan Wan Norfaktiah bt Abdullah (IT Executive, RAC), recorded with permission.</li>
+        <li>Operational document collected: <i>Borang Pinjaman Barangan IT</i>.</li>
+        <li><b>User-goal technique</b> used to identify users, key data attributes and use cases.</li>
+        <li>Requirements modelled in UML using draw.io.</li>
       </ul>
-      <div class="figure-ph" role="img" aria-label="Placeholder for ERD diagram">
-        <div>[ISI: Gambar ERD<br>assets/img/erd.png]</div>
+      <div class="panel tint">
+        <h4>Deliverables</h4>
+        <ul class="points">
+          <li>Activity diagram <small>Proposed reservation flow</small></li>
+          <li>Use case diagram <small>User types and system functions</small></li>
+          <li>Domain class diagram <small>Key data entities and relationships</small></li>
+          <li>Software Requirements Specification (SRS)</li>
+        </ul>
       </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 12 · UI screenshots -->
+  <!-- 12 · Database -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Prototype</span></div>
-    <h2 class="slide-title">User Interface</h2>
-    <div class="slide-body">
-      <div class="shots">
-        <figure>
-          <div class="figure-ph" role="img" aria-label="Placeholder for screenshot 1">[ISI: Screenshot 1]</div>
-          <figcaption><em class="ph">[ISI: Nama skrin]</em></figcaption>
-        </figure>
-        <figure>
-          <div class="figure-ph" role="img" aria-label="Placeholder for screenshot 2">[ISI: Screenshot 2]</div>
-          <figcaption><em class="ph">[ISI: Nama skrin]</em></figcaption>
-        </figure>
-        <figure>
-          <div class="figure-ph" role="img" aria-label="Placeholder for screenshot 3">[ISI: Screenshot 3]</div>
-          <figcaption><em class="ph">[ISI: Nama skrin]</em></figcaption>
-        </figure>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Phase 3 User Design</span></div>
+    <h2 class="slide-title">Database &amp; Class Design</h2>
+    <div class="slide-body cols">
+      <ul class="points">
+        <li><b>Conceptual model</b> <small>Built from the domain class diagram</small></li>
+        <li><b>Logical model</b> <small>Adds columns and data types for each table</small></li>
+        <li><b>Physical model</b> <small>Tables created in Supabase (PostgreSQL), shown from the dashboard</small></li>
+        <li><b>Design class diagram</b> <small>Adds methods and attribute data types to catch design problems before coding</small></li>
+      </ul>
+      <div class="stack" aria-label="From domain class diagram to physical database">
+        <div class="layer"><b>Domain class diagram</b><span>Phase 2</span></div>
+        <div class="layer dark"><b>Conceptual model</b><span>Entities</span></div>
+        <div class="layer dark"><b>Logical model</b><span>Columns · data types</span></div>
+        <div class="layer dark"><b>Physical model</b><span>Supabase · PostgreSQL</span></div>
+        <div class="layer warm"><b>Design class diagram</b><span>Guides the prototype</span></div>
       </div>
     </div>
     <footer class="slide-foot"></footer>
@@ -333,17 +338,24 @@
   <!-- 13 · Testing -->
   <section class="slide">
     <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Prototype Testing</span></div>
-    <h2 class="slide-title">Testing Approach</h2>
+    <h2 class="slide-title">Prototype Testing &amp; Refinement</h2>
     <div class="slide-body cols">
       <ul class="points">
-        <li>Live demonstration of the functional prototype with Puan Wan Norfaktiah bt Abdullah (IT Executive) at the RAC office.</li>
+        <li>Live demonstration of the functional prototype with Puan Wan Norfaktiah bt Abdullah at the RAC office.</li>
         <li>Stakeholder walked through every use case with hands-on use.</li>
         <li>Google Form feedback per use case: one close-ended and one open-ended question.</li>
-        <li>Feedback reviewed after each round and acted on in the next iteration until all use cases are accepted.</li>
+        <li>Repeated for every User Design iteration until all use cases are accepted.</li>
       </ul>
-      <div class="panel warm">
-        <h4>Results</h4>
-        <p><em class="ph">[ISI: Apa yang dah test dan keputusannya]</em></p>
+      <div>
+        <div class="panel warm">
+          <h4>Acted on in the next iteration</h4>
+          <ul class="points"><li>Function enhancement</li><li>Routing</li></ul>
+        </div>
+        <div class="panel tint">
+          <h4>No action needed</h4>
+          <ul class="points"><li>Satisfied</li></ul>
+        </div>
+        <p class="note">All feedback is recorded in the design document.</p>
       </div>
     </div>
     <footer class="slide-foot"></footer>
@@ -376,7 +388,7 @@
     <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Q &amp; A</span></div>
     <p class="big">Thank You</p>
     <p class="ts-sub" style="font-size:24px;margin:0 0 6px">Questions &amp; feedback are welcome.</p>
-    <p class="muted" style="font-size:20px;margin:0">Muhammad Amir Azib bin Masri · 2025101653 · <em class="ph">[ISI: Email]</em></p>
+    <p class="muted" style="font-size:20px;margin:0">Muhammad Amir Azib bin Masri · 2025101653</p>
     <footer class="slide-foot"></footer>
   </section>
 

@@ -30,16 +30,6 @@ a { color: inherit; }
 img { max-width: 100%; display: block; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-/* Placeholder marker: anything still to be filled in by the student */
-.ph {
-  background: var(--accent-soft);
-  border: 1px dashed var(--accent);
-  border-radius: 4px;
-  padding: 0 .3em;
-  color: #7a4a06;
-  font-style: normal;
-}
-
 /* ==========================================================================
    HUB
    ========================================================================== */
@@ -226,6 +216,7 @@ ol.points > li::before {
 .panel.tint { background: var(--navy-soft); border-color: transparent; }
 .panel.warm { background: var(--accent-soft); border-color: transparent; }
 .panel + .panel { margin-top: 16px; }
+.cols > .panel + .panel, .cols-wide > .panel + .panel { margin-top: 0; }
 .panel h4 { margin: 0 0 10px; font-size: 17px; }
 .panel p { margin: 0; font-size: 17px; color: var(--ink-soft); }
 .panel ul.points > li { font-size: 17px; margin-bottom: 8px; }
@@ -312,16 +303,12 @@ ol.points > li::before {
 .feature h4 { margin: 0 0 6px; font-size: 17px; line-height: 1.3; }
 .feature p { margin: 0; font-size: 14px; color: var(--ink-soft); line-height: 1.45; }
 
-/* Figure placeholder */
-.figure-ph {
-  border: 1.5px dashed var(--accent); border-radius: var(--radius); background: var(--accent-soft);
-  display: grid; place-items: center; text-align: center; color: #7a4a06; font-size: 16px;
-  padding: 24px; min-height: 260px;
-}
-.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.shots .figure-ph { min-height: 200px; }
-.shots figcaption { font-size: 14px; color: var(--ink-soft); margin-top: 8px; }
-.shots figure { margin: 0; }
+/* Big number callout */
+.stat { font-family: var(--font-head); font-size: 76px; font-weight: 600; color: var(--accent); line-height: 1; margin: 0 0 10px; }
+.tbl.compact { font-size: 14px; }
+.tbl.compact th, .tbl.compact td { padding: 8px 12px; }
+.problem.limit { gap: 8px; }
+.problem .lim { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); font-size: 14px; }
 
 /* ==========================================================================
    Phone: slides become a normal scrolling page, one slide at a time
@@ -335,7 +322,7 @@ ol.points > li::before {
   .stage .slide-body { font-size: 17px; }
   .stage .slide-body.cols, .stage .slide-body.cols-wide,
   .stage .problems, .stage .phases, .stage .features, .stage .agenda,
-  .stage .shots, .stage .lanes, .stage .ts-meta { grid-template-columns: 1fr; gap: 16px; }
+  .stage .lanes, .stage .ts-meta { grid-template-columns: 1fr; gap: 16px; }
   .stage .title-slide .ts-main { padding: 32px 20px 0; }
   .stage .title-slide h1 { font-size: 30px; }
   .stage .title-slide .ts-sub { font-size: 17px; }
@@ -361,7 +348,6 @@ ol.points > li::before {
     position: relative; display: flex; opacity: 1; visibility: visible; transition: none;
     width: 1280px; height: 720px; break-after: page; page-break-after: always;
   }
-  .ph, .figure-ph { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 

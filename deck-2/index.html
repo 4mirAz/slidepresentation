@@ -3,15 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deck 2 · Shared Resource Reservation System</title>
+  <title>Deck 2 · Literature Review &amp; Methodology · Shared Resource Reservation System</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="deck-page">
-<!-- Deck 2: all content is still to be provided. Replace every [ISI: ...] placeholder. -->
-<main class="deck" data-deck-name="Deck 2" data-short-title="Shared Resource Reservation System · RAC" data-back="../index.html">
+<main class="deck" data-deck-name="Deck 2 · Literature Review &amp; Methodology" data-short-title="Shared Resource Reservation System · RAC" data-back="../index.html">
 <div class="viewport">
 <div class="stage">
 
@@ -19,13 +18,13 @@
   <section class="slide title-slide">
     <div class="ts-band"></div>
     <div class="ts-main">
-      <p class="ts-eyebrow">Final Year Project · <em class="ph">[ISI: Tajuk Deck 2]</em></p>
+      <p class="ts-eyebrow">Final Year Project · Literature Review &amp; Methodology</p>
       <h1>Development Shared Resource Reservation System for Railways Assets Corporation</h1>
       <p class="ts-sub">Bachelor of Information Systems (Hons.) Information Systems Engineering<br>Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA</p>
       <div class="ts-meta">
         <div><span>Presented by</span>Muhammad Amir Azib bin Masri<br>2025101653</div>
         <div><span>Supervisor</span>Dr Nor Shahida binti Mohamad Yusop</div>
-        <div><span>Course · Date</span><em class="ph">[ISI: Kod kursus]</em><br><em class="ph">[ISI: Tarikh]</em></div>
+        <div><span>Period</span>March 2026 – July 2026</div>
       </div>
       <footer class="slide-foot"></footer>
     </div>
@@ -37,181 +36,327 @@
     <h2 class="slide-title">Agenda</h2>
     <div class="slide-body">
       <ol class="agenda">
-        <li><em class="ph">[ISI: Agenda 1]</em></li>
-        <li><em class="ph">[ISI: Agenda 2]</em></li>
-        <li><em class="ph">[ISI: Agenda 3]</em></li>
-        <li><em class="ph">[ISI: Agenda 4]</em></li>
-        <li><em class="ph">[ISI: Agenda 5]</em></li>
-        <li><em class="ph">[ISI: Agenda 6]</em></li>
+        <li>Digitalization Context</li>
+        <li>Resource Sharing &amp; Reservation Systems</li>
+        <li>Web-Based Systems &amp; Reporting</li>
+        <li>Existing Systems &amp; Adopted Features</li>
+        <li>Methodology Comparison &amp; Selection</li>
+        <li>RAD Phases in Detail</li>
       </ol>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 3 -->
+  <!-- 3 · Context -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 3]</em></h2>
-    <div class="slide-body">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2 · Overview</span></div>
+    <h2 class="slide-title">Digitalization Context</h2>
+    <div class="slide-body cols-wide">
       <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
+        <li>Under MyDIGITAL, the government set a target of end-to-end online service delivery by 2025 <small>Economic Planning Unit, 2021</small></li>
+        <li>Government agencies, including RAC, must move from manual workflows to a centralized digital environment.</li>
+        <li>Managing shared resources such as meeting rooms and IT equipment remains a challenge because of evolving work patterns and inter-departmental coordination <small>Latifah &amp; Ramelan, 2022</small></li>
       </ul>
+      <div class="panel tint">
+        <p class="stat">80%</p>
+        <h4>End-to-end online service delivery target</h4>
+        <p>Malaysia Digital Economy Blueprint (MyDIGITAL)</p>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 4 -->
+  <!-- 4 · Resource sharing -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 4]</em></h2>
-    <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.2 · Resource Sharing</span></div>
+    <h2 class="slide-title">Resource Sharing in Organizations</h2>
+    <div class="slide-body cols">
+      <div>
+        <p class="sub-h">Otčenášková et al., 2014</p>
+        <ul class="points">
+          <li>Organizations share facilities, equipment and technology to reach common goals.</li>
+          <li>Benefits: lower operational costs, fewer unnecessary purchases, better asset usage.</li>
+          <li>Challenges: unclear booking procedures, communication barriers between departments, poor schedule coordination.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="panel warm">
+          <h4>At RAC today</h4>
+          <ul class="points">
+            <li>Uncoordinated manual reservation model</li>
+            <li>Separate channels: paper forms, physical logbooks, messaging apps</li>
+            <li>Meeting rooms frequently double-booked</li>
+          </ul>
+        </div>
+        <div class="panel tint">
+          <h4>Proposed direction</h4>
+          <p>A unified platform that automates requests, enforces standard usage policies and gives real-time visibility across departments.</p>
+        </div>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 5 -->
+  <!-- 5 · RMS -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 5]</em></h2>
-    <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.3 · Reservation Management System</span></div>
+    <h2 class="slide-title">Reservation Management System (RMS)</h2>
+    <div class="slide-body cols">
+      <div>
+        <p class="sub-h">Adams, 2023</p>
+        <ul class="points">
+          <li>A search database for users <i>and</i> a management tool for administrators.</li>
+          <li>Moving to a web-based system saves time, improves service quality and reduces paper use.</li>
+          <li>A single centralized database minimizes duplication and reflects updates immediately.</li>
+          <li>Status updates and confirmations improve communication between staff and management.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="panel tint">
+          <h4>Staff</h4>
+          <p>Browse assets, select timeslots, submit requests and cancel bookings when plans change.</p>
+        </div>
+        <div class="panel tint">
+          <h4>Administrators</h4>
+          <p>Review incoming requests, manage asset availability and oversee overall usage.</p>
+        </div>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 6 -->
+  <!-- 6 · RMS features -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 6]</em></h2>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.3 · Table 2.1</span></div>
+    <h2 class="slide-title">Common RMS Features</h2>
     <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+      <div class="problems">
+        <div class="problem">
+          <span class="pn">01</span>
+          <h4>Resource Management</h4>
+          <p>Flexible definition of resource properties, structures and quantities, including data for specific assets such as equipment numbers, current location and placement.</p>
+        </div>
+        <div class="problem">
+          <span class="pn">02</span>
+          <h4>User Management</h4>
+          <p>Managing individual users or sets of users, handling registration and personal information.</p>
+        </div>
+        <div class="problem">
+          <span class="pn">03</span>
+          <h4>Reservation &amp; Workflow</h4>
+          <p>Executes the booking process, manages order information, processes refunds and supports configurable booking workflows.</p>
+        </div>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 7 -->
+  <!-- 7 · Web-based systems -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 7]</em></h2>
-    <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.4 · Web-Based Reservation Systems</span></div>
+    <h2 class="slide-title">Two Key Technical Components</h2>
+    <div class="slide-body cols">
+      <div class="panel tint">
+        <p class="sub-h">Murin et al., 2021</p>
+        <h4>Centralized database architecture</h4>
+        <ul class="points">
+          <li>Everyone accesses the exact same version of the schedule</li>
+          <li>Updates reflect across the whole organization</li>
+          <li>Fewer redundant records and storage errors</li>
+          <li>Booking history easier to manage and retrieve</li>
+        </ul>
+      </div>
+      <div class="panel warm">
+        <p class="sub-h">Conti et al., 2019</p>
+        <h4>Real-time availability checking</h4>
+        <ul class="points">
+          <li>Timeslot verified against the database before confirmation</li>
+          <li>User alerted immediately if the slot is taken</li>
+          <li>Prevents duplicate bookings and schedule collisions</li>
+          <li>Fair booking process for all employees</li>
+        </ul>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 8 -->
+  <!-- 8 · Reporting -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 8]</em></h2>
-    <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.5 · Reporting &amp; Data Visualization</span></div>
+    <h2 class="slide-title">Interactive Reporting</h2>
+    <div class="slide-body cols">
+      <div>
+        <p class="sub-h">Historical data analysis · Latifah &amp; Ramelan, 2022</p>
+        <ul class="points">
+          <li>Shows which assets are frequently requested and which are underutilized.</li>
+          <li>Reveals trends such as peak hours for meeting rooms and high-demand days for IT equipment.</li>
+          <li>Supports allocation, maintenance scheduling and budget planning.</li>
+        </ul>
+      </div>
+      <div>
+        <p class="sub-h">Management reports · Zakarija et al., 2025</p>
+        <ul class="points">
+          <li>Automated graphical reports replace manual calculation from paper logs.</li>
+          <li>Saves administrative time and reduces human error.</li>
+          <li>Admin dashboard compiles bookings into daily and monthly asset usage charts.</li>
+        </ul>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 9 -->
+  <!-- 9 · Existing systems -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 9]</em></h2>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.6 · Existing Similar Applications</span></div>
+    <h2 class="slide-title">Review of Existing Systems</h2>
     <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+      <div class="problems">
+        <div class="problem limit">
+          <h4>Scheduling &amp; Room Mapping App</h4>
+          <p class="muted" style="font-size:13px">Muttaqien et al., 2024</p>
+          <p>Web system for practical-session rooms in higher education, built with Next.js and TypeScript. Uses a genetic algorithm that weighs room availability, shift time and equipment requirements.</p>
+          <p class="lim"><b>Focus:</b> one resource type (rooms) in education.</p>
+        </div>
+        <div class="problem limit">
+          <h4>WORQ</h4>
+          <p class="muted" style="font-size:13px">WORQ, 2024</p>
+          <p>Coworking space platform with real-time availability, interactive calendar, room status tracking, automated confirmations and multi-level access control.</p>
+          <p class="lim"><b>Limitation:</b> built for coworking operations, not internal corporate assets.</p>
+        </div>
+        <div class="problem limit">
+          <h4>FlySpaces</h4>
+          <p class="muted" style="font-size:13px">FlySpaces, 2024</p>
+          <p>Commercial workspace marketplace across Southeast Asia (web and mobile): search by requirement, view capacity, check availability, automated booking.</p>
+          <p class="lim"><b>Limitation:</b> a public booking portal, not an internal administrative tool.</p>
+        </div>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 10 -->
+  <!-- 10 · Adopted features -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 10]</em></h2>
-    <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.7 · Analysis &amp; Findings</span></div>
+    <h2 class="slide-title">Features Adopted for RAC</h2>
+    <div class="slide-body cols-wide">
+      <div>
+        <ul class="points" style="columns:2;column-gap:32px">
+          <li>Register account</li>
+          <li>Login</li>
+          <li>User management</li>
+          <li>Resource management</li>
+          <li>Availability checking</li>
+          <li>Booking management</li>
+          <li>Booking cancellation</li>
+          <li>Calendar visualization</li>
+          <li>Real-time tracking</li>
+          <li>Report generation</li>
+          <li>Notifications</li>
+          <li>Admin dashboard</li>
+        </ul>
+      </div>
+      <div>
+        <div class="panel warm">
+          <h4>Not included</h4>
+          <p>Payment integration and mobile application. The focus is a web-based system for internal RAC office operations.</p>
+        </div>
+        <div class="panel tint">
+          <h4>Key finding</h4>
+          <p>Most existing systems manage one resource type. RAC's system manages meeting rooms and IT equipment in a single platform.</p>
+        </div>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 11 -->
+  <!-- 11 · Methodology comparison -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 11]</em></h2>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.8 · System Development Methodology</span></div>
+    <h2 class="slide-title">Waterfall vs Agile vs RAD</h2>
     <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+      <table class="tbl compact">
+        <thead>
+          <tr><th scope="col">Feature</th><th scope="col">Waterfall</th><th scope="col">Agile</th><th scope="col">RAD</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Core structure</th><td>Linear and sequential, five stages</td><td>Iterative and incremental, repeated cycles</td><td>High-speed incremental adaptation, short increments</td></tr>
+          <tr><th scope="row">Focus</th><td>Documentation and control, formal approvals</td><td>Individuals and interactions, continuous feedback</td><td>Prototyping and reuse of existing components</td></tr>
+          <tr><th scope="row">Timeline</th><td>Long and rigid; working product only at the end</td><td>Fast and adaptive</td><td>Extremely short (60–90 days)</td></tr>
+          <tr><th scope="row">User involvement</th><td>Restricted to the beginning and the end</td><td>Continuous and deep throughout</td><td>Interactive prototype testing in User Design</td></tr>
+          <tr><th scope="row">Main advantage</th><td>Predictable for fixed requirements, strong audit trail</td><td>High user satisfaction, low risk of total failure</td><td>Saves 21–120 days, early detection of design flaws</td></tr>
+        </tbody>
+      </table>
+      <p class="note">SDLC phases: planning, requirements, designing, development, testing, deployment, maintenance (Ali &amp; Bahrami, 2024).</p>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 12 -->
+  <!-- 12 · Why RAD -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 12]</em></h2>
-    <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2.8.5 · Selected Methodology</span></div>
+    <h2 class="slide-title">Why RAD Was Selected</h2>
+    <div class="slide-body cols-wide">
+      <ol class="points">
+        <li><b>Time efficiency</b> <small>Saves 21–120 days; a 60–90 day cycle fits the academic timeline</small></li>
+        <li><b>Right project size</b> <small>Effective for small to medium information systems without high technical risk</small></li>
+        <li><b>Interactive prototyping</b> <small>Users test early and give direct feedback, so issues like double booking are solved accurately</small></li>
+        <li><b>Component reuse</b> <small>Standard functions need not be built from scratch</small></li>
+      </ol>
+      <div class="panel tint">
+        <p class="stat">21–120</p>
+        <h4>Days of development time saved</h4>
+        <p>Depending on project scale (Fauzi et al., 2023)</p>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 13 -->
+  <!-- 13 · Phase 1 & 2 -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 13]</em></h2>
-    <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Phases 1–2</span></div>
+    <h2 class="slide-title">Planning &amp; Requirements</h2>
+    <div class="slide-body cols">
+      <div class="panel tint">
+        <p class="sub-h">Phase 1 · Initial Planning</p>
+        <ul class="points">
+          <li>Informal interview with the RAC IT Executive; no online survey, as direct input from the IT Executive was sufficient</li>
+          <li>Literature review via Google Scholar and IEEE Xplore</li>
+          <li>RAD chosen after comparing Waterfall, Agile and RAD</li>
+        </ul>
+      </div>
+      <div class="panel tint">
+        <p class="sub-h">Phase 2 · Requirement Gathering</p>
+        <ul class="points">
+          <li>Appointment and semi-structured questions prepared: current process, challenges, existing records</li>
+          <li>Interview recorded with permission; <i>Borang Pinjaman Barangan IT</i> collected</li>
+          <li>User-goal analysis, UML modelling in draw.io, SRS document</li>
+        </ul>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 14 -->
+  <!-- 14 · Phase 3 & 4 -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker"><em class="ph">[ISI: Bahagian]</em></span></div>
-    <h2 class="slide-title"><em class="ph">[ISI: Tajuk slide 14]</em></h2>
-    <div class="slide-body">
-      <ul class="points">
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-        <li><em class="ph">[ISI: Point]</em></li>
-      </ul>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Phases 3–4</span></div>
+    <h2 class="slide-title">User Design &amp; Construction</h2>
+    <div class="slide-body cols">
+      <div class="panel warm">
+        <p class="sub-h">Phase 3 · User Design (Iteration 1 … N)</p>
+        <ul class="points">
+          <li>Supabase project and tables set up through dashboard and SQL migrations; Next.js + TypeScript project linked to Vercel</li>
+          <li>Iteration 1 covers all SRS requirements, including reporting, availability tracking and admin dashboard</li>
+          <li>Build, test with stakeholder, refine until accepted</li>
+        </ul>
+      </div>
+      <div class="panel tint">
+        <p class="sub-h">Phase 4 · Construction</p>
+        <ul class="points">
+          <li>Full development based on the approved prototype and design class diagram</li>
+          <li>Real-time availability checking, interactive calendar, reporting from historical data, admin dashboard</li>
+          <li>Deliverables: deployment-ready system and user manual</li>
+        </ul>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
@@ -220,7 +365,8 @@
   <section class="slide closing">
     <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Q &amp; A</span></div>
     <p class="big">Thank You</p>
-    <p class="muted" style="font-size:20px;margin:0">Muhammad Amir Azib bin Masri · 2025101653 · <em class="ph">[ISI: Email]</em></p>
+    <p class="ts-sub" style="font-size:24px;margin:0 0 6px">Questions &amp; feedback are welcome.</p>
+    <p class="muted" style="font-size:20px;margin:0">Muhammad Amir Azib bin Masri · 2025101653</p>
     <footer class="slide-foot"></footer>
   </section>
 
