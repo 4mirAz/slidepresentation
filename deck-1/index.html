@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deck 1 · Proposal Presentation · Shared Resource Reservation System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="deck-page">
+<main class="deck" data-deck-name="Deck 1 · Proposal Presentation" data-short-title="Shared Resource Reservation System · RAC" data-back="../index.html">
+<div class="viewport">
+<div class="stage">
+
+  <!-- 1 · Title -->
+  <section class="slide title-slide">
+    <div class="ts-band"></div>
+    <div class="ts-main">
+      <p class="ts-eyebrow">Final Year Project · Proposal Presentation</p>
+      <h1>Development Shared Resource Reservation System for Railways Assets Corporation</h1>
+      <p class="ts-sub">Bachelor of Information Systems (Hons.) Information Systems Engineering<br>Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA</p>
+      <div class="ts-meta">
+        <div><span>Presented by</span>Muhammad Amir Azib bin Masri<br>2025101653</div>
+        <div><span>Supervisor</span>Dr Nor Shahida binti Mohamad Yusop</div>
+        <div><span>Course · Period</span><em class="ph">[ISI: Kod kursus]</em><br>March 2026 – July 2026</div>
+      </div>
+      <footer class="slide-foot"></footer>
+    </div>
+  </section>
+
+  <!-- 2 · Agenda -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Outline</span></div>
+    <h2 class="slide-title">Agenda</h2>
+    <div class="slide-body">
+      <ol class="agenda">
+        <li>Introduction &amp; Background</li>
+        <li>Problem Statement</li>
+        <li>Aim, Objectives &amp; Scope</li>
+        <li>Literature Review &amp; Existing Systems</li>
+        <li>Methodology (RAD)</li>
+        <li>Proposed System: Tech Stack &amp; Features</li>
+        <li>Database, UI &amp; Testing</li>
+        <li>Conclusion</li>
+      </ol>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 3 · Background -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 1 · Introduction</span></div>
+    <h2 class="slide-title">Background of Study</h2>
+    <div class="slide-body cols-wide">
+      <ul class="points">
+        <li>RAC is a statutory organization in the transport industry managing, maintaining and storing national railway assets.</li>
+        <li>Corporate office relies on shared resources: <b>meeting rooms</b> and <b>IT equipment</b>.</li>
+        <li>Reservations are handled manually with no centralized database, through WhatsApp messages, paper forms or verbal requests.</li>
+        <li>Two separate workflows: meeting rooms via the Meeting Room Admin, IT equipment via IT personnel.</li>
+      </ul>
+      <div class="panel" aria-label="Current manual reservation process, based on Figure 1.1">
+        <p class="sub-h">Current manual process</p>
+        <div class="lanes">
+          <div class="lane">
+            <h4>Meeting room</h4>
+            <div class="step start">Staff sends request</div>
+            <div class="step">Admin checks availability</div>
+            <div class="step">Approved → fill physical form &amp; logbook</div>
+            <div class="step alt">Not available → rejected</div>
+          </div>
+          <div class="lane">
+            <h4>IT equipment</h4>
+            <div class="step start">Staff contacts IT personnel</div>
+            <div class="step">IT checks current stock</div>
+            <div class="step">In stock → fill form &amp; collect item</div>
+            <div class="step alt">Out of stock → staff notified</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 4 · Problem statement -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 1 · Problem Statement</span></div>
+    <h2 class="slide-title">Problem Statement</h2>
+    <div class="slide-body">
+      <div class="problems">
+        <div class="problem">
+          <span class="pn">01</span>
+          <h4>Overlapping reservations</h4>
+          <p>No central point to verify availability. The same meeting room or IT equipment is often booked by several people at once.</p>
+        </div>
+        <div class="problem">
+          <span class="pn">02</span>
+          <h4>Workflow split across two departments</h4>
+          <p>IT Unit handles equipment, Admin Department handles rooms. Paper forms are prone to being misplaced or scattered.</p>
+        </div>
+        <div class="problem">
+          <span class="pn">03</span>
+          <h4>No data for monitoring &amp; planning</h4>
+          <p>Without a digital database, reports and capacity tracking are difficult. Management cannot see which resources are used often or rarely.</p>
+        </div>
+      </div>
+      <p class="note">Source: direct observation and interviews during industrial training at the RAC IT unit (completed February 2026).</p>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 5 · Aim & objectives -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 1 · Aim &amp; Objectives</span></div>
+    <h2 class="slide-title">Project Aim &amp; Objectives</h2>
+    <div class="slide-body cols">
+      <div class="panel tint">
+        <h4>Aim</h4>
+        <p>To develop a centralized, web-based Shared Resource Reservation System for RAC that digitalizes manual reservation workflows for meeting rooms and IT equipment, eliminates information asymmetry, prevents scheduling conflicts and lets management track availability and utilization.</p>
+      </div>
+      <ol class="points">
+        <li>To <b>identify</b> the requirements for a Shared Resource Reservation System for Railway Assets Corporation.</li>
+        <li>To <b>design</b> a Shared Resource Reservation System for Railway Assets Corporation.</li>
+        <li>To <b>develop</b> a Shared Resource Reservation System for Railway Assets Corporation.</li>
+      </ol>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 6 · Scope -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 1 · Scope of Study</span></div>
+    <h2 class="slide-title">Scope of Study</h2>
+    <div class="slide-body cols">
+      <div>
+        <p class="sub-h">Users · internal RAC Headquarters staff</p>
+        <ul class="points">
+          <li>Regular Staff <small>Requesters</small></li>
+          <li>Meeting Room Administrators <small>Approve room bookings</small></li>
+          <li>IT Personnel <small>Manage &amp; approve IT equipment inventory</small></li>
+        </ul>
+      </div>
+      <div>
+        <div class="panel tint">
+          <h4>In scope</h4>
+          <ul class="points">
+            <li>Internal meeting room booking</li>
+            <li>Shared IT equipment borrowing</li>
+            <li>Fully web-based application</li>
+          </ul>
+        </div>
+        <div class="panel warm">
+          <h4>Out of scope</h4>
+          <ul class="points">
+            <li>Facility maintenance &amp; external logistical assets</li>
+            <li>Payment gateway, financial transactions, billing</li>
+            <li>Dedicated mobile application</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 7 · Literature review -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2 · Literature Review</span></div>
+    <h2 class="slide-title">Existing Similar Systems</h2>
+    <div class="slide-body">
+      <table class="tbl">
+        <thead>
+          <tr><th scope="col">Criteria</th><th scope="col">Scheduling &amp; Room Mapping App</th><th scope="col">WORQ</th><th scope="col">FlySpaces</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Platform</th><td>Web application</td><td>Web application</td><td>Web application</td></tr>
+          <tr><th scope="row">Focus</th><td>Scheduling and mapping rooms for practical sessions in higher education</td><td>Coworking space allocation, meeting room reservations, membership plans</td><td>Rental marketplace for commercial workspaces, meeting rooms, event spaces</td></tr>
+          <tr><th scope="row">Users</th><td>Admin, Lecturers, Students</td><td>Admin, Corporate Clients, Members</td><td>Admin, Space Providers, Customers</td></tr>
+        </tbody>
+      </table>
+      <div class="panel warm" style="margin-top:20px">
+        <h4>Gap addressed by this project</h4>
+        <p>Most existing systems manage a single resource type. RAC needs meeting rooms <i>and</i> IT equipment in one internal platform, with real-time availability checking and centralized booking management.</p>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 8 · Methodology -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Methodology</span></div>
+    <h2 class="slide-title">Rapid Application Development (RAD)</h2>
+    <div class="slide-body">
+      <div class="phases">
+        <div class="phase">
+          <span class="pnum">Phase 1</span>
+          <h4>Initial Planning</h4>
+          <ul><li>Informal interview at RAC</li><li>Literature review</li><li>Choose methodology</li></ul>
+          <p class="deliv">Deliverable: Project proposal</p>
+        </div>
+        <div class="phase">
+          <span class="pnum">Phase 2</span>
+          <h4>Requirement Gathering &amp; Analysis</h4>
+          <ul><li>Interview with RAC IT Executive</li><li>Collect <i>Borang Pinjaman Barangan IT</i></li><li>User-goal technique, UML modelling</li></ul>
+          <p class="deliv">Deliverable: Activity, use case &amp; domain class diagrams, SRS</p>
+        </div>
+        <div class="phase">
+          <span class="pnum">Phase 3</span>
+          <h4>User Design</h4>
+          <ul><li>Database &amp; design class diagram</li><li>Functional prototype</li><li>Test with stakeholder, refine</li></ul>
+          <span class="loop-tag">Iteration 1 … N</span>
+          <p class="deliv">Deliverable: Prototype, design document, feedback form</p>
+        </div>
+        <div class="phase">
+          <span class="pnum">Phase 4</span>
+          <h4>Construction</h4>
+          <ul><li>Develop database</li><li>Develop front-end interfaces</li><li>Develop back-end logic</li></ul>
+          <p class="deliv">Deliverable: Complete system &amp; user manual</p>
+        </div>
+      </div>
+      <p class="note">Why RAD: rapid prototyping, requirements validated by the stakeholder through a working prototype at each iteration, and suited to the limited project timeline.</p>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 9 · Tech stack -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Proposed System</span></div>
+    <h2 class="slide-title">System Architecture &amp; Tech Stack</h2>
+    <div class="slide-body cols">
+      <ul class="points">
+        <li><b>Next.js + TypeScript</b> <small>Responsive, type-safe front-end with reusable UI components</small></li>
+        <li><b>Supabase (PostgreSQL)</b> <small>Database, authentication and backend services</small></li>
+        <li><b>Vercel</b> <small>Preview and production deployment linked to the repository</small></li>
+        <li><b>draw.io</b> <small>UML diagrams (activity, use case, class)</small></li>
+        <li><b>Google Form</b> <small>Structured stakeholder feedback on the prototype</small></li>
+      </ul>
+      <div class="stack" aria-label="Layered view of the system">
+        <div class="layer"><b>Users</b><span>RAC staff via web browser</span></div>
+        <div class="layer dark"><b>Front-end</b><span>Next.js · TypeScript</span></div>
+        <div class="layer dark"><b>Backend services &amp; Auth</b><span>Supabase</span></div>
+        <div class="layer dark"><b>Database</b><span>PostgreSQL</span></div>
+        <div class="layer warm"><b>Deployment</b><span>Vercel</span></div>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 10 · Main features -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Proposed System</span></div>
+    <h2 class="slide-title">Main Features</h2>
+    <div class="slide-body">
+      <div class="features">
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div>
+          <h4>Secure authentication</h4><p>Login with role-based access for staff and administrators.</p>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+          <h4>Real-time availability</h4><p>Checks the slot before a booking is confirmed and alerts the user if it is taken.</p>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div>
+          <h4>Booking management</h4><p>Make, check and cancel bookings for rooms and IT equipment.</p>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/></svg></div>
+          <h4>Approval workflow</h4><p>Automated approval by the Meeting Room Admin or IT Personnel.</p>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></div>
+          <h4>Calendar visualization</h4><p>Interactive calendar of existing bookings and availability.</p>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 20h4"/></svg></div>
+          <h4>Notifications</h4><p>Booking confirmations and status updates.</p>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></div>
+          <h4>Report generation</h4><p>Usage and occupancy reports from historical booking data.</p>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+          <h4>Admin dashboard</h4><p>Manage resources, bookings and users in one place.</p>
+        </div>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 11 · Database -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · User Design</span></div>
+    <h2 class="slide-title">Database Design</h2>
+    <div class="slide-body cols">
+      <ul class="points">
+        <li><b>Conceptual model</b> <small>Based on the domain class diagram</small></li>
+        <li><b>Logical model</b> <small>Adds columns and data types for each table</small></li>
+        <li><b>Physical model</b> <small>Tables created in Supabase (PostgreSQL)</small></li>
+        <li>Main tables: <em class="ph">[ISI: Senarai table utama]</em></li>
+      </ul>
+      <div class="figure-ph" role="img" aria-label="Placeholder for ERD diagram">
+        <div>[ISI: Gambar ERD<br>assets/img/erd.png]</div>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 12 · UI screenshots -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Prototype</span></div>
+    <h2 class="slide-title">User Interface</h2>
+    <div class="slide-body">
+      <div class="shots">
+        <figure>
+          <div class="figure-ph" role="img" aria-label="Placeholder for screenshot 1">[ISI: Screenshot 1]</div>
+          <figcaption><em class="ph">[ISI: Nama skrin]</em></figcaption>
+        </figure>
+        <figure>
+          <div class="figure-ph" role="img" aria-label="Placeholder for screenshot 2">[ISI: Screenshot 2]</div>
+          <figcaption><em class="ph">[ISI: Nama skrin]</em></figcaption>
+        </figure>
+        <figure>
+          <div class="figure-ph" role="img" aria-label="Placeholder for screenshot 3">[ISI: Screenshot 3]</div>
+          <figcaption><em class="ph">[ISI: Nama skrin]</em></figcaption>
+        </figure>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 13 · Testing -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Prototype Testing</span></div>
+    <h2 class="slide-title">Testing Approach</h2>
+    <div class="slide-body cols">
+      <ul class="points">
+        <li>Live demonstration of the functional prototype with Puan Wan Norfaktiah bt Abdullah (IT Executive) at the RAC office.</li>
+        <li>Stakeholder walked through every use case with hands-on use.</li>
+        <li>Google Form feedback per use case: one close-ended and one open-ended question.</li>
+        <li>Feedback reviewed after each round and acted on in the next iteration until all use cases are accepted.</li>
+      </ul>
+      <div class="panel warm">
+        <h4>Results</h4>
+        <p><em class="ph">[ISI: Apa yang dah test dan keputusannya]</em></p>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 14 · Conclusion -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Summary</span></div>
+    <h2 class="slide-title">Conclusion</h2>
+    <div class="slide-body cols-wide">
+      <ul class="points">
+        <li>Manual management of meeting rooms and IT equipment at RAC causes overlapping bookings, schedule misalignment and information asymmetry.</li>
+        <li>The proposed centralized web-based system replaces informal channels with one platform for booking, approval, availability and reporting.</li>
+        <li>Developed using RAD, with the stakeholder validating a working prototype at every iteration.</li>
+      </ul>
+      <div class="panel tint">
+        <h4>Expected benefits</h4>
+        <ul class="points">
+          <li>Management: reliable data for procurement, maintenance and reallocation decisions</li>
+          <li>Staff: real-time visibility of resource availability</li>
+          <li>IT Unit &amp; Admin Department: lighter administrative burden</li>
+        </ul>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 15 · Thank you -->
+  <section class="slide closing">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Q &amp; A</span></div>
+    <p class="big">Thank You</p>
+    <p class="ts-sub" style="font-size:24px;margin:0 0 6px">Questions &amp; feedback are welcome.</p>
+    <p class="muted" style="font-size:20px;margin:0">Muhammad Amir Azib bin Masri · 2025101653 · <em class="ph">[ISI: Email]</em></p>
+    <footer class="slide-foot"></footer>
+  </section>
+
+</div>
+</div>
+</main>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
