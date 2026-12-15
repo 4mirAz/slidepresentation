@@ -100,11 +100,29 @@ img { max-width: 100%; display: block; }
 }
 .deck-card:hover .btn { background: var(--accent); }
 
+.deck-card .badge { align-self: flex-start; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--navy-soft); }
+.deck-card .badge.soon { background: var(--accent-soft); color: #7a4a06; }
+
+/* Deck 2 placeholder page */
+.soon { padding: 88px 28px 96px; }
+.soon h1 { font-family: var(--font-head); font-size: clamp(40px, 6vw, 64px); line-height: 1.05; margin: 0 0 18px; }
+.soon .lead { font-size: 18px; color: var(--ink-soft); max-width: 62ch; margin: 0 0 44px; }
+.soon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 40px; }
+.soon-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 26px; }
+.soon-card .num { font-family: var(--font-head); font-size: 26px; font-weight: 600; color: var(--accent); }
+.soon-card h2 { font-size: 18px; margin: 10px 0 8px; }
+.soon-card p { margin: 0; color: var(--ink-soft); font-size: 15px; }
+.soon .btn { text-decoration: none; }
+.soon .btn:hover { background: var(--accent); }
+.topbar a.brand { text-decoration: none; }
+
 .site-foot { border-top: 1px solid var(--line); padding: 28px 0; font-size: 13px; color: var(--ink-soft); }
 
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; gap: 36px; padding: 56px 0 48px; }
   .deck-grid { grid-template-columns: 1fr; }
+  .soon-grid { grid-template-columns: 1fr; }
+  .soon { padding-top: 56px; }
   .topbar .wrap { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; padding-top: 10px; padding-bottom: 10px; }
 }
 
@@ -307,6 +325,35 @@ ol.points > li::before {
 .feature .fi svg { width: 18px; height: 18px; stroke: var(--ink); }
 .feature h4 { margin: 0 0 6px; font-size: 17px; line-height: 1.3; }
 .feature p { margin: 0; font-size: 14px; color: var(--ink-soft); line-height: 1.45; }
+
+/* Placeholder: content still to be provided */
+.ph {
+  background: var(--accent-soft); border: 1px dashed var(--accent); border-radius: 4px;
+  padding: 0 .3em; color: #7a4a06; font-style: normal;
+}
+.figure-ph {
+  border: 1.5px dashed var(--accent); border-radius: var(--radius); background: var(--accent-soft);
+  display: grid; place-items: center; text-align: center; color: #7a4a06; font-size: 16px;
+  padding: 24px; min-height: 380px;
+}
+
+/* NEW / UPDATED highlight badge */
+.tag {
+  display: inline-block; font-family: var(--font-body); font-size: 11px; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--accent);
+  border-radius: 4px; padding: 3px 8px; line-height: 1.2; vertical-align: middle;
+}
+
+/* Methodology table (Table 3.1) */
+.tbl.method { font-size: 12.5px; }
+.tbl.method th, .tbl.method td { padding: 7px 10px; line-height: 1.35; }
+.tbl.method tbody th { width: 13%; }
+.tbl.method td:last-child { width: 17%; }
+
+/* Status checklist */
+.status { list-style: none; margin: 0; padding: 0; }
+.status li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 19px; }
+.status .st { font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--navy-soft); color: var(--ink); white-space: nowrap; }
 
 /* Big number callout */
 .stat { font-family: var(--font-head); font-size: 76px; font-weight: 600; color: var(--accent); line-height: 1; margin: 0 0 10px; }

@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deck 1 · Proposal Presentation · Shared Resource Reservation System</title>
+  <title>Deck 1 · Progress Presentation · Shared Resource Reservation System</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="deck-page">
-<main class="deck" data-deck-name="Deck 1 · Proposal Presentation" data-short-title="Shared Resource Reservation System · RAC" data-back="../index.html">
+<main class="deck" data-deck-name="Deck 1 · CSP650 Progress Presentation" data-short-title="Shared Resource Reservation System · RAC" data-back="../index.html">
 <div class="viewport">
 <div class="stage">
 
-  <!-- 1 · Title -->
+  <!-- 1 · Title & supervisor -->
   <section class="slide title-slide">
     <div class="ts-band"></div>
     <div class="ts-main">
       <img class="ts-photo" src="../assets/img/profile.png" alt="Photo of Muhammad Amir Azib bin Masri" width="180" height="180">
-      <p class="ts-eyebrow">Final Year Project · Proposal Presentation</p>
+      <p class="ts-eyebrow">CSP650 · Project Progress Presentation</p>
       <h1>Development Shared Resource Reservation System for Railways Assets Corporation</h1>
       <p class="ts-sub">Bachelor of Information Systems (Hons.) Information Systems Engineering<br>Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA</p>
       <div class="ts-meta">
@@ -31,28 +31,9 @@
     </div>
   </section>
 
-  <!-- 2 · Agenda -->
+  <!-- 2 · Background -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Outline</span></div>
-    <h2 class="slide-title">Agenda</h2>
-    <div class="slide-body">
-      <ol class="agenda">
-        <li>Introduction &amp; Background</li>
-        <li>Problem Statement</li>
-        <li>Aim, Objectives &amp; Scope</li>
-        <li>Literature Review &amp; Existing Systems</li>
-        <li>Methodology (RAD)</li>
-        <li>Proposed System: Tech Stack &amp; Features</li>
-        <li>Requirements, Design &amp; Testing</li>
-        <li>Conclusion</li>
-      </ol>
-    </div>
-    <footer class="slide-foot"></footer>
-  </section>
-
-  <!-- 3 · Background -->
-  <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 1 · Introduction</span></div>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Background of Study</span></div>
     <h2 class="slide-title">Background of Study</h2>
     <div class="slide-body cols-wide">
       <ul class="points">
@@ -84,9 +65,9 @@
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 4 · Problem statement -->
+  <!-- 3 · Background: problem statement -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 1 · Problem Statement</span></div>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Background of Study · Problem Statement</span></div>
     <h2 class="slide-title">Problem Statement</h2>
     <div class="slide-body">
       <div class="problems">
@@ -111,9 +92,9 @@
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 5 · Aim & objectives -->
+  <!-- 4 · Objectives -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 1 · Aim &amp; Objectives</span></div>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Objectives &amp; Scope</span></div>
     <h2 class="slide-title">Project Aim &amp; Objectives</h2>
     <div class="slide-body cols">
       <div class="panel tint">
@@ -129,9 +110,9 @@
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 6 · Scope -->
+  <!-- 5 · Scope -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 1 · Scope of Study</span></div>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Objectives &amp; Scope</span></div>
     <h2 class="slide-title">Scope of Study</h2>
     <div class="slide-body cols">
       <div>
@@ -141,6 +122,8 @@
           <li>Meeting Room Administrators <small>Approve room bookings</small></li>
           <li>IT Personnel <small>Manage &amp; approve IT equipment inventory</small></li>
         </ul>
+        <p class="sub-h" style="margin-top:22px">Technology</p>
+        <p style="margin:0;font-size:18px">Next.js · TypeScript · Supabase (PostgreSQL) · Vercel</p>
       </div>
       <div>
         <div class="panel tint">
@@ -148,10 +131,10 @@
           <ul class="points">
             <li>Internal meeting room booking</li>
             <li>Shared IT equipment borrowing</li>
-            <li>Fully web-based application</li>
+            <li>Authentication, real-time availability dashboard, approval workflow, status notifications, report generation</li>
           </ul>
         </div>
-        <div class="panel warm">
+        <div class="panel warm" style="margin-top:16px">
           <h4>Out of scope</h4>
           <ul class="points">
             <li>Facility maintenance &amp; external logistical assets</li>
@@ -164,10 +147,10 @@
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 7 · Literature review -->
+  <!-- 6 · LR table 1 -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 2 · Literature Review</span></div>
-    <h2 class="slide-title">Existing Similar Systems</h2>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Literature Review · Table 1</span></div>
+    <h2 class="slide-title">Comparison of Existing Systems</h2>
     <div class="slide-body">
       <table class="tbl">
         <thead>
@@ -177,214 +160,141 @@
           <tr><th scope="row">Platform</th><td>Web application</td><td>Web application</td><td>Web application</td></tr>
           <tr><th scope="row">Focus</th><td>Scheduling and mapping rooms for practical sessions in higher education</td><td>Coworking space allocation, meeting room reservations, membership plans</td><td>Rental marketplace for commercial workspaces, meeting rooms, event spaces</td></tr>
           <tr><th scope="row">Users</th><td>Admin, Lecturers, Students</td><td>Admin, Corporate Clients, Members</td><td>Admin, Space Providers, Customers</td></tr>
+          <tr><th scope="row">Limitation</th><td>Single resource type (rooms) in education</td><td>Built for coworking operations, not internal corporate assets</td><td>Public booking portal, not an internal administrative tool</td></tr>
         </tbody>
       </table>
       <div class="panel warm" style="margin-top:20px">
         <h4>Gap addressed by this project</h4>
-        <p>Most existing systems manage a single resource type. RAC needs meeting rooms <i>and</i> IT equipment in one internal platform, with real-time availability checking and centralized booking management.</p>
+        <p>RAC needs meeting rooms <i>and</i> IT equipment in one internal platform, with real-time availability checking and centralized booking management.</p>
       </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 8 · Methodology -->
+  <!-- 7 · LR table 2 -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Methodology</span></div>
-    <h2 class="slide-title">Rapid Application Development (RAD)</h2>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Literature Review · Table 2</span></div>
+    <h2 class="slide-title">Comparison of Development Methodologies</h2>
     <div class="slide-body">
-      <div class="phases">
-        <div class="phase">
-          <span class="pnum">Phase 1</span>
-          <h4>Initial Planning</h4>
-          <ul><li>Informal interview at RAC</li><li>Literature review</li><li>Choose methodology</li></ul>
-          <p class="deliv">Deliverable: Project proposal</p>
-        </div>
-        <div class="phase">
-          <span class="pnum">Phase 2</span>
-          <h4>Requirement Gathering &amp; Analysis</h4>
-          <ul><li>Interview with RAC IT Executive</li><li>Collect <i>Borang Pinjaman Barangan IT</i></li><li>User-goal technique, UML modelling</li></ul>
-          <p class="deliv">Deliverable: Activity, use case &amp; domain class diagrams, SRS</p>
-        </div>
-        <div class="phase">
-          <span class="pnum">Phase 3</span>
-          <h4>User Design</h4>
-          <ul><li>Database &amp; design class diagram</li><li>Functional prototype</li><li>Test with stakeholder, refine</li></ul>
-          <span class="loop-tag">Iteration 1 … N</span>
-          <p class="deliv">Deliverable: Prototype, design document, feedback form</p>
-        </div>
-        <div class="phase">
-          <span class="pnum">Phase 4</span>
-          <h4>Construction</h4>
-          <ul><li>Develop database</li><li>Develop front-end interfaces</li><li>Develop back-end logic</li></ul>
-          <p class="deliv">Deliverable: Complete system &amp; user manual</p>
-        </div>
-      </div>
-      <p class="note">Why RAD: rapid prototyping, requirements validated by the stakeholder through a working prototype at each iteration, and suited to the limited project timeline.</p>
+      <table class="tbl compact">
+        <thead>
+          <tr><th scope="col">Feature</th><th scope="col">Waterfall</th><th scope="col">Agile</th><th scope="col">RAD</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Core structure</th><td>Linear and sequential, five stages</td><td>Iterative and incremental, repeated cycles</td><td>High-speed incremental adaptation, short increments</td></tr>
+          <tr><th scope="row">Focus</th><td>Documentation and control, formal approvals</td><td>Individuals and interactions, continuous feedback</td><td>Prototyping and reuse of existing components</td></tr>
+          <tr><th scope="row">Timeline</th><td>Long and rigid; working product only at the end</td><td>Fast and adaptive</td><td>Extremely short (60–90 days)</td></tr>
+          <tr><th scope="row">User involvement</th><td>Restricted to the beginning and the end</td><td>Continuous and deep throughout</td><td>Interactive prototype testing in User Design</td></tr>
+          <tr><th scope="row">Main advantage</th><td>Predictable for fixed requirements, strong audit trail</td><td>High user satisfaction, low risk of total failure</td><td>Saves 21–120 days, early detection of design flaws</td></tr>
+        </tbody>
+      </table>
+      <p class="note"><b>Selected: RAD</b>, for its time efficiency, rapid prototyping with direct user feedback, and suitability for small to medium information systems.</p>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 9 · Tech stack -->
+  <!-- 8 · Research methodology table (Table 3.1) -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Proposed System</span></div>
-    <h2 class="slide-title">System Architecture &amp; Tech Stack</h2>
-    <div class="slide-body cols">
-      <ul class="points">
-        <li><b>Next.js + TypeScript</b> <small>Responsive, type-safe front-end with reusable UI components</small></li>
-        <li><b>Supabase (PostgreSQL)</b> <small>Database, authentication and backend services</small></li>
-        <li><b>Vercel</b> <small>Preview and production deployment linked to the repository</small></li>
-        <li><b>draw.io</b> <small>UML diagrams (activity, use case, class)</small></li>
-        <li><b>Google Form</b> <small>Structured stakeholder feedback on the prototype</small></li>
-      </ul>
-      <div class="stack" aria-label="Layered view of the system">
-        <div class="layer"><b>Users</b><span>RAC staff via web browser</span></div>
-        <div class="layer dark"><b>Front-end</b><span>Next.js · TypeScript</span></div>
-        <div class="layer dark"><b>Backend services &amp; Auth</b><span>Supabase</span></div>
-        <div class="layer dark"><b>Database</b><span>PostgreSQL</span></div>
-        <div class="layer warm"><b>Deployment</b><span>Vercel</span></div>
-      </div>
-    </div>
-    <footer class="slide-foot"></footer>
-  </section>
-
-  <!-- 10 · Main features -->
-  <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Proposed System</span></div>
-    <h2 class="slide-title">Main Features</h2>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Research Methodology · Table 3.1</span></div>
+    <h2 class="slide-title">Project Methodology (RAD)</h2>
     <div class="slide-body">
-      <div class="features">
-        <div class="feature">
-          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div>
-          <h4>Secure authentication</h4><p>Login with role-based access for staff and administrators.</p>
-        </div>
-        <div class="feature">
-          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
-          <h4>Real-time availability</h4><p>Checks the slot before a booking is confirmed and alerts the user if it is taken.</p>
-        </div>
-        <div class="feature">
-          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div>
-          <h4>Booking management</h4><p>Make, check and cancel bookings for rooms and IT equipment.</p>
-        </div>
-        <div class="feature">
-          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/></svg></div>
-          <h4>Approval workflow</h4><p>Automated approval by the Meeting Room Admin or IT Personnel.</p>
-        </div>
-        <div class="feature">
-          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></div>
-          <h4>Calendar visualization</h4><p>Interactive calendar of existing bookings and availability.</p>
-        </div>
-        <div class="feature">
-          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 20h4"/></svg></div>
-          <h4>Notifications</h4><p>Booking confirmations and status updates.</p>
-        </div>
-        <div class="feature">
-          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></div>
-          <h4>Report generation</h4><p>Usage and occupancy reports from historical booking data.</p>
-        </div>
-        <div class="feature">
-          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
-          <h4>Admin dashboard</h4><p>Manage resources, bookings and users in one place.</p>
-        </div>
-      </div>
+      <table class="tbl method">
+        <thead>
+          <tr><th scope="col">Phase</th><th scope="col">Activity</th><th scope="col">Technique</th><th scope="col">Deliverable</th><th scope="col">Objective</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1. Initial Planning</th>
+            <td>Informal interview at RAC; literature review; identify and select methodology</td>
+            <td>Semi-structured interview; document search (Google Scholar, IEEE Xplore); comparative methodology analysis</td>
+            <td>Project proposal; literature review (Chapter 2)</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <th scope="row">2. Requirement Gathering &amp; Analysis</th>
+            <td>Prepare and conduct face-to-face interview with Wan Norfaktiah bt Abdullah (IT Executive); collect related documents; requirement analysis, elicitation and modelling; requirement specification</td>
+            <td>Semi-structured interview; document collection and review; content analysis; user-goal technique</td>
+            <td>Activity diagram; use case diagram; domain class diagram; requirement specification</td>
+            <td>To identify the requirements for the system</td>
+          </tr>
+          <tr>
+            <th scope="row">3. User Design (Iteration 1 … N)</th>
+            <td>Design database; create design class diagram; set up development environment; create functional prototype; test with stakeholder and collect feedback; refine prototype</td>
+            <td>Prototyping</td>
+            <td>Feedback form; design class diagram; prototype; design document; relational table</td>
+            <td>To design the system</td>
+          </tr>
+          <tr>
+            <th scope="row">4. Construction</th>
+            <td>Develop the database, front-end interfaces and back-end logic</td>
+            <td>Next.js, TypeScript, Supabase (PostgreSQL), Vercel</td>
+            <td>Database; front-end interfaces; back-end logic</td>
+            <td>To develop the system</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 11 · Requirements -->
+  <!-- 9 · Chapter 4 findings -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Phase 2</span></div>
-    <h2 class="slide-title">Requirement Gathering &amp; Modelling</h2>
-    <div class="slide-body cols-wide">
-      <ul class="points">
-        <li>Face-to-face, semi-structured interview with Puan Wan Norfaktiah bt Abdullah (IT Executive, RAC), recorded with permission.</li>
-        <li>Operational document collected: <i>Borang Pinjaman Barangan IT</i>.</li>
-        <li><b>User-goal technique</b> used to identify users, key data attributes and use cases.</li>
-        <li>Requirements modelled in UML using draw.io.</li>
-      </ul>
-      <div class="panel tint">
-        <h4>Deliverables</h4>
-        <ul class="points">
-          <li>Activity diagram <small>Proposed reservation flow</small></li>
-          <li>Use case diagram <small>User types and system functions</small></li>
-          <li>Domain class diagram <small>Key data entities and relationships</small></li>
-          <li>Software Requirements Specification (SRS)</li>
-        </ul>
-      </div>
-    </div>
-    <footer class="slide-foot"></footer>
-  </section>
-
-  <!-- 12 · Database -->
-  <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Phase 3 User Design</span></div>
-    <h2 class="slide-title">Database &amp; Class Design</h2>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 4 · Findings</span><span class="tag">New</span></div>
+    <h2 class="slide-title">Requirement Findings</h2>
     <div class="slide-body cols">
       <ul class="points">
-        <li><b>Conceptual model</b> <small>Built from the domain class diagram</small></li>
-        <li><b>Logical model</b> <small>Adds columns and data types for each table</small></li>
-        <li><b>Physical model</b> <small>Tables created in Supabase (PostgreSQL), shown from the dashboard</small></li>
-        <li><b>Design class diagram</b> <small>Adds methods and attribute data types to catch design problems before coding</small></li>
+        <li><em class="ph">[ISI: Dapatan 1 dari temu bual / Bab 4]</em></li>
+        <li><em class="ph">[ISI: Dapatan 2]</em></li>
+        <li><em class="ph">[ISI: Dapatan 3]</em></li>
       </ul>
-      <div class="stack" aria-label="From domain class diagram to physical database">
-        <div class="layer"><b>Domain class diagram</b><span>Phase 2</span></div>
-        <div class="layer dark"><b>Conceptual model</b><span>Entities</span></div>
-        <div class="layer dark"><b>Logical model</b><span>Columns · data types</span></div>
-        <div class="layer dark"><b>Physical model</b><span>Supabase · PostgreSQL</span></div>
-        <div class="layer warm"><b>Design class diagram</b><span>Guides the prototype</span></div>
+      <div class="figure-ph" role="img" aria-label="Placeholder for activity diagram">
+        <div>[ISI: Activity diagram<br>assets/img/activity-diagram.png]</div>
       </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 13 · Testing -->
+  <!-- 10 · Use case diagram -->
   <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 3 · Prototype Testing</span></div>
-    <h2 class="slide-title">Prototype Testing &amp; Refinement</h2>
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Chapter 4 · Requirement Modelling</span><span class="tag">New</span></div>
+    <h2 class="slide-title">Use Case Diagram</h2>
     <div class="slide-body cols">
-      <ul class="points">
-        <li>Live demonstration of the functional prototype with Puan Wan Norfaktiah bt Abdullah at the RAC office.</li>
-        <li>Stakeholder walked through every use case with hands-on use.</li>
-        <li>Google Form feedback per use case: one close-ended and one open-ended question.</li>
-        <li>Repeated for every User Design iteration until all use cases are accepted.</li>
-      </ul>
       <div>
-        <div class="panel warm">
-          <h4>Acted on in the next iteration</h4>
-          <ul class="points"><li>Function enhancement</li><li>Routing</li></ul>
-        </div>
-        <div class="panel tint">
-          <h4>No action needed</h4>
-          <ul class="points"><li>Satisfied</li></ul>
-        </div>
-        <p class="note">All feedback is recorded in the design document.</p>
-      </div>
-    </div>
-    <footer class="slide-foot"></footer>
-  </section>
-
-  <!-- 14 · Conclusion -->
-  <section class="slide">
-    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Summary</span></div>
-    <h2 class="slide-title">Conclusion</h2>
-    <div class="slide-body cols-wide">
-      <ul class="points">
-        <li>Manual management of meeting rooms and IT equipment at RAC causes overlapping bookings, schedule misalignment and information asymmetry.</li>
-        <li>The proposed centralized web-based system replaces informal channels with one platform for booking, approval, availability and reporting.</li>
-        <li>Developed using RAD, with the stakeholder validating a working prototype at every iteration.</li>
-      </ul>
-      <div class="panel tint">
-        <h4>Expected benefits</h4>
+        <p class="sub-h">Actors</p>
         <ul class="points">
-          <li>Management: reliable data for procurement, maintenance and reallocation decisions</li>
-          <li>Staff: real-time visibility of resource availability</li>
-          <li>IT Unit &amp; Admin Department: lighter administrative burden</li>
+          <li><em class="ph">[ISI: Actor &amp; use case utama]</em></li>
+          <li><em class="ph">[ISI: Actor &amp; use case utama]</em></li>
+          <li><em class="ph">[ISI: Actor &amp; use case utama]</em></li>
         </ul>
       </div>
+      <div class="figure-ph" role="img" aria-label="Placeholder for use case diagram">
+        <div>[ISI: Use case diagram<br>assets/img/use-case.png]</div>
+      </div>
     </div>
     <footer class="slide-foot"></footer>
   </section>
 
-  <!-- 15 · Thank you -->
+  <!-- 11 · Current state -->
+  <section class="slide">
+    <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Current State of Project</span><span class="tag">New</span></div>
+    <h2 class="slide-title">Current State of the Project</h2>
+    <div class="slide-body cols-wide">
+      <ul class="status">
+        <li>Chapter 1 · Introduction <span class="st">Latest draft</span></li>
+        <li>Chapter 2 · Literature Review <span class="st">Latest draft</span></li>
+        <li>Chapter 3 · Project Methodology <span class="st">Improved</span></li>
+        <li>Chapter 4 · Findings <em class="ph">[ISI: Status]</em></li>
+        <li>Prototype <em class="ph">[ISI: Status]</em></li>
+      </ul>
+      <div class="panel warm">
+        <h4>Next steps</h4>
+        <p><em class="ph">[ISI: Langkah seterusnya]</em></p>
+      </div>
+    </div>
+    <footer class="slide-foot"></footer>
+  </section>
+
+  <!-- 12 · Thank you -->
   <section class="slide closing">
     <div class="slide-head"><span class="slide-no"></span><span class="slide-kicker">Q &amp; A</span></div>
     <p class="big">Thank You</p>
