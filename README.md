@@ -16,7 +16,6 @@ Presentation portal and slide deck for the Final Year Project **Development of a
 | `notes/FACTS.md` | Every fact used on the slides, with its source |
 | `notes/OPEN_QUESTIONS.md` | Values to confirm and items still pending |
 | `notes/SPEAKER_SCRIPT.md` | Speaker script in Bahasa Melayu, timing per slide, and Q&A prep |
-| `.github/workflows/pages.yml` | GitHub Pages deployment (static, no build) |
 
 Plain HTML, CSS and JavaScript. There is no build step and no runtime dependency. The only network request is Google Fonts, and the deck falls back to system fonts offline.
 
@@ -58,6 +57,10 @@ Then open http://localhost:8000/ for the portal, or http://localhost:8000/cinema
 
 ## Deploy
 
-1. Push the branch and merge it into `main`.
-2. On GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. Each push to `main` runs `.github/workflows/pages.yml`. It publishes `index.html`, `assets/`, `cinematic/`, `exhibition/` and `deck-1/` only. `notes/`, `qa/`, `document/` and PDFs are not published.
+The site is static, so GitHub Pages serves it straight from the branch, with no build step and no workflow.
+
+1. On GitHub, open **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**, the branch to **main**, and the folder to **/ (root)**, then press **Save**.
+3. The site appears at https://4mirAz.github.io/slidepresentation/ after a minute or two. Every later push to `main` updates it.
+
+The empty `.nojekyll` file tells Pages to serve the files as they are. Source documents (`document/`), QA output (`qa/`) and PDFs are ignored by git, so they are never published. `notes/` is published along with the rest of the repository.
