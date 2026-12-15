@@ -48,7 +48,8 @@ a { color: inherit; }
 
 .author { display: flex; gap: 20px; align-items: center; margin-top: 40px; flex-wrap: wrap; position: relative; z-index: 1; }
 .author img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,.2); }
-.author dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, auto)); gap: 6px 36px; margin: 0; }
+.author dl { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 0; flex: 1; min-width: 260px; }
+.author dl > div { max-width: 420px; }
 .author dt { font: 500 12px/1.4 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: #9aa1c2; }
 .author dd { margin: 0; font-weight: 600; }
 
