@@ -1,78 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Presentation Hub · Shared Resource Reservation System</title>
-  <meta name="description" content="Final Year Project presentation hub: Shared Resource Reservation System for Railway Assets Corporation (RAC).">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FYP Presentation · Shared Resource Reservation System for RAC</title>
+<meta name="description" content="Presentation portal for the Final Year Project: Development of a Shared Resource Reservation System for Railway Assets Corporation (RAC).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/portal.css?v=20261216a">
 </head>
 <body>
+<a class="skip-link" href="#decks">Skip to decks</a>
 
-  <header class="topbar">
-    <div class="wrap">
-      <span class="brand">FYP Presentation Hub</span>
-      <span>CSP650 · Final Year Project · March 2026 – July 2026</span>
+<header class="masthead">
+  <div class="wrap">
+    <div class="brand"><img src="assets/rac-logo.webp" alt="Railway Assets Corporation logo" width="111" height="34"><span>CSP650 · Final Year Project</span></div>
+    <a class="live-pill" href="https://racsystem.vercel.app" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span>Live system · racsystem.vercel.app</a>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="title">
+  <div class="wrap">
+    <p class="eyebrow">Universiti Teknologi MARA · FSKM</p>
+    <h1 id="title">Development of a Shared Resource Reservation System for Railway Assets Corporation (RAC)</h1>
+    <p class="lead">One web system for RAC staff to reserve meeting rooms and shared IT equipment, with conflict detection, part-based approval and usage reports.</p>
+    <div class="author">
+      <img src="assets/profile.webp" alt="Portrait of Muhammad Amir Azib bin Masri" width="72" height="72">
+      <dl>
+        <div><dt>Student</dt><dd>Muhammad Amir Azib bin Masri · 2025101653</dd></div>
+        <div><dt>Supervisor</dt><dd>Dr. Nor Shahida binti Mohamad Yusop</dd></div>
+        <div><dt>Programme</dt><dd>B. Information Systems (Hons.) Information Systems Engineering</dd></div>
+      </dl>
     </div>
-  </header>
+  </div>
+</section>
 
-  <main class="wrap">
-    <section class="hero" aria-labelledby="project-title">
-      <div>
-        <p class="eyebrow">Universiti Teknologi MARA · Faculty of Computer and Mathematical Sciences</p>
-        <h1 id="project-title">Development Shared Resource Reservation System for Railways Assets Corporation</h1>
-        <p class="lead">A centralized, web-based system that digitalizes the manual reservation workflows for meeting rooms and IT equipment at Railway Assets Corporation (RAC), preventing scheduling conflicts and giving management a transparent view of resource availability and utilization.</p>
-        <ul class="chips" aria-label="Project at a glance">
-          <li><b>Client</b> Railway Assets Corporation (RAC)</li>
-          <li><b>Methodology</b> Rapid Application Development</li>
-          <li><b>Stack</b> Next.js · TypeScript · Supabase · Vercel</li>
-        </ul>
-      </div>
+<main id="decks" tabindex="-1">
+  <div class="wrap">
+    <h2 class="section-title">Decks</h2>
+    <div class="decks">
+      <a class="deck-card primary" href="cinematic/index.html">
+        <span class="tag">Deck 01 · Presentation</span>
+        <h2>Cinematic deck</h2>
+        <p>Problem, objectives, literature, RAD methodology, requirements, design, construction and the live system.</p>
+        <span class="meta">12 slides · 15 minutes · speaker notes (S)</span>
+        <span class="go">Open deck →</span>
+      </a>
+      <a class="deck-card" href="exhibition/index.html">
+        <span class="tag">Deck 02 · Exhibition</span>
+        <h2>Final showcase</h2>
+        <p>The completed system for the project exhibition.</p>
+        <span class="meta">Coming soon</span>
+        <span class="go">View →</span>
+      </a>
+      <a class="deck-card muted" href="deck-1/index.html">
+        <span class="tag">Archive · Progress deck</span>
+        <h2>CSP650 progress presentation</h2>
+        <p>The earlier progress deck built from Chapters 1 to 3.</p>
+        <span class="meta">Archived</span>
+        <span class="go">Open archive →</span>
+      </a>
+    </div>
+  </div>
+</main>
 
-      <aside class="student-card" aria-label="Student information">
-        <div class="who">
-          <img class="avatar" src="assets/img/profile.png" alt="Photo of Muhammad Amir Azib bin Masri" width="88" height="88">
-          <div>
-            <h2>Muhammad Amir Azib bin Masri</h2>
-            <p class="role">Bachelor of Information Systems (Hons.) Information Systems Engineering</p>
-          </div>
-        </div>
-        <dl class="kv">
-          <dt>Student ID</dt><dd>2025101653</dd>
-          <dt>Course</dt><dd>CSP650</dd>
-          <dt>Supervisor</dt><dd>Dr Nor Shahida binti Mohamad Yusop</dd>
-          <dt>Period</dt><dd>March 2026 – July 2026</dd>
-        </dl>
-      </aside>
-    </section>
-
-    <section class="decks" aria-labelledby="decks-label">
-      <h2 class="section-label" id="decks-label">Select a presentation deck below</h2>
-      <div class="deck-grid">
-        <a class="deck-card" href="deck-1/index.html">
-          <span class="num">Deck 01</span>
-          <span class="badge">12 Slides · 15 Minutes</span>
-          <h3>Progress Presentation</h3>
-          <p>CSP650 progress evaluation: background and problem statement, objectives and scope, literature review tables, research methodology, Chapter 4 findings and current project status.</p>
-          <span class="btn">View Deck <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="deck-card" href="deck-2/index.html">
-          <span class="num">Deck 02</span>
-          <span class="badge soon">Coming Soon</span>
-          <h3>Final Showcase</h3>
-          <p>The completed Shared Resource Reservation System, its core features and user manual, presented after the Construction phase.</p>
-          <span class="btn">Preview <span aria-hidden="true">→</span></span>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-foot">
-    <div class="wrap">Muhammad Amir Azib bin Masri · CSP650 · Universiti Teknologi MARA · 2026</div>
-  </footer>
-
+<footer class="site">
+  <div class="wrap">Muhammad Amir Azib bin Masri · CSP650 · Universiti Teknologi MARA · 2026</div>
+</footer>
 </body>
 </html>
