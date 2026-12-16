@@ -671,3 +671,5 @@ aside.speaker-notes { display: none; }
 .ty-url { font: 700 30px/1.1 var(--font-mono); }
 .ty-card p { margin: 0; font-size: 19px; color: #d9ddf2; }
 @media print { .ty-h .grad { color: var(--rac-blue); background: none; } }
+.slide-thanks .cover-people { grid-template-columns: 1fr 1fr; }
+.slide-thanks .cover-people .person:last-child { grid-column: 1 / -1; }
