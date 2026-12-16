@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261216l">
+<link rel="stylesheet" href="style.css?v=20261216m">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -46,11 +46,11 @@
       <div class="cover-card-foot"><span class="label">Stakeholder</span><strong>Miss Wan Norfaktiah</strong><span>IT Executive, RAC</span></div>
     </aside>
   </div>
-  <footer class="slide-footer"><span></span><span class="count"></span></footer>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Assalamualaikum dan selamat sejahtera. Saya <strong>Muhammad Amir Azib bin Masri</strong>, pelajar Sarjana Muda Sistem Maklumat (Kepujian) Kejuruteraan Sistem Maklumat, UiTM. Penyelia saya Dr. Nor Shahida binti Mohamad Yusop.</p>
-    <p>Projek saya bertajuk <strong>Development of a Shared Resource Reservation System for RAC</strong>. Ringkasnya, ia sistem web untuk staf RAC menempah bilik mesyuarat dan peralatan IT di satu tempat. Ada dua peranan, Staff dan Admin. Ia dibina dengan Next.js dan Supabase, dan sistemnya sudah live.</p>
-    <p><em>Peralihan:</em> Saya mulakan dengan masalah yang saya jumpa di RAC.</p>
+    <p>Good morning. My name is Muhammad Amir Azib bin Masri, and my supervisor is Dr. Nor Shahida binti Mohamad Yusop.</p>
+    <p>My project is the Development of a Shared Resource Reservation System for Railway Assets Corporation, or RAC. In simple words, it is one website where RAC headquarters staff can book meeting rooms and borrow IT equipment, such as a projector or a laptop, instead of asking on WhatsApp or filling in a paper form. My stakeholder is Miss Wan Norfaktiah, the IT Executive at RAC.</p>
+    <p><em>Transition:</em> Let me start with how booking works at RAC today.</p>
   </aside>
 </section>
 
@@ -100,12 +100,11 @@
       <div class="pb-body"><h4>Possible Solution: Centralized Web Reservation System</h4><p>One web platform for <b>meeting rooms and IT equipment</b>, with <b>real-time availability checking</b>, an <b>automated approval workflow</b> and <b>usage reports</b> for management. To make this happen, <b>RO1 to RO3</b> and a clear scope are defined next.</p></div>
     </article>
   </div>
-  <footer class="slide-footer"><span></span><span class="count"></span></footer>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>RAC ialah badan berkanun yang mengurus, menyelenggara dan menyimpan aset kereta api negara. Di ibu pejabat, staf berkongsi bilik mesyuarat dan peralatan IT setiap hari. Sekarang semua tempahan dibuat melalui WhatsApp, borang kertas atau secara lisan, dan diurus berasingan oleh Jabatan Pentadbiran untuk bilik dan Unit IT untuk peralatan.</p>
-    <p>Ada tiga masalah. <strong>Pertama</strong>, tempahan bertindih kerana tiada tempat untuk semak kekosongan. <strong>Kedua</strong>, proses terpecah antara dua jabatan dan jadualnya diselaraskan secara manual. <strong>Ketiga</strong>, rekod atas Borang Pinjaman Barangan IT mudah hilang, jadi pengurusan tiada data penggunaan.</p>
-    <p>Puncanya dua: maklumat tidak telus dan tiada pangkalan data pusat (Wang dan Bie 2019, Murin 2021), serta jabatan yang terpecah tanpa alat laporan (Otčenášková 2014, Zakarija 2025). Penyelesaian yang mungkin ialah satu sistem tempahan web berpusat.</p>
-    <p><em>Peralihan:</em> Untuk merealisasikannya, saya tetapkan tiga objektif dan skop.</p>
+    <p>RAC is a statutory body that manages, maintains and stores national railway assets. At its headquarters, staff share meeting rooms and IT equipment every day, but every booking still goes through WhatsApp, paper forms or a verbal request.</p>
+    <p>This causes three problems. First, double booking: two staff can arrive at the same room at 10 am because nobody could check if it was free. Second, the process is split: rooms go to the Admin Department, equipment to the IT Unit. Third, the paper loan form gets lost, so management has no usage data.</p>
+    <p>The root causes are no central database and departments working apart. The possible solution is one central web reservation system.</p>
   </aside>
 </section>
 
@@ -163,12 +162,11 @@
       </div>
     </div>
   </div>
-  <footer class="slide-footer"><span></span><span class="count"></span></footer>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Matlamat utama projek ini ialah mendigitalkan tempahan bilik mesyuarat dan peralatan IT di RAC ke dalam satu platform web berpusat, supaya staf nampak kekosongan serta-merta, tempahan bertindih dapat dielakkan, dan pengurusan boleh menjejak penggunaan sumber.</p>
-    <p>Ada tiga objektif: <strong>RO1</strong> mengenal pasti keperluan, <strong>RO2</strong> mereka bentuk sistem, dan <strong>RO3</strong> membangunkan sistem.</p>
-    <p>Skopnya empat. Pengguna: staf ibu pejabat RAC sahaja. Sumber: bilik mesyuarat dan peralatan IT sahaja. Sempadan sistem: platform web dalaman, tiada aplikasi mudah alih dan tiada bayaran. Teknologi: Next.js dan TypeScript, Supabase PostgreSQL, dan Vercel, dibangunkan dengan metodologi RAD.</p>
-    <p><em>Peralihan:</em> Seterusnya, kajian literatur tentang sistem yang sedia ada.</p>
+    <p>The aim is to move RAC's manual booking of meeting rooms and IT equipment into one central web platform, so staff see availability instantly, double bookings are prevented, and management can track usage.</p>
+    <p>There are three objectives: RO1, identify the requirements; RO2, design the system; and RO3, develop it.</p>
+    <p>The scope is kept tight. Users are RAC headquarters staff only, in three roles. Resources are meeting rooms and IT equipment only. It is a web platform, with no mobile app and no payment. It is built with Next.js, TypeScript, Supabase and Vercel, using the RAD methodology.</p>
   </aside>
 </section>
 
@@ -176,7 +174,7 @@
 <section class="slide theme-light slide-lit" data-time="60" aria-label="Slide 4: Literature review">
   <header class="pb-head rv" style="--i:0">
     <div>
-      <p class="pb-kicker">04 · Literature Review Table</p>
+      <p class="pb-kicker">04 · Literature Review Table (1 of 2)</p>
       <h2 class="pb-title">Resource Sharing, Reservation &amp; <span class="pb-accent">Centralized Database Studies</span></h2>
     </div>
     <span class="pb-tag">Chapter 2 · Literature Review</span>
@@ -213,12 +211,10 @@
       </tbody>
     </table>
   </div>
-  <footer class="slide-footer"><span></span><span class="count"></span></footer>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Ini empat kajian utama daripada Chapter 2. <strong>Otčenášková 2014</strong> menunjukkan perkongsian sumber dalaman menjimatkan kos, tetapi cabarannya ialah prosedur tempahan yang tidak jelas dan halangan komunikasi antara jabatan. Ini menerangkan tempahan RAC yang terpecah antara Unit IT dan Jabatan Pentadbiran.</p>
-    <p><strong>Wang dan Bie 2019</strong> menunjukkan tempahan manual menyebabkan kecekapan rendah dan maklumat tidak telus. Ini justifikasi utama pernyataan masalah saya.</p>
-    <p><strong>Adams 2023</strong> menyokong akses ikut peranan, staf dan admin, dengan satu pangkalan data berpusat. <strong>Murin 2021</strong> pula menunjukkan pangkalan data pusat dan peruntukan slot masa automatik menghalang tempahan bertindih, dan ini panduan terus untuk sistem saya.</p>
-    <p><em>Peralihan:</em> Seterusnya, metodologi yang saya guna.</p>
+    <p>These four studies shaped the problem and the solution. Otčenášková and colleagues (2014) show that sharing resources saves cost, but unclear procedures and poor communication between departments cause problems, which is exactly RAC's split between the IT Unit and Admin.</p>
+    <p>Wang and Bie (2019) show that manual booking leads to information asymmetry: people simply cannot see if a room is free. Adams (2023) supports one central database with separate staff and admin access. Murin and colleagues (2021) show that a central database with automatic timeslot allocation prevents overlapping bookings, which guides how my system stores every schedule in one place.</p>
   </aside>
 </section>
 
@@ -260,17 +256,65 @@
       <li class="ph-step"><span class="ph-no">Phase 3</span><strong>User Design (Iteration 1…N)</strong><span class="ph-do">Database design, prototype, test &amp; refine</span><span class="ph-ro">→ RO2 Design</span></li>
       <li class="ph-step"><span class="ph-no">Phase 4</span><strong>Construction</strong><span class="ph-do">Full system on Next.js + Supabase + Vercel</span><span class="ph-ro">→ RO3 Develop</span></li>
   </ol>
-  <footer class="slide-footer"><span></span><span class="count"></span></footer>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Saya guna Rapid Application Development, berdasarkan Fauzi et al. 2023. Rajah 2.7 di kiri ialah RAD standard: ia terus bermula dengan analisis keperluan dan berakhir dengan Cutover, iaitu deployment penuh dan ujian penerimaan pengguna, yang di luar tempoh FYP.</p>
-    <p>Jadi saya ubah suai kepada empat fasa. <strong>Fasa 1, Initial Planning</strong>: temu bual tidak formal dengan IT Executive RAC, kajian literatur dan pemilihan metodologi. <strong>Fasa 2</strong>: temu bual, rajah UML dan SRS, untuk RO1. <strong>Fasa 3, User Design</strong>: reka bentuk pangkalan data dan prototaip, diuji dengan stakeholder melalui Google Form dan diperhalusi setiap iterasi sehingga diluluskan, untuk RO2. <strong>Fasa 4, Construction</strong>: sistem penuh atas Next.js, Supabase dan Vercel, untuk RO3.</p>
-    <p><em>Peralihan:</em> Seterusnya, keperluan yang terhasil daripada Fasa 2.</p>
+    <p>I use Rapid Application Development, based on Fauzi and colleagues (2023). The standard version on the left starts straight at requirement analysis and ends with Cutover, which means full deployment and user acceptance testing. That is outside a final year project timeline.</p>
+    <p>So I adapted it into four phases. Phase 1, Initial Planning: an informal interview with the RAC IT Executive, a literature review and choosing the method. Phase 2 gathers requirements for RO1. Phase 3, User Design, repeats prototype, test and refine with the stakeholder through a Google Form until approved, for RO2. Phase 4, Construction, builds the full system for RO3.</p>
   </aside>
 </section>
 
+<!-- 06 · Literature review table 2 of 2 -->
+<section class="slide theme-light slide-lit" data-time="60" aria-label="Slide 6: Literature review table 2 of 2">
+  <header class="pb-head rv" style="--i:0">
+    <div>
+      <p class="pb-kicker">06 · Literature Review Table (2 of 2)</p>
+      <h2 class="pb-title">Real-Time Checking, Reporting &amp; <span class="pb-accent">Room Scheduling Studies</span></h2>
+    </div>
+    <span class="pb-tag">Chapter 1 &amp; 2 · Literature Review</span>
+  </header>
+  <div class="lr-wrap rv" style="--i:1">
+    <table class="lr-table">
+      <colgroup><col style="width:23%"><col style="width:17%"><col style="width:44%"><col style="width:16%"></colgroup>
+      <thead><tr><th>Name of paper</th><th>Paper area</th><th>Summary &amp; relevance to SRRS</th><th class="lr-ref-h">References</th></tr></thead>
+      <tbody>
+        <tr class="rv" style="--i:2">
+          <td class="lr-name"><span class="lr-no">05</span>Modeling and Simulation of the Bottlenecks of an Online Reservation System</td>
+          <td class="lr-area"><span class="lr-tag t-web">Real-Time</span><span>Real-Time Availability Checking</span></td>
+          <td class="lr-sum"><ul><li>Verifying timeslots against the database <b>in real time</b> helps organizations optimize asset usage.</li><li>Real-time checks <b>prevent duplicate bookings</b>, which manual paper records and logbooks cannot do.</li><li><b>Relevance:</b> SRRS checks if a room or device is free before a booking is completed and alerts the user right away.</li></ul></td>
+          <td class="lr-ref"><strong>Conti, J. C. et al.<br>(2019)</strong><span>Winter Simulation Conference</span></td>
+        </tr>
+        <tr class="rv" style="--i:3">
+          <td class="lr-name"><span class="lr-no">06</span>An Overview of the Online Room Booking System for Higher Education Institutions</td>
+          <td class="lr-area"><span class="lr-tag t-share">Reporting</span><span>Automated Occupancy &amp; Management Reports</span></td>
+          <td class="lr-sum"><ul><li><b>Automated graphical reports</b> remove the need to calculate usage by hand from paper logs.</li><li>This <b>saves administrative time</b> and <b>reduces human error</b>.</li><li><b>Relevance:</b> The SRRS Admin dashboard turns booking records into daily and monthly usage charts.</li></ul></td>
+          <td class="lr-ref"><strong>Zakarija, I. et al.<br>(2025)</strong><span>MIPRO 2025 (IEEE)</span></td>
+        </tr>
+        <tr class="rv" style="--i:4">
+          <td class="lr-name"><span class="lr-no">07</span>Data Analytics and Machine Learning for Room Management System: A Conceptual Approach</td>
+          <td class="lr-area"><span class="lr-tag t-manual">Usage Analytics</span><span>Historical Scheduling Data &amp; Utilization</span></td>
+          <td class="lr-sum"><ul><li>Shared rooms and office equipment need <b>strong coordination between departments</b> to avoid scheduling conflicts.</li><li>Historical booking data shows which assets are <b>frequently requested</b> and which are <b>underused</b>.</li><li><b>Relevance:</b> SRRS usage records help RAC management plan allocation and budget instead of guessing.</li></ul></td>
+          <td class="lr-ref"><strong>Latifah, A. &amp; Ramelan, A.<br>(2022)</strong><span>ICISS 2022 (IEEE)</span></td>
+        </tr>
+        <tr class="rv" style="--i:5">
+          <td class="lr-name"><span class="lr-no">08</span>Development of Scheduling and Room Mapping Application: A Case Study of Practical Room in Higher Education</td>
+          <td class="lr-area"><span class="lr-tag t-db">Web System</span><span>Web-Based Scheduling &amp; Room Mapping</span></td>
+          <td class="lr-sum"><ul><li>A web system built with <b>Next.js</b> and <b>TypeScript</b> for both frontend and backend.</li><li>A <b>genetic algorithm</b> generates schedules while checking room availability, shift time and equipment needs.</li><li><b>Relevance:</b> Confirms Next.js and TypeScript as a reliable stack for SRRS.</li></ul></td>
+          <td class="lr-ref"><strong>Muttaqien, M. R. et al.<br>(2024)</strong><span>ICICyTA 2024 (IEEE)</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
+  <aside class="speaker-notes">
+    <p>This table covers four more studies. Conti and colleagues (2019) show that checking timeslots against the database in real time stops duplicate bookings. Imagine two staff both writing "Room A, 10 am" in a paper logbook: the system would block the second one immediately.</p>
+    <p>Zakarija and colleagues (2025) show that automatic reports save time and reduce human error, so the Admin no longer counts usage by hand. Latifah and Ramelan (2022) explain that past booking data reveals which rooms and devices are busy and which are rarely used. Finally, Muttaqien and colleagues (2024) built a room scheduling web system with Next.js and TypeScript, which supports my choice of technology.</p>
+  </aside>
+</section>
+
+
 <!-- 06 · Requirements -->
-<section class="slide theme-soft" data-time="90" aria-label="Slide 6: Requirements">
-  <p class="kicker rv" style="--i:0">06 · Requirements</p>
+<section class="slide theme-soft" data-time="90" aria-label="Slide 7: Requirements">
+  <p class="kicker rv" style="--i:0">07 · Requirements</p>
   <h2 class="headline rv" style="--i:1">One interview and one loan form produced <em>16 functional requirements</em></h2>
   <div class="body" style="grid-template-rows: auto 1fr; margin-top:40px">
     <div class="stat-row">
@@ -293,8 +337,8 @@
 </section>
 
 <!-- 07 · Use cases -->
-<section class="slide theme-light" data-time="90" aria-label="Slide 7: Use cases">
-  <p class="kicker rv" style="--i:0">07 · Use Cases</p>
+<section class="slide theme-light" data-time="90" aria-label="Slide 8: Use cases">
+  <p class="kicker rv" style="--i:0">08 · Use Cases</p>
   <h2 class="headline rv" style="--i:1">Two actors; <em>Manage Reservation</em> is the use case everything depends on</h2>
   <div class="body" style="grid-template-columns: 1.15fr 1fr; margin-top:36px">
     <figure class="fig rv" style="--i:2">
@@ -322,8 +366,8 @@
 </section>
 
 <!-- 08 · Design -->
-<section class="slide theme-soft" data-time="90" aria-label="Slide 8: Design">
-  <p class="kicker rv" style="--i:0">08 · Design</p>
+<section class="slide theme-soft" data-time="90" aria-label="Slide 9: Design">
+  <p class="kicker rv" style="--i:0">09 · Design</p>
   <h2 class="headline rv" style="--i:1">Eight classes, nine tables, and the rules <em>live in the database</em></h2>
   <div class="body" style="grid-template-columns: 1fr 1fr 0.95fr; margin-top:36px; gap:28px">
     <figure class="fig rv" style="--i:2">
@@ -358,8 +402,8 @@
 </section>
 
 <!-- 09 · Prototype and feedback -->
-<section class="slide theme-dark" data-time="60" aria-label="Slide 9: Prototype and feedback">
-  <p class="kicker rv" style="--i:0">09 · Prototype &amp; Feedback</p>
+<section class="slide theme-dark" data-time="60" aria-label="Slide 10: Prototype and feedback">
+  <p class="kicker rv" style="--i:0">10 · Prototype &amp; Feedback</p>
   <h2 class="headline rv" style="--i:1">Iteration 1 covered all <em>11 interfaces</em>; stakeholder feedback is still being recorded</h2>
   <div class="body" style="grid-template-columns: 1.5fr 1fr; margin-top:36px">
     <div style="display:grid; grid-template-columns: 1fr 1fr; gap:20px; align-content:start">
@@ -388,8 +432,8 @@
 </section>
 
 <!-- 10 · Construction -->
-<section class="slide theme-light" data-time="90" aria-label="Slide 10: Construction">
-  <p class="kicker rv" style="--i:0">10 · Construction</p>
+<section class="slide theme-light" data-time="90" aria-label="Slide 11: Construction">
+  <p class="kicker rv" style="--i:0">11 · Construction</p>
   <h2 class="headline rv" style="--i:1">Double booking is <em>impossible at the database level</em></h2>
   <div class="body" style="grid-template-columns: 0.62fr 1.6fr; margin-top:30px; gap:40px">
     <figure class="fig rv" style="--i:2">
@@ -419,8 +463,8 @@ and r.end_at   &gt; p_start</pre>
 </section>
 
 <!-- 11 · Live system -->
-<section class="slide theme-dark" data-time="120" aria-label="Slide 11: Live system">
-  <p class="kicker rv" style="--i:0">11 · Live System</p>
+<section class="slide theme-dark" data-time="120" aria-label="Slide 12: Live system">
+  <p class="kicker rv" style="--i:0">12 · Live System</p>
   <h2 class="headline rv" style="--i:1">Live at <em>racsystem.vercel.app</em></h2>
   <div class="body" style="grid-template-columns: 2fr 1fr; margin-top:30px">
     <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:22px 18px; align-content:start">
@@ -452,8 +496,8 @@ and r.end_at   &gt; p_start</pre>
 </section>
 
 <!-- 12 · Results and conclusion -->
-<section class="slide theme-blue" data-time="60" aria-label="Slide 12: Results, conclusion and next steps">
-  <p class="kicker rv" style="--i:0">12 · Results, Conclusion &amp; Next Steps</p>
+<section class="slide theme-blue" data-time="60" aria-label="Slide 13: Results, conclusion and next steps">
+  <p class="kicker rv" style="--i:0">13 · Results, Conclusion &amp; Next Steps</p>
   <h2 class="headline rv" style="--i:1">The system is live; <em>stakeholder validation</em> is the remaining step</h2>
   <div class="body" style="grid-template-columns: 1.35fr 1fr auto; margin-top:34px; gap:36px">
     <table class="data rv" style="--i:2">
