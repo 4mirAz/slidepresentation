@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 290" width="696" height="290" role="img" aria-labelledby="t">
+  <title id="t">Modified RAD for SRRS: Initial Planning, Requirement Gathering and Analysis, User Design loop of Prototype, Test and Refine, Construction</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#111633"/></marker></defs>
+  <style>
+    .ln { fill: none; stroke: #111633; stroke-width: 1.6; }
+    .bx { fill: #fff; stroke: #111633; stroke-width: 1.6; }
+    .cut { fill: #fef3f2; stroke: #b42318; stroke-width: 1.6; stroke-dasharray: 6 4; }
+    .new { fill: #fff4e4; stroke: #c2610c; stroke-width: 2.2; }
+    .tx { font-family: Arial, "Segoe UI", sans-serif; fill: #111633; text-anchor: middle; dominant-baseline: middle; }
+    .ud { font: 600 19px Arial, "Segoe UI", sans-serif; fill: #111633; text-anchor: middle; }
+  </style>
+  <rect class="new" x="8" y="200" width="112" height="72" rx="6"/><text class="tx" style="font-size:15px"><tspan x="64.0" y="227.0">Initial</tspan><tspan x="64.0" y="245.0">Planning</tspan></text><rect class="bx" x="150" y="200" width="112" height="72" rx="6"/><text class="tx" style="font-size:14px"><tspan x="206.0" y="219.2">Requirement</tspan><tspan x="206.0" y="236.0">Gathering &amp;</tspan><tspan x="206.0" y="252.8">Analysis</tspan></text><rect class="bx" x="292" y="200" width="112" height="72" rx="6"/><text class="tx" style="font-size:15px"><tspan x="348.0" y="236.0">Prototype</tspan></text><rect class="bx" x="434" y="200" width="112" height="72" rx="6"/><text class="tx" style="font-size:15px"><tspan x="490.0" y="236.0">Test</tspan></text><rect class="bx" x="576" y="200" width="112" height="72" rx="6"/><text class="tx" style="font-size:15px"><tspan x="632.0" y="236.0">Construction</tspan></text><line class="ln" x1="120" y1="236.0" x2="148" y2="236.0" marker-end="url(#a)"/><line class="ln" x1="262" y1="236.0" x2="290" y2="236.0" marker-end="url(#a)"/><line class="ln" x1="404" y1="236.0" x2="432" y2="236.0" marker-end="url(#a)"/><line class="ln" x1="546" y1="236.0" x2="574" y2="236.0" marker-end="url(#a)"/><rect class="bx" x="215" y="18" width="110" height="72" rx="6"/><text class="tx" style="font-size:15px"><tspan x="270.0" y="54.0">Refine</tspan></text><polyline class="ln" points="215,54 196,54 196,198" marker-end="url(#a)"/><polyline class="ln" points="348,200 348,54 327,54" marker-end="url(#a)"/><text class="ud" x="272" y="150">User Design</text>
+</svg>

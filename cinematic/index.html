@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261216k">
+<link rel="stylesheet" href="style.css?v=20261216l">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -223,26 +223,48 @@
 </section>
 
 <!-- 05 · Methodology -->
-<section class="slide theme-dark" data-time="60" aria-label="Slide 5: Methodology">
-  <p class="kicker rv" style="--i:0">05 · Methodology</p>
-  <h2 class="headline rv" style="--i:1">Adapted RAD: four phases, with the <em>prototype loop</em> in User Design</h2>
-  <div class="body" style="grid-template-rows: auto auto; margin-top:50px; gap:40px">
-    <div class="phases">
-      <div class="phase rv" style="--i:2"><span class="num">PHASE 1</span><h3>Initial Planning</h3><p>Informal interview, literature review, methodology</p><p class="deliv">→ Project proposal</p></div>
-      <div class="phase rv" style="--i:3"><span class="num">PHASE 2 · O1</span><h3>Requirement Gathering &amp; Analysis</h3><p>Interview with IT Executive, loan form review</p><p class="deliv">→ Activity, use case, domain class diagrams, SRS</p></div>
-      <div class="phase loop rv" style="--i:4"><span class="num">PHASE 3 · O2 · ITERATION 1…N</span><h3>User Design</h3><p>Database, design class diagram, prototype, test, refine</p><p class="deliv">→ Prototype, design document</p></div>
-      <div class="phase rv" style="--i:5"><span class="num">PHASE 4 · O3</span><h3>Construction</h3><p>Next.js, TypeScript, Supabase, Vercel</p><p class="deliv">→ Complete system, user manual</p></div>
+<section class="slide theme-dark slide-method" data-time="60" aria-label="Slide 5: Methodology">
+  <header class="pb-head rv" style="--i:0">
+    <div>
+      <p class="pb-kicker">05 · Research Methodology · Methodology Adaptation</p>
+      <h2 class="pb-title">Fauzi et al. (2023) → <span class="pb-accent">Modified Rapid Application Development</span></h2>
     </div>
-    <div style="display:grid; grid-template-columns: 1fr 1.4fr; gap:40px; align-items:center">
-      <div class="stat rv" style="--i:6"><span class="value"><span data-count="21">21</span>–<span data-count="120">120</span> days</span><span class="label">development time RAD can save</span><span class="src">Fauzi et al. (2023)</span></div>
-      <p class="note rv" style="--i:7">Chosen over Waterfall and Agile for rapid prototyping and direct feedback. Cutover is out of scope.</p>
-    </div>
+    <span class="pb-tag">★ Adapted · 4 phases, Cutover excluded</span>
+  </header>
+
+  <div class="md-grid">
+    <article class="md-card rv" style="--i:1">
+      <div class="md-head"><h3>Before · Standard Rapid Application Development (Fauzi et al., 2023)</h3><span class="md-tag is-fig">Figure 2.7</span></div>
+      <figure class="fig md-fig"><div class="frame"><img src="assets/fig-2-7-rad-standard.svg" alt="Figure 2.7: standard RAD stages from Fauzi et al. (2023): Requirement Analysis, then a User Design loop of Prototype, Test and Refine, then Construction and Cutover" width="696" height="290"></div><figcaption>Figure 2.7 · Stages of RAD Methodology (Fauzi et al., 2023)</figcaption></figure>
+      <ul class="md-points">
+        <li>Starts directly at <b>Requirement Analysis</b>, with no initial planning or literature review phase.</li>
+        <li>Ends with <b>Cutover</b> (full deployment and user acceptance testing), which is outside the Final Year Project timeline.</li>
+      </ul>
+    </article>
+
+    <span class="md-arrow rv" style="--i:2" aria-hidden="true">›››</span>
+
+    <article class="md-card is-after rv" style="--i:3">
+      <div class="md-head"><h3>After · Modified Rapid Application Development for SRRS (Figure 3.1)</h3><span class="md-tag is-ok">Adopted</span></div>
+      <figure class="fig md-fig"><div class="frame"><img src="assets/fig-3-1-rad-modified.svg" alt="Modified RAD for SRRS: Initial Planning, Requirement Gathering and Analysis, then a User Design loop of Prototype, Test and Refine, ending at Construction" width="696" height="290"></div><figcaption>Figure 3.1 · Modified RAD Methodology for SRRS</figcaption></figure>
+      <ul class="md-points">
+        <li>Added <b>Initial Planning</b> at Phase 1: informal interview with RAC IT Executive, literature review and methodology selection.</li>
+        <li>Runs iterative <b>User Design (Iteration 1 → Iteration N)</b>, where each prototype is tested with the RAC stakeholder using a Google Form and refined until approved, ending at <b>Construction</b>.</li>
+      </ul>
+    </article>
   </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 2 §2.8, Chapter 3 Table 3.1</span><span class="count"></span></footer>
+
+  <ol class="ph-strip rv" style="--i:4" aria-label="Four phases of the modified RAD">
+      <li class="ph-step"><span class="ph-no">Phase 1</span><strong>Initial Planning</strong><span class="ph-do">Interview, literature review, choose RAD</span><span class="ph-ro">→ RO1 groundwork</span></li>
+      <li class="ph-step"><span class="ph-no">Phase 2</span><strong>Requirement Gathering &amp; Analysis</strong><span class="ph-do">Interview IT Executive, UML diagrams, SRS</span><span class="ph-ro">→ RO1 Identify</span></li>
+      <li class="ph-step"><span class="ph-no">Phase 3</span><strong>User Design (Iteration 1…N)</strong><span class="ph-do">Database design, prototype, test &amp; refine</span><span class="ph-ro">→ RO2 Design</span></li>
+      <li class="ph-step"><span class="ph-no">Phase 4</span><strong>Construction</strong><span class="ph-do">Full system on Next.js + Supabase + Vercel</span><span class="ph-ro">→ RO3 Develop</span></li>
+  </ol>
+  <footer class="slide-footer"><span></span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Saya memilih <strong>Rapid Application Development, atau RAD</strong>, yang diubah suai kepada empat fasa. <strong>Fasa 1</strong>, Initial Planning: temu bual tidak formal, kajian literatur dan pemilihan metodologi. Hasilnya, proposal. <strong>Fasa 2</strong>: temu bual dengan IT Executive RAC dan semakan borang pinjaman IT. Hasilnya, rajah aktiviti, use case, domain class dan SRS.</p>
-    <p><strong>Fasa 3</strong>, User Design, ialah fasa berulang: bina prototaip, uji dengan stakeholder, kumpul maklum balas dan baiki. <strong>Fasa 4</strong> menghasilkan sistem lengkap dan manual pengguna. Fasa Cutover tidak termasuk. RAD dipilih kerana menurut Fauzi et al. 2023, ia boleh menjimatkan 21 hingga 120 hari.</p>
-    <p><em>Peralihan:</em> Mari lihat hasil Fasa 2.</p>
+    <p>Saya guna Rapid Application Development, berdasarkan Fauzi et al. 2023. Rajah 2.7 di kiri ialah RAD standard: ia terus bermula dengan analisis keperluan dan berakhir dengan Cutover, iaitu deployment penuh dan ujian penerimaan pengguna, yang di luar tempoh FYP.</p>
+    <p>Jadi saya ubah suai kepada empat fasa. <strong>Fasa 1, Initial Planning</strong>: temu bual tidak formal dengan IT Executive RAC, kajian literatur dan pemilihan metodologi. <strong>Fasa 2</strong>: temu bual, rajah UML dan SRS, untuk RO1. <strong>Fasa 3, User Design</strong>: reka bentuk pangkalan data dan prototaip, diuji dengan stakeholder melalui Google Form dan diperhalusi setiap iterasi sehingga diluluskan, untuk RO2. <strong>Fasa 4, Construction</strong>: sistem penuh atas Next.js, Supabase dan Vercel, untuk RO3.</p>
+    <p><em>Peralihan:</em> Seterusnya, keperluan yang terhasil daripada Fasa 2.</p>
   </aside>
 </section>
 
