@@ -25,6 +25,7 @@ Order of trust when sources disagree: C4, then PRD, then C3, C2, C1. Each disagr
 | Stakeholder: Miss Wan Norfaktiah, IT Executive, RAC (name shown on slide 1 at owner request) | Owner, 16 Dec 2026 |
 | Slide 2 text (RAC statutory body context, three problems, two root causes with Otčenášková et al. 2014, possible solution) supplied by the owner | Owner, 16 Dec 2026 |
 | Slide 4 literature table (Otčenášková 2014, Wang & Bie 2019, Adams 2023, Murin 2021) supplied by the owner | Owner, 16 Dec 2026 |
+| Iteration 1 use case diagram (Staff, Admin; 11 use cases incl. Register, Manage Reservation includes Check Resource Availability) supplied by the owner | Owner, 17 Dec 2026 |
 | Programme: Bachelor of Information Systems (Hons.) Information Systems Engineering | C1–C4 cover |
 | Faculty: Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA | C1–C4 cover |
 | Supervisor: Dr. Nor Shahida binti Mohamad Yusop | C1–C4 cover |

@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261217a">
+<link rel="stylesheet" href="style.css?v=20261217c">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -324,31 +324,43 @@
 
 
 <!-- 07 · Use cases -->
-<section class="slide theme-light" data-time="90" aria-label="Slide 7: Use cases">
-  <p class="kicker rv" style="--i:0">07 · Use Cases</p>
-  <h2 class="headline rv" style="--i:1">Two actors; <em>Manage Reservation</em> is the use case everything depends on</h2>
-  <div class="body" style="grid-template-columns: 1.15fr 1fr; margin-top:36px">
-    <figure class="fig rv" style="--i:2">
-      <div class="frame" style="height: 560px"><img src="assets/fig-4-2-use-case.webp" alt="Use case diagram: Staff and Admin actors with ten use cases; Manage Reservation includes Check Resource Availability and is extended by Manage Waiting List" width="2200" height="1427"></div>
-      <figcaption>Figure 4.2 · Use case diagram (Chapter 4, 10 use cases) · <span class="badge badge-new">+ UC11 Manage Users, added after Chapter 4</span></figcaption>
-    </figure>
-    <div class="stack">
-      <p class="note rv" style="--i:3"><strong>UC03 Manage Reservation</strong> · main flow</p>
-      <ol class="flow rv" style="--i:4">
-        <li>Pick a free slot, up to 10 dates, and time</li>
-        <li>Add IT equipment if needed</li>
-        <li>System checks every resource (UC04)</li>
-        <li>Saved as Pending with a reference number</li>
-        <li>Admin and staff are notified</li>
-      </ol>
-      <div class="card rv" style="--i:5"><p><strong>Conflict?</strong> Nothing is saved; join the waiting list (UC05).</p></div>
+<section class="slide theme-light slide-uc" data-time="90" aria-label="Slide 7: Use cases">
+  <header class="pb-head rv" style="--i:0">
+    <div>
+      <p class="pb-kicker">07 · Chapter 4 Findings · Requirements &amp; Use Case (Iteration 1)</p>
+      <h2 class="pb-title">Interviews → <span class="pb-accent">2-Actor Use Case Model</span></h2>
     </div>
+    <span class="pb-tag">★ Iteration 1 · 2 actors · 11 use cases</span>
+  </header>
+
+  <div class="uc-grid">
+    <div class="uc-left">
+      <article class="uc-card rv" style="--i:1">
+        <div class="uc-head"><h3>1. RAC Stakeholder Interview (Semi-structured)</h3><span class="uc-tag">IT Executive, RAC</span></div>
+        <p>A face-to-face interview with <b>25 questions in nine themes</b>, plus a review of the <b>Borang Pinjaman Barangan IT</b>. It confirmed bookings by WhatsApp, paper and verbal request, split between the Admin Department and the IT Unit. Chapter 1 planned three roles; requirements analysis merged them into <b>two actors: Staff and Admin</b>.</p>
+      </article>
+      <article class="uc-card is-warm rv" style="--i:2">
+        <div class="uc-head"><h3>2. Techniques to Derive Requirements (§4.2)</h3><span class="uc-tag is-green">16 Functional + 4 Non-Functional</span></div>
+        <ul>
+          <li><b>User-Goal Technique:</b> maps the daily goals of Staff and Admin to traceable requirements.</li>
+          <li><b>Document Review &amp; Content Analysis:</b> the IT loan form and interview answers become booking fields and business rules (30 minutes to 8 hours, no overlapping room bookings).</li>
+        </ul>
+      </article>
+      <article class="uc-scope rv" style="--i:3">
+        <p class="uc-scope-title">Iteration 1 Use Case Scope</p>
+        <ol><li><span class="uc-no">Use Case 1</span><span class="uc-name">Login</span><span class="uc-who">Both</span></li><li><span class="uc-no">Use Case 2</span><span class="uc-name">Register</span><span class="uc-who">Staff</span></li><li><span class="uc-no">Use Case 3</span><span class="uc-name">Manage Profile</span><span class="uc-who">Both</span></li><li><span class="uc-no">Use Case 4</span><span class="uc-name">Manage Reservation</span><span class="uc-who">Staff</span></li><li><span class="uc-no">Use Case 5</span><span class="uc-name">Check Resource Availability</span><span class="uc-who">«include»</span></li><li><span class="uc-no">Use Case 6</span><span class="uc-name">Manage Waiting List</span><span class="uc-who">Staff</span></li><li><span class="uc-no">Use Case 7</span><span class="uc-name">View Reservation Calendar</span><span class="uc-who">Both</span></li><li><span class="uc-no">Use Case 8</span><span class="uc-name">View Notifications</span><span class="uc-who">Both</span></li><li><span class="uc-no">Use Case 9</span><span class="uc-name">Manage Resources</span><span class="uc-who">Admin</span></li><li><span class="uc-no">Use Case 10</span><span class="uc-name">Process Reservation</span><span class="uc-who">Admin</span></li><li><span class="uc-no">Use Case 11</span><span class="uc-name">Generate Usage Report</span><span class="uc-who">Admin</span></li></ol>
+      </article>
+    </div>
+
+    <article class="uc-diagram rv" style="--i:2">
+      <div class="uc-head"><h3>Use Case Diagram · Iteration 1</h3><span class="uc-tag is-blue">Click diagram to zoom</span></div>
+      <figure class="fig uc-fig"><div class="frame"><img src="assets/fig-use-case-iteration-1.png" alt="Use case diagram for the Shared Resource Reservation System, Iteration 1: Staff and Admin actors with Login, Register, Manage Profile, Manage Reservation which includes Check Resource Availability, Manage Waiting List, View Reservation Calendar, View Notifications, Manage Resources, Process Reservation and Generate Usage Report" width="2000" height="1760"></div><figcaption>Use case diagram · Shared Resource Reservation System</figcaption></figure>
+    </article>
   </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 4 §4.2.5–4.2.6, PRD v2.20</span><span class="count"></span></footer>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Ini rajah use case daripada Chapter 4: dua aktor, Staff dan Admin, dan sepuluh use case. Selepas Chapter 4, saya menambah <strong>UC11 Manage Users</strong> untuk Admin menyahaktifkan staf yang berhenti, serta halaman pendaftaran untuk staf. Kedua-duanya ditanda sebagai tambahan.</p>
-    <p>Use case paling kritikal ialah <strong>UC03, Manage Reservation</strong>, kerana semua fungsi lain bergantung padanya. Staf memilih slot, sehingga sepuluh tarikh, masa dan tajuk, dan menambah peralatan jika perlu. Kemudian sistem menyemak kekosongan melalui UC04. Jika lulus, tempahan menjadi Pending dengan nombor rujukan dan Admin dimaklumkan. Jika bertindih, tiada tempahan dicipta dan staf boleh masuk senarai menunggu.</p>
-    <p><em>Peralihan:</em> Seterusnya, reka bentuk.</p>
+    <p>This slide shows what Iteration 1 found. I interviewed the RAC IT Executive face to face with 25 questions in nine themes, and reviewed the IT equipment loan form. Chapter 1 planned three roles, but the analysis showed one Admin role can approve both rooms and equipment, so the model has two actors: Staff and Admin.</p>
+    <p>I used the user-goal technique and content analysis to turn those answers into 16 functional and 4 non-functional requirements. The diagram has 11 use cases. The most important is Manage Reservation, which always includes Check Resource Availability, so two people can never book the same room at 10 am.</p>
   </aside>
 </section>
 
