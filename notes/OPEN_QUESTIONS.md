@@ -6,9 +6,9 @@ Each item appears on the slides as `[[TO CONFIRM]]` or `[[PENDING]]` until it is
 
 | # | Item | Status |
 |---|---|---|
-| A1 | Presented to: evaluator name and title | Not in any document |
+| A1 | Presented to: evaluator name and title | **Resolved 16 Dec 2026:** Ts. Dr. Maslina binti Abdul Aziz |
 | A2 | Slot length in minutes | **Resolved 16 Dec 2026:** 15 minutes |
-| A3 | Presentation date | Not in any document |
+| A3 | Presentation date | **Resolved 16 Dec 2026:** 17 December 2026 |
 | A4 | Course code CSP650 | **Resolved 16 Dec 2026:** CSP650 confirmed by the owner |
 
 ## B. Conflicts between documents

@@ -324,3 +324,37 @@ aside.speaker-notes { display: none; }
   .hud, .notes-panel, .overlay, .skip-link { display: none !important; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ---------- Slide 1: title, gradient treatment ---------- */
+.slide-title {
+  background:
+    radial-gradient(900px 620px at 92% 108%, rgba(240,144,26,.42), transparent 62%),
+    radial-gradient(760px 560px at 6% -8%, rgba(92,112,230,.45), transparent 60%),
+    linear-gradient(135deg, #0f1650 0%, var(--rac-blue) 52%, #2e3fb0 100%);
+}
+.slide-title::before { display: none; }
+.slide-title::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px;
+  background: linear-gradient(90deg, var(--rac-orange), #ffc46b 45%, transparent 100%);
+}
+.slide-title .title-grid { grid-template-columns: 1fr 340px; gap: 96px; }
+.slide-title .title-h1 {
+  font-size: 68px; line-height: 1.06; max-width: 1180px; color: #fff;
+}
+.slide-title .title-h1 .grad {
+  background: linear-gradient(90deg, #ffb347 0%, var(--rac-orange) 50%, #ffd27a 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.slide-title .title-meta { margin-top: 48px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.16); }
+.slide-title .slide-footer { border-top-color: transparent; }
+.portrait-card {
+  margin: 0; justify-self: end; padding: 8px; border-radius: 22px;
+  background: linear-gradient(160deg, var(--rac-orange), rgba(255,255,255,.25) 55%, rgba(255,255,255,.06));
+  box-shadow: 0 24px 60px rgba(5,9,40,.45);
+}
+.portrait-card .portrait {
+  display: block; width: 300px; max-width: none; aspect-ratio: 4/5;
+  border: 0; border-radius: 16px; object-fit: cover;
+}
+@media print { .slide-title .title-h1 .grad { color: var(--rac-orange); background: none; } }
