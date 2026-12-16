@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261217e">
+<link rel="stylesheet" href="style.css?v=20261217f">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -365,27 +365,35 @@
 </section>
 
 <!-- 08 · Live system -->
-<section class="slide theme-dark" data-time="120" aria-label="Slide 8: Live system">
+<section class="slide theme-dark slide-live" data-time="120" aria-label="Slide 8: Live system">
   <p class="kicker rv" style="--i:0">08 · Live System</p>
   <h2 class="headline rv" style="--i:1">Live at <em>racsystem.vercel.app</em></h2>
-  <div class="body" style="grid-template-columns: 2fr 1fr; margin-top:30px">
-    <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:22px 18px; align-content:start">
-      <figure class="fig rv" style="--i:2"><div class="shot"><img src="assets/shot-login.webp" alt="Live system: sign-in page with RAC email and password and the demo accounts list" width="1600" height="1000"></div><figcaption>Sign in</figcaption></figure>
-      <figure class="fig rv" style="--i:3"><div class="shot"><img src="assets/shot-calendar-staff.webp" alt="Live system: staff week calendar showing bookings by room" width="1600" height="1000"></div><figcaption>Calendar · Staff</figcaption></figure>
-      <figure class="fig rv" style="--i:4"><div class="shot"><img src="assets/shot-my-bookings.webp" alt="Live system: My Bookings list with reference numbers and status" width="1600" height="1000"></div><figcaption>My Bookings</figcaption></figure>
-      <figure class="fig rv" style="--i:5"><div class="shot"><img src="assets/shot-approvals.webp" alt="Live system: admin approvals with separate room and equipment sections and a late return" width="1600" height="1000"></div><figcaption>Approvals · Admin</figcaption></figure>
-      <figure class="fig rv" style="--i:6"><div class="shot"><img src="assets/shot-dashboard.webp" alt="Live system: admin dashboard with today's summary, period statistics, monthly trend and CSV and PDF export" width="1600" height="1000"></div><figcaption>Dashboard · Admin</figcaption></figure>
-      <figure class="fig rv" style="--i:7"><div class="shot"><img src="assets/shot-users.webp" alt="Live system: Manage Users page listing accounts with role and status" width="1600" height="1000"></div><figcaption>Manage Users · Admin</figcaption></figure>
-    </div>
-    <div class="stack">
-      <p class="note rv" style="--i:3"><strong>Demo script</strong> · demo accounts are on the login page</p>
-      <ol class="flow rv" style="--i:4">
-        <li>Staff: open the week calendar</li>
-        <li>Book a room + projector → reference number</li>
-        <li>Admin: approve room, reject equipment with a reason</li>
-        <li>Dashboard: export CSV or PDF</li>
+  <div class="live-grid">
+    <div class="live-side">
+      <p class="live-lead rv" style="--i:2">One web platform for RAC: <b>Staff</b> book meeting rooms and IT equipment, <b>Admin</b> approves, confirms returns and exports reports.</p>
+      <p class="live-label rv" style="--i:3">Demo script · demo accounts are on the login page</p>
+      <ol class="live-steps rv" style="--i:3">
+        <li><span>01</span><div><b>Staff</b> opens the week calendar</div></li>
+        <li><span>02</span><div>Books a room + projector &rarr; <b>reference number</b></div></li>
+        <li><span>03</span><div><b>Admin</b> approves the room, rejects the equipment with a reason</div></li>
+        <li><span>04</span><div><b>Dashboard</b>: export CSV or PDF</div></li>
       </ol>
-      <div class="card rv" style="--i:5"><p><strong>No network?</strong> Use these screens and appendix B5 (key <kbd>B</kbd>).</p></div>
+      <a class="live-open rv" style="--i:4" href="https://racsystem.vercel.app" target="_blank" rel="noopener">Open live system &#8599;</a>
+      <p class="live-fallback rv" style="--i:5"><b>No network?</b> Use these screens and appendix B5 (key <kbd>B</kbd>).</p>
+    </div>
+    <div class="live-view rv" style="--i:3">
+      <div class="live-tabs" role="group" aria-label="Choose a screen">
+        <button type="button" class="live-tab is-on" aria-pressed="true" data-src="assets/shot-login.webp" data-alt="Live system: sign-in page with RAC email and password and the demo accounts list" data-cap="Sign in">Sign in</button>
+        <button type="button" class="live-tab" aria-pressed="false" data-src="assets/shot-calendar-staff.webp" data-alt="Live system: staff week calendar showing bookings by room" data-cap="Calendar · Staff">Calendar</button>
+        <button type="button" class="live-tab" aria-pressed="false" data-src="assets/shot-my-bookings.webp" data-alt="Live system: My Bookings list with reference numbers and status" data-cap="My Bookings">My Bookings</button>
+        <button type="button" class="live-tab" aria-pressed="false" data-src="assets/shot-approvals.webp" data-alt="Live system: admin approvals with separate room and equipment sections and a late return" data-cap="Approvals · Admin">Approvals</button>
+        <button type="button" class="live-tab" aria-pressed="false" data-src="assets/shot-dashboard.webp" data-alt="Live system: admin dashboard with today's summary, period statistics, monthly trend and CSV and PDF export" data-cap="Dashboard · Admin">Dashboard</button>
+        <button type="button" class="live-tab" aria-pressed="false" data-src="assets/shot-users.webp" data-alt="Live system: Manage Users page listing accounts with role and status" data-cap="Manage Users · Admin">Manage Users</button>
+      </div>
+      <figure class="fig live-fig">
+        <div class="frame"><img src="assets/shot-login.webp" alt="Live system: sign-in page with RAC email and password and the demo accounts list" width="1600" height="1000"></div>
+        <figcaption>Sign in</figcaption>
+      </figure>
     </div>
   </div>
   <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
@@ -601,6 +609,6 @@
   <figure><img alt=""><figcaption></figcaption></figure>
 </div>
 
-<script src="deck.js?v=20261216g"></script>
+<script src="deck.js?v=20261217a"></script>
 </body>
 </html>

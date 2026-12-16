@@ -311,6 +311,24 @@
     });
   });
 
+  /* ---------- Slaid Live System: tab tukar gambar ---------- */
+  Array.prototype.forEach.call(stage.querySelectorAll(".live-view"), function (view) {
+    var img = view.querySelector(".frame img");
+    var cap = view.querySelector("figcaption");
+    var tabs = view.querySelectorAll(".live-tab");
+    Array.prototype.forEach.call(tabs, function (tab) {
+      tab.addEventListener("click", function () {
+        Array.prototype.forEach.call(tabs, function (t) { t.classList.remove("is-on"); t.setAttribute("aria-pressed", "false"); });
+        tab.classList.add("is-on");
+        tab.setAttribute("aria-pressed", "true");
+        img.src = tab.getAttribute("data-src");
+        img.alt = tab.getAttribute("data-alt");
+        img.setAttribute("aria-label", "Enlarge: " + img.alt);
+        cap.textContent = tab.getAttribute("data-cap");
+      });
+    });
+  });
+
   /* ---------- Start ---------- */
   current = fromHash();
   show(current, { instant: true });
