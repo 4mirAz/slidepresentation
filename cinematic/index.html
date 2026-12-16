@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261217c">
+<link rel="stylesheet" href="style.css?v=20261217d">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -364,106 +364,9 @@
   </aside>
 </section>
 
-<!-- 08 · Design -->
-<section class="slide theme-soft" data-time="90" aria-label="Slide 8: Design">
-  <p class="kicker rv" style="--i:0">08 · Design</p>
-  <h2 class="headline rv" style="--i:1">Eight classes, nine tables, and the rules <em>live in the database</em></h2>
-  <div class="body" style="grid-template-columns: 1fr 1fr 0.95fr; margin-top:36px; gap:28px">
-    <figure class="fig rv" style="--i:2">
-      <div class="frame" style="height: 300px"><img src="assets/fig-4-4-conceptual.webp" alt="Conceptual database model: profiles, reservations, rooms, equipments, notifications, approval sections, reservation items and waiting list with their relationships" width="1969" height="1029"></div>
-      <figcaption>Figure 4.4 · Conceptual model</figcaption>
-      <div class="frame" style="height: 300px; margin-top:8px"><img src="assets/fig-4-7-design-class.webp" alt="Design class diagram with attributes, data types and methods such as submitBooking and checkRoomConflict" width="2200" height="1124"></div>
-      <figcaption>Figure 4.7 · Design class diagram</figcaption>
-    </figure>
-    <figure class="fig rv" style="--i:3">
-      <div class="frame" style="height: 652px"><img src="assets/fig-4-5-logical.webp" alt="Logical database model listing the columns, data types, primary keys and foreign keys of each table" width="2200" height="3163"></div>
-      <figcaption>Figure 4.5 · Logical model</figcaption>
-    </figure>
-    <div class="stack">
-      <p class="note rv" style="--i:4"><strong>Database functions</strong> (Supabase PostgreSQL)</p>
-      <div class="chips rv" style="--i:5; flex-direction:column; align-items:flex-start">
-        <span class="chip">check_room_conflict()</span>
-        <span class="chip">check_equipment_available()</span>
-        <span class="chip">create_reservations()</span>
-        <span class="chip">recalculate_reservation_status()</span>
-        <span class="chip">process_waiting_list()</span>
-        <span class="chip">generate_reference_number()</span>
-      </div>
-      <p class="note rv" style="--i:6">Check constraints fix roles, statuses and the 30-minute to 8-hour duration. Trigger <code>handle_new_user()</code> creates every Staff profile.</p>
-    </div>
-  </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 4 §4.3.1–4.3.2</span><span class="count"></span></footer>
-  <aside class="speaker-notes">
-    <p>Dalam Fasa 3, pangkalan data direka pada tiga aras: konseptual, logikal dan fizikal di Supabase PostgreSQL. Domain class diagram ada <strong>lapan kelas utama</strong>, dan sistem akhir ada <strong>sembilan jadual</strong>, termasuk activity_logs untuk audit.</p>
-    <p>Yang penting, <strong>peraturan perniagaan dikuatkuasakan dalam database sendiri</strong>, bukan hanya di skrin. Contohnya, check_room_conflict mengesan pertindihan, create_reservations mencipta semua tempahan dalam satu transaksi, dan recalculate_reservation_status mengira status keseluruhan. Ini memastikan peraturan tetap dipatuhi walaupun seseorang cuba memintas skrin. Design class diagram pula memetakan setiap kaedah kepada server action atau fungsi database.</p>
-    <p><em>Peralihan:</em> Seterusnya, prototaip.</p>
-  </aside>
-</section>
-
-<!-- 09 · Prototype and feedback -->
-<section class="slide theme-dark" data-time="60" aria-label="Slide 9: Prototype and feedback">
-  <p class="kicker rv" style="--i:0">09 · Prototype &amp; Feedback</p>
-  <h2 class="headline rv" style="--i:1">Iteration 1 covered all <em>11 interfaces</em>; stakeholder feedback is still being recorded</h2>
-  <div class="body" style="grid-template-columns: 1.5fr 1fr; margin-top:36px">
-    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:20px; align-content:start">
-      <figure class="fig rv" style="--i:2"><div class="shot"><img src="assets/it1-calendar.webp" alt="Iteration 1 screen: staff reservation calendar in week view" width="1400" height="840"></div><figcaption>Iteration 1 · Calendar (Fig 4.9)</figcaption></figure>
-      <figure class="fig rv" style="--i:3"><div class="shot"><img src="assets/it1-room-booking.webp" alt="Iteration 1 screen: room reservation page with date and time slot selection" width="1400" height="840"></div><figcaption>Iteration 1 · Room reservation (Fig 4.10)</figcaption></figure>
-      <figure class="fig rv" style="--i:4"><div class="shot"><img src="assets/it1-conflict.webp" alt="Iteration 1 screen: Schedule Conflict Detected message with a join waiting list option" width="1400" height="840"></div><figcaption>Iteration 1 · Conflict message (Fig 4.19)</figcaption></figure>
-      <figure class="fig rv" style="--i:5"><div class="shot"><img src="assets/it1-approvals.webp" alt="Iteration 1 screen: admin approvals page with separate room and equipment sections" width="1400" height="840"></div><figcaption>Iteration 1 · Approvals (Fig 4.14)</figcaption></figure>
-    </div>
-    <div class="stack">
-      <div class="card rv" style="--i:6"><h3>Method</h3><p>Live demo with the stakeholder at RAC, then a Google Form per use case (Chapter 3 §3.4.5).</p></div>
-      <table class="data rv" style="--i:7">
-        <tbody>
-          <tr><td>Iteration 1 feedback</td><td><span class="tbc">[[PENDING]]</span></td></tr>
-          <tr><td>Iteration 2 changes</td><td><span class="tbc">[[PENDING]]</span></td></tr>
-          <tr><td>Status</td><td><span class="badge badge-progress">In progress</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 3 §3.4, Chapter 4 §4.3.4–4.3.6</span><span class="count"></span></footer>
-  <aside class="speaker-notes">
-    <p>Iterasi 1 prototaip meliputi semua keperluan dalam SRS, dengan <strong>sebelas antara muka</strong>, dari log masuk hingga laporan. Ini antara skrin Iterasi 1 daripada Chapter 4: kalendar, halaman tempahan bilik, mesej konflik dan halaman kelulusan Admin.</p>
-    <p>Untuk maklum balas, kaedahnya demonstrasi langsung dengan stakeholder di pejabat RAC, diikuti borang Google untuk setiap use case. Saya jujur di sini: <strong>maklum balas Iterasi 1 dan perubahan Iterasi 2 belum direkodkan dalam laporan</strong>, jadi ia ditanda pending dan sedang dalam proses.</p>
-    <p><em>Peralihan:</em> Seterusnya, Fasa 4, pembinaan.</p>
-  </aside>
-</section>
-
-<!-- 10 · Construction -->
-<section class="slide theme-light" data-time="90" aria-label="Slide 10: Construction">
-  <p class="kicker rv" style="--i:0">10 · Construction</p>
-  <h2 class="headline rv" style="--i:1">Double booking is <em>impossible at the database level</em></h2>
-  <div class="body" style="grid-template-columns: 0.62fr 1.6fr; margin-top:30px; gap:40px">
-    <figure class="fig rv" style="--i:2">
-      <div class="frame" style="height: 650px"><img src="assets/fig-4-16-architecture.webp" alt="System architecture: Staff and Admin browsers connect over HTTPS to Next.js on Vercel (proxy, pages, server actions with Zod), which talks to Supabase Auth and PostgreSQL with row level security; GitHub pushes trigger deployment" width="1646" height="2232"></div>
-      <figcaption>Figure 4.16 · Architecture</figcaption>
-    </figure>
-    <div class="stack" style="gap:22px">
-      <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:20px">
-        <div class="card rv" style="--i:3"><span class="num">01 · CONFLICT</span><p>Lock, check, then save all dates in one transaction.</p></div>
-        <div class="card rv" style="--i:4"><span class="num">02 · PART APPROVAL</span><p>Room and equipment decided separately; rejection needs a reason.</p></div>
-        <div class="card rv" style="--i:5"><span class="num">03 · CANCEL + QUEUE</span><p>Cancel directly above 2 hours; FIFO queue, 2 hours to claim.</p></div>
-      </div>
-      <pre class="code rv" style="--i:6"><span class="k">-- check_room_conflict(): two ranges overlap when</span>
-and r.status in ('pending', 'approved')
-and s.status &lt;&gt; 'rejected'
-and r.start_at &lt; p_end
-and r.end_at   &gt; p_start</pre>
-      <div class="card rv" style="--i:7"><span class="num">SECURITY</span><p>Supabase Auth · <strong>@rac.gov.my</strong> checked in app, database and auth hook · RLS on every table · role checked on the server</p></div>
-    </div>
-  </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 4 §4.4.1–4.4.3 (Figure 4.17)</span><span class="count"></span></footer>
-  <aside class="speaker-notes">
-    <p>Ini seni bina sistem. Pengguna menggunakan pelayar; Next.js di Vercel mengurus halaman dan server action dengan semakan Zod; Supabase menyediakan Auth, PostgreSQL, fungsi database dan Row Level Security.</p>
-    <p>Tiga fungsi utama menyelesaikan masalah dalam Chapter 1. <strong>Satu, pengesanan konflik</strong>: dua julat bertindih jika masa mula sedia ada sebelum masa tamat yang diminta, dan masa tamat sedia ada selepas masa mula yang diminta. Sumber dikunci dan semua tempahan dicipta dalam satu transaksi. <strong>Dua, kelulusan ikut bahagian</strong>, dengan sebab penolakan wajib. <strong>Tiga</strong>, pembatalan dua jam dan senarai menunggu FIFO. Untuk keselamatan, domain rac.gov.my disemak di tiga tempat, dan RLS aktif pada semua jadual.</p>
-    <p><em>Peralihan:</em> Sekarang, demo langsung.</p>
-  </aside>
-</section>
-
-<!-- 11 · Live system -->
-<section class="slide theme-dark" data-time="120" aria-label="Slide 11: Live system">
-  <p class="kicker rv" style="--i:0">11 · Live System</p>
+<!-- 08 · Live system -->
+<section class="slide theme-dark" data-time="120" aria-label="Slide 8: Live system">
+  <p class="kicker rv" style="--i:0">08 · Live System</p>
   <h2 class="headline rv" style="--i:1">Live at <em>racsystem.vercel.app</em></h2>
   <div class="body" style="grid-template-columns: 2fr 1fr; margin-top:30px">
     <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:22px 18px; align-content:start">
@@ -472,7 +375,7 @@ and r.end_at   &gt; p_start</pre>
       <figure class="fig rv" style="--i:4"><div class="shot"><img src="assets/shot-my-bookings.webp" alt="Live system: My Bookings list with reference numbers and status" width="1600" height="1000"></div><figcaption>My Bookings</figcaption></figure>
       <figure class="fig rv" style="--i:5"><div class="shot"><img src="assets/shot-approvals.webp" alt="Live system: admin approvals with separate room and equipment sections and a late return" width="1600" height="1000"></div><figcaption>Approvals · Admin</figcaption></figure>
       <figure class="fig rv" style="--i:6"><div class="shot"><img src="assets/shot-dashboard.webp" alt="Live system: admin dashboard with today's summary, period statistics, monthly trend and CSV and PDF export" width="1600" height="1000"></div><figcaption>Dashboard · Admin</figcaption></figure>
-      <figure class="fig rv" style="--i:7"><div class="shot"><img src="assets/shot-users.webp" alt="Live system: Manage Users page listing accounts with role and status" width="1600" height="1000"></div><figcaption>Manage Users · <span class="badge badge-new">after Ch 4</span></figcaption></figure>
+      <figure class="fig rv" style="--i:7"><div class="shot"><img src="assets/shot-users.webp" alt="Live system: Manage Users page listing accounts with role and status" width="1600" height="1000"></div><figcaption>Manage Users · Admin</figcaption></figure>
     </div>
     <div class="stack">
       <p class="note rv" style="--i:3"><strong>Demo script</strong> · demo accounts are on the login page</p>
@@ -485,44 +388,47 @@ and r.end_at   &gt; p_start</pre>
       <div class="card rv" style="--i:5"><p><strong>No network?</strong> Use these screens and appendix B5 (key <kbd>B</kbd>).</p></div>
     </div>
   </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: live system, screenshots taken 16 Dec 2026</span><span class="count"></span></footer>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Sekarang saya tunjukkan sistem sebenar di <strong>racsystem.vercel.app</strong>. Akaun demo tersedia di halaman log masuk.</p>
-    <p><strong>Pertama</strong>, saya log masuk sebagai Staff dan buka kalendar minggu; tempahan orang lain hanya kelihatan sebagai Reserved. <strong>Kedua</strong>, saya pilih slot kosong dan tempah bilik bersama projektor, dan sistem memberi nombor rujukan. <strong>Ketiga</strong>, saya tukar ke Admin, luluskan bahagian bilik dan tolak bahagian peralatan dengan sebab. <strong>Keempat</strong>, saya buka Dashboard dan eksport CSV atau PDF.</p>
-    <p>Jika internet bermasalah, saya gunakan tangkapan skrin di slaid ini dan lampiran B5.</p>
-    <p><em>Peralihan:</em> Akhir sekali, keputusan dan kesimpulan.</p>
+    <p>Now I will show the real system at racsystem.vercel.app. Demo accounts are listed on the login page.</p>
+    <p>First, I sign in as Staff and open the week calendar; other people's bookings only show as Reserved. Second, I pick a free slot and book a room with a projector, and the system gives a reference number. Third, I switch to Admin, approve the room part and reject the equipment part with a reason. Fourth, I open the Dashboard and export CSV or PDF.</p>
+    <p>If the internet fails, I use the screenshots on this slide and appendix B5.</p>
   </aside>
 </section>
 
-<!-- 12 · Results and conclusion -->
-<section class="slide theme-blue" data-time="60" aria-label="Slide 12: Results, conclusion and next steps">
-  <p class="kicker rv" style="--i:0">12 · Results, Conclusion &amp; Next Steps</p>
-  <h2 class="headline rv" style="--i:1">The system is live; <em>stakeholder validation</em> is the remaining step</h2>
-  <div class="body" style="grid-template-columns: 1.35fr 1fr auto; margin-top:34px; gap:36px">
-    <table class="data rv" style="--i:2">
-      <thead><tr><th>Objective</th><th>Status</th></tr></thead>
-      <tbody>
-        <tr><td><strong>O1</strong> Identify · 16 FR, 4 NFR, 10 use cases</td><td><span class="badge badge-ok">Achieved</span></td></tr>
-        <tr><td><strong>O2</strong> Design · database, class diagram, prototype</td><td><span class="badge badge-ok">Achieved</span><br><span class="badge badge-progress" style="margin-top:8px">Feedback in progress</span></td></tr>
-        <tr><td><strong>O3</strong> Develop · system live on Vercel</td><td><span class="badge badge-ok">Built</span><br><span class="badge badge-pending" style="margin-top:8px">Final review pending</span></td></tr>
-      </tbody>
-    </table>
-    <div class="stack">
-      <div class="card rv" style="--i:3"><h3>Limitations</h3><p>No email verification at sign-up · in-system notifications only · free-tier limits <span class="cite">PRD §14 · Chapter 5 <span class="tbc">[[PENDING]]</span></span></p></div>
-      <div class="card rv" style="--i:4"><h3>Next steps</h3><p>Record stakeholder feedback and final review · user testing (SUS, booking time, approval time) · recurring bookings</p></div>
+<!-- 09 · Thank you -->
+<section class="slide theme-light slide-thanks" data-time="30" aria-label="Slide 9: Thank you and questions">
+  <header class="cover-top rv" style="--i:0">
+    <div class="cover-brand">
+      <img src="assets/rac-logo.webp" alt="Railway Assets Corporation logo" width="241" height="74">
+      <span class="cover-pill">CSP650 · Project Progress Presentation</span>
     </div>
-    <div class="stack rv" style="--i:5; justify-items:center; text-align:center">
-      <div class="qr"><img src="assets/qr-live-system.svg" alt="QR code linking to https://racsystem.vercel.app" width="220" height="220"></div>
-      <p class="note">Scan for the live system</p>
-      <p style="font: 800 54px/1 var(--font-display); margin: 26px 0 0">Thank you</p>
-      <p class="note">Questions &amp; answers</p>
+    <span class="cover-meta">17 December 2026</span>
+  </header>
+  <div class="ty-grid">
+    <div class="ty-main">
+      <p class="pb-kicker rv" style="--i:1">09 · Thank You</p>
+      <h2 class="ty-h rv" style="--i:2"><span class="grad">Thank You</span></h2>
+      <p class="ty-qa rv" style="--i:3">Questions &amp; Answers</p>
+      <span class="cover-rule rv" style="--i:3"></span>
+      <p class="cover-lead rv" style="--i:4">Shared Resource Reservation System for Railway Assets Corporation (RAC): one web platform to book meeting rooms and borrow IT equipment.</p>
+      <div class="cover-people rv" style="--i:5">
+        <div class="person"><span class="label">Presented by</span><strong>Muhammad Amir Azib bin Masri</strong></div>
+        <div class="person"><span class="label">Project supervisor</span><strong>Dr. Nor Shahida binti Mohamad Yusop</strong></div>
+      </div>
     </div>
+    <aside class="ty-card rv" style="--i:4" aria-label="Live system link">
+      <span class="label">Try the live system</span>
+      <div class="ty-qr"><img src="assets/qr-live-system.svg" alt="QR code linking to https://racsystem.vercel.app" width="260" height="260"></div>
+      <strong class="ty-url">racsystem.vercel.app</strong>
+      <p>Scan to open the system on your phone or laptop.</p>
+    </aside>
   </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 4 §4.5, PRD §2, §13–14</span><span class="count"></span></footer>
+  <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Kesimpulannya, <strong>objektif pertama tercapai</strong>: 16 keperluan fungsian, empat bukan fungsian dan sepuluh use case. <strong>Objektif kedua tercapai</strong> dari segi reka bentuk, tetapi rekod maklum balas stakeholder masih dalam proses. <strong>Objektif ketiga</strong>: sistem sudah dibangunkan dan live, tetapi semakan akhir bersama stakeholder masih pending.</p>
-    <p>Had yang direkodkan dalam PRD termasuk tiada pengesahan emel semasa pendaftaran, dan notifikasi hanya dalam sistem. Untuk kerja akan datang, saya mencadangkan ujian pengguna seperti skor SUS dan masa tempahan, serta tempahan berulang automatik.</p>
-    <p>Kod QR ini membawa ke sistem live. <strong>Terima kasih</strong>, dan saya sedia menjawab soalan.</p>
+    <p>That brings me to the end of my presentation. Thank you for your time and attention.</p>
+    <p>To sum up: RAC staff currently book rooms and IT equipment through WhatsApp, paper and verbal requests, which leads to double bookings and lost records. My system brings both into one web platform with real-time availability checks, Admin approval and usage reports. It is already live at racsystem.vercel.app, and you can scan the QR code to try it.</p>
+    <p>I am happy to take any questions now.</p>
   </aside>
 </section>
 
