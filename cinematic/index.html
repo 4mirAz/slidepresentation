@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261216m">
+<link rel="stylesheet" href="style.css?v=20261216n">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -174,7 +174,7 @@
 <section class="slide theme-light slide-lit" data-time="60" aria-label="Slide 4: Literature review">
   <header class="pb-head rv" style="--i:0">
     <div>
-      <p class="pb-kicker">04 · Literature Review Table (1 of 2)</p>
+      <p class="pb-kicker">04 · Literature Review Table</p>
       <h2 class="pb-title">Resource Sharing, Reservation &amp; <span class="pb-accent">Centralized Database Studies</span></h2>
     </div>
     <span class="pb-tag">Chapter 2 · Literature Review</span>
@@ -222,7 +222,7 @@
 <section class="slide theme-dark slide-method" data-time="60" aria-label="Slide 5: Methodology">
   <header class="pb-head rv" style="--i:0">
     <div>
-      <p class="pb-kicker">05 · Research Methodology · Methodology Adaptation</p>
+      <p class="pb-kicker">05 · Research Methodology (1 of 2) · Methodology Adaptation</p>
       <h2 class="pb-title">Fauzi et al. (2023) → <span class="pb-accent">Modified Rapid Application Development</span></h2>
     </div>
     <span class="pb-tag">★ Adapted · 4 phases, Cutover excluded</span>
@@ -263,51 +263,62 @@
   </aside>
 </section>
 
-<!-- 06 · Literature review table 2 of 2 -->
-<section class="slide theme-light slide-lit" data-time="60" aria-label="Slide 6: Literature review table 2 of 2">
+<!-- 06 · Project methodology table (Table 3.1) -->
+<section class="slide theme-light slide-lit slide-mtable" data-time="60" aria-label="Slide 6: Project methodology table">
   <header class="pb-head rv" style="--i:0">
     <div>
-      <p class="pb-kicker">06 · Literature Review Table (2 of 2)</p>
-      <h2 class="pb-title">Real-Time Checking, Reporting &amp; <span class="pb-accent">Room Scheduling Studies</span></h2>
+      <p class="pb-kicker">06 · Research Methodology (2 of 2) · Chapter 3 Table 3.1</p>
+      <h2 class="pb-title">Table 3.1: <span class="pb-accent">Project Methodology</span></h2>
     </div>
-    <span class="pb-tag">Chapter 1 &amp; 2 · Literature Review</span>
+    <span class="pb-tag">★ Stack · Next.js + Supabase + Vercel</span>
   </header>
   <div class="lr-wrap rv" style="--i:1">
-    <table class="lr-table">
-      <colgroup><col style="width:23%"><col style="width:17%"><col style="width:44%"><col style="width:16%"></colgroup>
-      <thead><tr><th>Name of paper</th><th>Paper area</th><th>Summary &amp; relevance to SRRS</th><th class="lr-ref-h">References</th></tr></thead>
+    <table class="lr-table mt-table">
+      <colgroup><col style="width:15%"><col style="width:28%"><col style="width:20%"><col style="width:21%"><col style="width:16%"></colgroup>
+      <thead><tr><th>Phase</th><th>Activities</th><th>Tools / Techniques</th><th>Deliverables</th><th class="lr-ref-h">Objectives</th></tr></thead>
       <tbody>
         <tr class="rv" style="--i:2">
-          <td class="lr-name"><span class="lr-no">05</span>Modeling and Simulation of the Bottlenecks of an Online Reservation System</td>
-          <td class="lr-area"><span class="lr-tag t-web">Real-Time</span><span>Real-Time Availability Checking</span></td>
-          <td class="lr-sum"><ul><li>Verifying timeslots against the database <b>in real time</b> helps organizations optimize asset usage.</li><li>Real-time checks <b>prevent duplicate bookings</b>, which manual paper records and logbooks cannot do.</li><li><b>Relevance:</b> SRRS checks if a room or device is free before a booking is completed and alerts the user right away.</li></ul></td>
-          <td class="lr-ref"><strong>Conti, J. C. et al.<br>(2019)</strong><span>Winter Simulation Conference</span></td>
+          <td class="mt-phase"><span class="lr-no">Phase 1</span>Initial Planning</td>
+          <td class="mt-list"><ol><li>Conduct informal interview at RAC</li><li>Conduct literature review</li><li>Identify and select project methodology</li></ol></td>
+          <td class="mt-list mt-tools"><ul><li>Semi-structured interview</li><li>Document search (Google Scholar, IEEE Xplore)</li><li>Comparative methodology analysis</li></ul></td>
+          <td class="mt-list"><ol><li>Project Proposal</li><li>Literature review (Chapter 2)</li></ol></td>
+          <td class="lr-ref mt-objcell"><span class="mt-obj found">Foundational</span></td>
         </tr>
         <tr class="rv" style="--i:3">
-          <td class="lr-name"><span class="lr-no">06</span>An Overview of the Online Room Booking System for Higher Education Institutions</td>
-          <td class="lr-area"><span class="lr-tag t-share">Reporting</span><span>Automated Occupancy &amp; Management Reports</span></td>
-          <td class="lr-sum"><ul><li><b>Automated graphical reports</b> remove the need to calculate usage by hand from paper logs.</li><li>This <b>saves administrative time</b> and <b>reduces human error</b>.</li><li><b>Relevance:</b> The SRRS Admin dashboard turns booking records into daily and monthly usage charts.</li></ul></td>
-          <td class="lr-ref"><strong>Zakarija, I. et al.<br>(2025)</strong><span>MIPRO 2025 (IEEE)</span></td>
+          <td class="mt-phase"><span class="lr-no">Phase 2</span>Requirement Gathering &amp; Analysis</td>
+          <td class="mt-list"><ol><li>Prepare interview with RAC IT Executive</li><li>Conduct face-to-face interview</li><li>Collect related documents</li><li>Requirement analysis &amp; elicitation</li><li>Requirement modelling</li><li>Create requirement specification</li></ol></td>
+          <td class="mt-list mt-tools"><ul><li>Semi-structured interview</li><li>Document collection &amp; review</li><li>Content analysis</li><li>User-goal technique</li></ul></td>
+          <td class="mt-list"><ol><li>Activity Diagram</li><li>Use Case Diagram</li><li>Domain Class Diagram</li><li><b>Requirement Specification</b></li></ol></td>
+          <td class="lr-ref mt-objcell"><span class="mt-obj o1">Objective 1</span><span class="mt-otext">Identify the requirements for SRRS</span></td>
         </tr>
         <tr class="rv" style="--i:4">
-          <td class="lr-name"><span class="lr-no">07</span>Data Analytics and Machine Learning for Room Management System: A Conceptual Approach</td>
-          <td class="lr-area"><span class="lr-tag t-manual">Usage Analytics</span><span>Historical Scheduling Data &amp; Utilization</span></td>
-          <td class="lr-sum"><ul><li>Shared rooms and office equipment need <b>strong coordination between departments</b> to avoid scheduling conflicts.</li><li>Historical booking data shows which assets are <b>frequently requested</b> and which are <b>underused</b>.</li><li><b>Relevance:</b> SRRS usage records help RAC management plan allocation and budget instead of guessing.</li></ul></td>
-          <td class="lr-ref"><strong>Latifah, A. &amp; Ramelan, A.<br>(2022)</strong><span>ICISS 2022 (IEEE)</span></td>
+          <td class="mt-phase"><span class="lr-no">Phase 3</span>User Design<br>Iteration 1</td>
+          <td class="mt-list"><ol><li>Design the database</li><li>Create design class diagram &amp; application</li><li>Set up development environment</li><li>Create functional prototype</li><li>Test with stakeholder &amp; collect feedback</li><li>Refine prototype from feedback</li></ol></td>
+          <td class="mt-list mt-tools"><ul><li>Prototyping</li><li>Feedback Form (Google Form)</li></ul></td>
+          <td class="mt-list"><ol><li>Design Class Diagram</li><li>Prototype</li><li>Design Document</li><li>Relational Table</li></ol></td>
+          <td class="lr-ref mt-objcell"><span class="mt-obj o2">Objective 2</span><span class="mt-otext">Design SRRS</span></td>
         </tr>
         <tr class="rv" style="--i:5">
-          <td class="lr-name"><span class="lr-no">08</span>Development of Scheduling and Room Mapping Application: A Case Study of Practical Room in Higher Education</td>
-          <td class="lr-area"><span class="lr-tag t-db">Web System</span><span>Web-Based Scheduling &amp; Room Mapping</span></td>
-          <td class="lr-sum"><ul><li>A web system built with <b>Next.js</b> and <b>TypeScript</b> for both frontend and backend.</li><li>A <b>genetic algorithm</b> generates schedules while checking room availability, shift time and equipment needs.</li><li><b>Relevance:</b> Confirms Next.js and TypeScript as a reliable stack for SRRS.</li></ul></td>
-          <td class="lr-ref"><strong>Muttaqien, M. R. et al.<br>(2024)</strong><span>ICICyTA 2024 (IEEE)</span></td>
+          <td class="mt-phase"><span class="lr-no">Phase 3</span>User Design<br>Iteration N</td>
+          <td class="mt-list"><ol><li>Design database, class diagram &amp; environment</li><li>Create Iteration-N prototype</li><li>Test with stakeholder &amp; collect feedback</li><li>Refine Iteration-N prototype until approved</li></ol></td>
+          <td class="mt-list mt-tools"><ul><li>Prototyping</li><li>Feedback Form (Google Form)</li></ul></td>
+          <td class="mt-list"><ol><li>Design Class Diagram</li><li>Iteration-N Prototype</li><li>Design Document</li><li>Relational Table</li></ol></td>
+          <td class="lr-ref mt-objcell"><span class="mt-obj o2">Objective 2</span><span class="mt-otext">Design SRRS</span></td>
+        </tr>
+        <tr class="rv" style="--i:6">
+          <td class="mt-phase"><span class="lr-no">Phase 4</span>Construction</td>
+          <td class="mt-list"><ol><li>Develop the database</li><li>Develop the front-end interfaces</li><li>Develop the back-end logic</li></ol></td>
+          <td class="mt-list mt-tools"><ul><li><b>Next.js</b> &amp; <b>TypeScript</b></li><li><b>Supabase</b> (PostgreSQL)</li><li><b>Vercel</b></li></ul></td>
+          <td class="mt-list"><ol><li>Working database</li><li>Front-end interfaces</li><li>Back-end logic</li><li><b>Fully functional web system</b></li></ol></td>
+          <td class="lr-ref mt-objcell"><span class="mt-obj o3">Objective 3</span><span class="mt-otext">Develop SRRS</span></td>
         </tr>
       </tbody>
     </table>
   </div>
   <footer class="slide-footer"><span>SRRS · Railway Assets Corporation · Final Year Project</span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>This table covers four more studies. Conti and colleagues (2019) show that checking timeslots against the database in real time stops duplicate bookings. Imagine two staff both writing "Room A, 10 am" in a paper logbook: the system would block the second one immediately.</p>
-    <p>Zakarija and colleagues (2025) show that automatic reports save time and reduce human error, so the Admin no longer counts usage by hand. Latifah and Ramelan (2022) explain that past booking data reveals which rooms and devices are busy and which are rarely used. Finally, Muttaqien and colleagues (2024) built a room scheduling web system with Next.js and TypeScript, which supports my choice of technology.</p>
+    <p>This is Table 3.1 from Chapter 3. It shows what I do in each phase, how I do it, what I produce, and which objective it meets.</p>
+    <p>Phase 1, Initial Planning, is the foundation: an informal interview at RAC, a literature review and choosing RAD. Phase 2 meets Objective 1: I interviewed the RAC IT Executive, reviewed the IT loan form and produced the use case, activity and class diagrams and the requirement specification. Phase 3 meets Objective 2: I design the database and build a prototype, then test it with the stakeholder using a Google Form and refine it, repeating until it is approved. Phase 4 meets Objective 3: building the full system with Next.js, TypeScript, Supabase and Vercel.</p>
   </aside>
 </section>
 
