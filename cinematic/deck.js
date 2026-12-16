@@ -29,8 +29,15 @@
   var slotSeconds = (Number(stage.getAttribute("data-minutes")) || 15) * 60;
 
   /* ---------- Scale the 1920 x 1080 stage to the viewport ---------- */
+  // Skrin lebih lebar dari 16:9: pentas dilebarkan supaya latar slaid penuh ke tepi (tiada jalur hitam).
+  // Skrin lebih tinggi: kekal 1920 x 1080 supaya susunan tidak meregang.
   function fit() {
-    var scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    var vw = window.innerWidth, vh = window.innerHeight;
+    var wide = vw / vh > 1920 / 1080;
+    var w = wide ? Math.ceil(1080 * vw / vh) : 1920;
+    stage.style.width = w + "px";
+    stage.style.height = "1080px";
+    var scale = wide ? vh / 1080 : vw / 1920;
     stage.style.transform = "translate(-50%, -50%) scale(" + scale + ")";
   }
   window.addEventListener("resize", fit);

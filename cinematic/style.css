@@ -315,7 +315,7 @@ aside.speaker-notes { display: none; }
   @page { size: 1920px 1080px; margin: 0; }
   html, body { height: auto; overflow: visible; background: #fff; }
   .viewport { position: static; display: block; overflow: visible; }
-  .stage { position: static; transform: none !important; width: 1920px; height: auto; overflow: visible; background: none; }
+  .stage { position: static; transform: none !important; width: 1920px !important; height: auto !important; overflow: visible; background: none; }
   .slide, .slide.appendix {
     display: flex !important; position: relative; width: 1920px; height: 1080px;
     break-after: page; page-break-after: always; animation: none !important; clip-path: none !important;
