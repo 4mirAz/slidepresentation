@@ -325,39 +325,70 @@ aside.speaker-notes { display: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 
-/* ---------- Slide 1: title, gradient treatment ---------- */
-.slide-title {
+/* ---------- Slide 1: cover ---------- */
+.slide-cover {
+  padding: 52px 120px 112px;
   background:
-    radial-gradient(900px 620px at 92% 108%, rgba(240,144,26,.42), transparent 62%),
-    radial-gradient(760px 560px at 6% -8%, rgba(92,112,230,.45), transparent 60%),
-    linear-gradient(135deg, #0f1650 0%, var(--rac-blue) 52%, #2e3fb0 100%);
+    radial-gradient(rgba(36,48,144,.09) 1.4px, transparent 1.6px) 0 0 / 30px 30px,
+    radial-gradient(900px 640px at 0% 0%, rgba(92,112,230,.16), transparent 65%),
+    radial-gradient(1000px 700px at 100% 100%, rgba(240,144,26,.20), transparent 62%),
+    linear-gradient(160deg, #fbfaf7 0%, #f4f2fb 55%, #fdf3e6 100%);
 }
-.slide-title::before { display: none; }
-.slide-title::after {
-  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px;
-  background: linear-gradient(90deg, var(--rac-orange), #ffc46b 45%, transparent 100%);
+.slide-cover::before { display: none; }
+.cover-top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 22px; border-bottom: 1px solid var(--line-light); }
+.cover-brand { display: flex; align-items: center; gap: 26px; }
+.cover-brand img { height: 56px; width: auto; display: block; }
+.cover-pill {
+  font: 600 17px/1 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: #fff;
+  padding: 11px 18px; border-radius: 10px;
+  background: linear-gradient(90deg, var(--rac-blue-deep), var(--rac-blue) 60%, #3446c2);
+  box-shadow: 0 6px 18px rgba(36,48,144,.25);
 }
-.slide-title .title-grid { grid-template-columns: 1fr 340px; gap: 96px; }
-.slide-title .title-h1 {
-  font-size: 68px; line-height: 1.06; max-width: 1180px; color: #fff;
-}
-.slide-title .title-h1 .grad {
-  background: linear-gradient(90deg, #ffb347 0%, var(--rac-orange) 50%, #ffd27a 100%);
+.cover-meta { font: 500 18px/1 var(--font-mono); letter-spacing: .04em; color: var(--ink-soft); }
+
+.cover-grid { flex: 1; display: grid; grid-template-columns: 1fr 600px; gap: 70px; align-items: center; }
+.cover-eyebrow { font: 600 30px/1 var(--font-display); color: var(--ink-soft); margin: 0 0 18px; }
+.cover-h1 { font: 800 98px/1.0 var(--font-display); letter-spacing: -0.03em; color: var(--ink); margin: 0; text-wrap: balance; }
+.cover-h1 .grad {
+  background: linear-gradient(90deg, var(--rac-blue-deep) 0%, var(--rac-blue) 35%, #4a5de0 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
-.slide-title .title-meta { margin-top: 48px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.16); }
-.slide-title .slide-footer { border-top-color: transparent; }
-.portrait-card {
-  margin: 0; justify-self: end; padding: 8px; border-radius: 22px;
-  background: linear-gradient(160deg, var(--rac-orange), rgba(255,255,255,.25) 55%, rgba(255,255,255,.06));
-  box-shadow: 0 24px 60px rgba(5,9,40,.45);
+.cover-for { font: 700 40px/1.15 var(--font-display); color: var(--rac-orange-ink); margin: 20px 0 0; letter-spacing: -0.01em; }
+.cover-rule { display: block; width: 120px; height: 5px; border-radius: 3px; margin: 34px 0 28px; background: linear-gradient(90deg, var(--rac-orange), #ffc46b); }
+.cover-lead { font-size: 27px; line-height: 1.45; color: var(--ink-soft); margin: 0; max-width: 980px; }
+
+.cover-people { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 42px; max-width: 980px; }
+.cover-people .person {
+  display: grid; gap: 10px; padding: 20px 24px; border-radius: 14px;
+  background: rgba(255,255,255,.85); border: 1px solid var(--line-light);
+  box-shadow: 0 8px 24px rgba(17,22,51,.06);
 }
-.portrait-card .portrait {
-  display: block; width: 300px; max-width: none; aspect-ratio: 4/5;
-  border: 0; border-radius: 16px; object-fit: cover;
+.cover-people .person strong { font: 700 24px/1.25 var(--font-display); color: var(--ink); }
+.cover-people .person.is-accent { border-color: rgba(240,144,26,.55); background: linear-gradient(135deg, #fff, #fff4e4); }
+.slide-cover .label { font: 600 14px/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--rac-orange-ink); }
+
+.cover-card {
+  position: relative; display: grid; justify-items: center; text-align: center; gap: 12px;
+  padding: 44px 44px 30px; border-radius: 26px; color: #fff; overflow: hidden;
+  background:
+    radial-gradient(420px 300px at 100% 0%, rgba(240,144,26,.38), transparent 70%),
+    linear-gradient(155deg, #3446c2 0%, var(--rac-blue) 45%, var(--rac-blue-deep) 100%);
+  box-shadow: 0 30px 70px rgba(22,31,99,.35);
 }
-@media print { .slide-title .title-h1 .grad { color: var(--rac-orange); background: none; } }
+.cover-card .label { color: #ffc46b; margin-top: 10px; }
+.cover-photo { padding: 6px; border-radius: 22px; background: linear-gradient(160deg, var(--rac-orange), #ffd27a 50%, rgba(255,255,255,.35)); margin-bottom: 8px; }
+.cover-photo img { display: block; width: 210px; height: 262px; object-fit: cover; border-radius: 17px; background: #fff; }
+.cover-name { font: 800 31px/1.15 var(--font-display); letter-spacing: -0.01em; white-space: nowrap; }
+.cover-id { font: 600 18px/1 var(--font-mono); letter-spacing: .08em; padding: 8px 14px; border-radius: 8px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); }
+.cover-prog { margin: 6px 0 0; font-size: 19px; line-height: 1.4; color: #d9ddf2; max-width: 440px; }
+.cover-card-foot {
+  width: 100%; margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18);
+  display: flex; justify-content: center; align-items: center; gap: 14px; font: 500 17px/1 var(--font-mono); color: #eef0f8;
+}
+.cover-card-foot .label { margin: 0; }
+.slide-cover .slide-footer { border-top-color: transparent; }
+@media print { .cover-h1 .grad { color: var(--rac-blue); background: none; } }
 
 /* ---------- Subtle gradient touch on every slide ---------- */
 .slide::after {
