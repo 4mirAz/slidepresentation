@@ -323,33 +323,9 @@
 </section>
 
 
-<!-- 06 · Requirements -->
-<section class="slide theme-soft" data-time="90" aria-label="Slide 7: Requirements">
-  <p class="kicker rv" style="--i:0">07 · Requirements</p>
-  <h2 class="headline rv" style="--i:1">One interview and one loan form produced <em>16 functional requirements</em></h2>
-  <div class="body" style="grid-template-rows: auto 1fr; margin-top:40px">
-    <div class="stat-row">
-      <div class="card stat rv" style="--i:2"><span class="value" data-count="25">25</span><span class="label">interview questions in 9 themes</span></div>
-      <div class="card stat rv" style="--i:3"><span class="value" data-count="16">16</span><span class="label">functional requirements</span></div>
-      <div class="card stat rv" style="--i:4"><span class="value" data-count="4">4</span><span class="label">non-functional requirements</span></div>
-      <div class="card stat rv" style="--i:5"><span class="value" data-count="10">10</span><span class="label">business rules</span></div>
-    </div>
-    <div style="display:grid; grid-template-columns: 1fr 1.3fr; gap:36px">
-      <div class="card rv" style="--i:6"><h3>How</h3><ul><li>Semi-structured, face-to-face interview with the IT Executive, RAC</li><li>Review of the IT equipment loan form</li><li>Interview date: <span class="tbc">[[PENDING]]</span></li></ul></div>
-      <div class="card rv" style="--i:7"><h3>Key rules</h3><ul><li><strong>BR2</strong> 30 minutes to 8 hours, never in the past</li><li><strong>BR4</strong> no overlapping room reservations</li><li><strong>BR9</strong> direct cancel only &gt; 2 hours before start</li><li><strong>BR10</strong> waiting list FIFO, 2 hours to claim</li></ul></div>
-    </div>
-  </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 3 §3.3, Chapter 4 §4.2</span><span class="count"></span></footer>
-  <aside class="speaker-notes">
-    <p>Untuk Fasa 2, saya menjalankan temu bual separa berstruktur secara bersemuka dengan IT Executive RAC: <strong>25 soalan dalam sembilan tema</strong>. Saya juga menyemak Borang Pinjaman Barangan IT untuk mengenal pasti data yang perlu disimpan.</p>
-    <p>Hasilnya, <strong>16 keperluan fungsian, empat keperluan bukan fungsian dan sepuluh business rule</strong>. Antara yang penting: tempahan antara 30 minit hingga 8 jam, bilik tidak boleh bertindih, pembatalan terus hanya jika lebih dua jam sebelum mula, dan senarai menunggu ikut giliran dengan dua jam untuk menuntut slot. Tarikh temu bual masih perlu diisi dalam Chapter 4.</p>
-    <p><em>Peralihan:</em> Keperluan ini kemudian dimodelkan sebagai use case.</p>
-  </aside>
-</section>
-
 <!-- 07 · Use cases -->
-<section class="slide theme-light" data-time="90" aria-label="Slide 8: Use cases">
-  <p class="kicker rv" style="--i:0">08 · Use Cases</p>
+<section class="slide theme-light" data-time="90" aria-label="Slide 7: Use cases">
+  <p class="kicker rv" style="--i:0">07 · Use Cases</p>
   <h2 class="headline rv" style="--i:1">Two actors; <em>Manage Reservation</em> is the use case everything depends on</h2>
   <div class="body" style="grid-template-columns: 1.15fr 1fr; margin-top:36px">
     <figure class="fig rv" style="--i:2">
@@ -377,8 +353,8 @@
 </section>
 
 <!-- 08 · Design -->
-<section class="slide theme-soft" data-time="90" aria-label="Slide 9: Design">
-  <p class="kicker rv" style="--i:0">09 · Design</p>
+<section class="slide theme-soft" data-time="90" aria-label="Slide 8: Design">
+  <p class="kicker rv" style="--i:0">08 · Design</p>
   <h2 class="headline rv" style="--i:1">Eight classes, nine tables, and the rules <em>live in the database</em></h2>
   <div class="body" style="grid-template-columns: 1fr 1fr 0.95fr; margin-top:36px; gap:28px">
     <figure class="fig rv" style="--i:2">
@@ -413,8 +389,8 @@
 </section>
 
 <!-- 09 · Prototype and feedback -->
-<section class="slide theme-dark" data-time="60" aria-label="Slide 10: Prototype and feedback">
-  <p class="kicker rv" style="--i:0">10 · Prototype &amp; Feedback</p>
+<section class="slide theme-dark" data-time="60" aria-label="Slide 9: Prototype and feedback">
+  <p class="kicker rv" style="--i:0">09 · Prototype &amp; Feedback</p>
   <h2 class="headline rv" style="--i:1">Iteration 1 covered all <em>11 interfaces</em>; stakeholder feedback is still being recorded</h2>
   <div class="body" style="grid-template-columns: 1.5fr 1fr; margin-top:36px">
     <div style="display:grid; grid-template-columns: 1fr 1fr; gap:20px; align-content:start">
@@ -443,8 +419,8 @@
 </section>
 
 <!-- 10 · Construction -->
-<section class="slide theme-light" data-time="90" aria-label="Slide 11: Construction">
-  <p class="kicker rv" style="--i:0">11 · Construction</p>
+<section class="slide theme-light" data-time="90" aria-label="Slide 10: Construction">
+  <p class="kicker rv" style="--i:0">10 · Construction</p>
   <h2 class="headline rv" style="--i:1">Double booking is <em>impossible at the database level</em></h2>
   <div class="body" style="grid-template-columns: 0.62fr 1.6fr; margin-top:30px; gap:40px">
     <figure class="fig rv" style="--i:2">
@@ -474,8 +450,8 @@ and r.end_at   &gt; p_start</pre>
 </section>
 
 <!-- 11 · Live system -->
-<section class="slide theme-dark" data-time="120" aria-label="Slide 12: Live system">
-  <p class="kicker rv" style="--i:0">12 · Live System</p>
+<section class="slide theme-dark" data-time="120" aria-label="Slide 11: Live system">
+  <p class="kicker rv" style="--i:0">11 · Live System</p>
   <h2 class="headline rv" style="--i:1">Live at <em>racsystem.vercel.app</em></h2>
   <div class="body" style="grid-template-columns: 2fr 1fr; margin-top:30px">
     <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:22px 18px; align-content:start">
@@ -507,8 +483,8 @@ and r.end_at   &gt; p_start</pre>
 </section>
 
 <!-- 12 · Results and conclusion -->
-<section class="slide theme-blue" data-time="60" aria-label="Slide 13: Results, conclusion and next steps">
-  <p class="kicker rv" style="--i:0">13 · Results, Conclusion &amp; Next Steps</p>
+<section class="slide theme-blue" data-time="60" aria-label="Slide 12: Results, conclusion and next steps">
+  <p class="kicker rv" style="--i:0">12 · Results, Conclusion &amp; Next Steps</p>
   <h2 class="headline rv" style="--i:1">The system is live; <em>stakeholder validation</em> is the remaining step</h2>
   <div class="body" style="grid-template-columns: 1.35fr 1fr auto; margin-top:34px; gap:36px">
     <table class="data rv" style="--i:2">
