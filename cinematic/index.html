@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261216c">
+<link rel="stylesheet" href="style.css?v=20261216e">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -54,11 +54,11 @@
       <p class="note rv" style="--i:5">Evidence: observation and interviews during industrial training, RAC IT Unit (completed February 2026).</p>
     </div>
     <figure class="fig rv" style="--i:3; height: 690px">
-      <div class="frame" style="height: 640px"><img src="assets/fig-1-1-current-process.webp" alt="Activity diagram of the current manual process: staff choose a booking type, the Admin checks room availability or IT checks equipment stock, then approve or reject" width="987" height="1282"></div>
+      <div class="frame" style="height: 640px"><img src="assets/fig-1-1-current-process.svg" alt="Activity diagram of the current manual process: staff choose a booking type, the Admin checks room availability or IT checks equipment stock, then approve or reject" width="641" height="851"></div>
       <figcaption>Figure 1.1 · Current manual reservation flow</figcaption>
     </figure>
   </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 1</span><span class="count"></span></footer>
+  <footer class="slide-footer"><span></span><span class="count"></span></footer>
   <aside class="speaker-notes">
     <p>Semasa latihan industri di Unit IT ibu pejabat RAC, yang tamat Februari 2026, saya perhatikan tempahan bilik dan peralatan IT dibuat secara manual: melalui WhatsApp, borang kertas atau cakap mulut. Rajah 1.1 tunjuk aliran semasa. Bilik diurus oleh Admin, peralatan oleh Unit IT, dan kedua-duanya semak kekosongan secara manual.</p>
     <p>Ada tiga masalah utama. <strong>Pertama</strong>, tempahan bertindih: bilik atau peralatan yang sama ditempah oleh lebih daripada seorang. <strong>Kedua</strong>, aliran kerja terpecah antara dua jabatan, dan rekod Unit IT atas kertas yang mudah hilang. <strong>Ketiga</strong>, tiada data yang teratur, jadi laporan penggunaan hampir mustahil dijana. Wang dan Bie 2019, Murin 2021 dan Zakarija 2025 menyokong masalah ini.</p>
@@ -522,11 +522,17 @@ and r.end_at   &gt; p_start</pre>
       <dt><kbd>T</kbd></dt><dd>Start or pause the timer · <kbd>Shift</kbd>+<kbd>T</kbd> resets it</dd>
       <dt><kbd>B</kbd></dt><dd>Jump to the appendix, press again to return</dd>
       <dt><kbd>?</kbd></dt><dd>This help</dd>
+      <dt>Click a figure</dt><dd>Enlarge it · click again or <kbd>Esc</kbd> to close</dd>
       <dt><kbd>Esc</kbd></dt><dd>Close notes and overlays</dd>
     </dl>
   </div>
 </div>
 
-<script src="deck.js?v=20261216d"></script>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure" aria-hidden="true">
+  <button type="button" class="lightbox-close" aria-label="Close enlarged figure">×</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<script src="deck.js?v=20261216e"></script>
 </body>
 </html>

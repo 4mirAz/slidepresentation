@@ -206,6 +206,12 @@
   /* ---------- Input ---------- */
   document.addEventListener("keydown", function (e) {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
+    // Bila rajah dibesarkan, hanya Esc yang aktif supaya slaid tidak bertukar
+    if (lightbox.classList.contains("is-open")) {
+      if (e.key === "Escape") { closeLightbox(); e.preventDefault(); }
+      else if (e.key !== "Tab") e.preventDefault();
+      return;
+    }
     var tag = (e.target && e.target.tagName) || "";
     if (tag === "INPUT" || tag === "TEXTAREA") return;
     var key = e.key;
@@ -244,6 +250,8 @@
   // Click on the slide: right two thirds go forward, left third goes back
   stage.addEventListener("click", function (e) {
     if (e.target.closest("a, button")) return;
+    var figImg = e.target.closest(".fig .frame img");
+    if (figImg) { openLightbox(figImg); return; }
     var x = e.clientX / window.innerWidth;
     go(x < 0.33 ? -1 : 1);
   });
@@ -270,6 +278,38 @@
   }
   document.addEventListener("mousemove", wake);
   document.addEventListener("touchstart", wake, { passive: true });
+
+  /* ---------- Figure lightbox: klik rajah untuk besarkan ---------- */
+  var lightbox = document.getElementById("lightbox");
+  var lightboxImg = lightbox.querySelector("img");
+  var lightboxCap = lightbox.querySelector("figcaption");
+  var lightboxReturnFocus = null;
+  function openLightbox(img) {
+    var fig = img.closest("figure");
+    var cap = fig ? fig.querySelector("figcaption") : null;
+    lightboxImg.src = img.getAttribute("data-full") || img.currentSrc || img.src;
+    lightboxImg.alt = img.alt;
+    lightboxCap.textContent = cap ? cap.textContent : "";
+    lightboxReturnFocus = document.activeElement;
+    lightbox.classList.add("is-open");
+    lightbox.setAttribute("aria-hidden", "false");
+    lightbox.querySelector(".lightbox-close").focus();
+  }
+  function closeLightbox() {
+    lightbox.classList.remove("is-open");
+    lightbox.setAttribute("aria-hidden", "true");
+    if (lightboxReturnFocus && lightboxReturnFocus.focus) lightboxReturnFocus.focus();
+  }
+  lightbox.addEventListener("click", closeLightbox);
+  // Rajah boleh dibuka dengan papan kekunci juga
+  Array.prototype.forEach.call(stage.querySelectorAll(".fig .frame img"), function (img) {
+    img.setAttribute("tabindex", "0");
+    img.setAttribute("role", "button");
+    img.setAttribute("aria-label", "Enlarge: " + img.alt);
+    img.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); openLightbox(img); }
+    });
+  });
 
   /* ---------- Start ---------- */
   current = fromHash();

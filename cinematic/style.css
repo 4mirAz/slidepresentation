@@ -358,3 +358,39 @@ aside.speaker-notes { display: none; }
   border: 0; border-radius: 16px; object-fit: cover;
 }
 @media print { .slide-title .title-h1 .grad { color: var(--rac-orange); background: none; } }
+
+/* ---------- Subtle gradient touch on every slide ---------- */
+.slide::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; pointer-events: none;
+  background: linear-gradient(90deg, var(--rac-orange), #ffc46b 40%, rgba(255,196,107,0) 85%);
+}
+.kicker::before { background: linear-gradient(90deg, var(--rac-orange), #ffc46b); }
+.theme-light .kicker::before, .theme-soft .kicker::before { background: linear-gradient(90deg, var(--rac-orange-ink), var(--rac-orange)); }
+.card .num { background: linear-gradient(90deg, var(--accent), var(--rac-orange)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+@media print { .card .num { color: var(--accent); background: none; } }
+
+/* ---------- Figures: click to enlarge ---------- */
+.fig .frame { position: relative; }
+.fig .frame img { cursor: zoom-in; transition: transform 200ms var(--ease); }
+.fig .frame:hover img { transform: scale(1.015); }
+.fig .frame img:focus-visible { outline: 3px solid var(--rac-orange); outline-offset: 4px; border-radius: 4px; }
+.fig figcaption { display: flex; justify-content: space-between; gap: 16px; }
+.fig figcaption::after { content: "⤢ Enlarge"; white-space: nowrap; color: var(--accent); }
+.lightbox {
+  position: fixed; inset: 0; z-index: 60; display: grid; place-items: center;
+  background: rgba(5,8,26,.86); cursor: zoom-out;
+  opacity: 0; visibility: hidden; transition: opacity 200ms var(--ease), visibility 0s linear 200ms;
+}
+.lightbox.is-open { opacity: 1; visibility: visible; transition: opacity 200ms var(--ease); }
+.lightbox figure { margin: 0; display: grid; gap: 12px; justify-items: center; transform: scale(.97); transition: transform 220ms var(--ease); }
+.lightbox.is-open figure { transform: none; }
+.lightbox img { background: #fff; border-radius: 12px; padding: 18px; width: auto; height: auto; max-width: 94vw; max-height: 86vh; min-height: min(70vh, 900px); object-fit: contain; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+.lightbox figcaption { font: 400 16px/1.3 var(--font-mono); color: #d9ddf2; }
+.lightbox-close {
+  position: absolute; top: 18px; right: 22px; width: 48px; height: 48px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.08); color: #fff;
+  font: 400 30px/1 var(--font-body); cursor: pointer;
+}
+.lightbox-close:hover { background: rgba(255,255,255,.18); }
+@media (prefers-reduced-motion: reduce) { .lightbox, .lightbox figure, .fig .frame img { transition: none; } }
+@media print { .lightbox, .fig figcaption::after { display: none !important; } }
