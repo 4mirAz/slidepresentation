@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261216f">
+<link rel="stylesheet" href="style.css?v=20261216h">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -55,26 +55,57 @@
 </section>
 
 <!-- 02 · Background and problem -->
-<section class="slide theme-light" data-time="90" aria-label="Slide 2: Background and problem statement">
-  <p class="kicker rv" style="--i:0">02 · Background of Study &amp; Problem Statement</p>
-  <h2 class="headline rv" style="--i:1">Rooms and IT equipment are booked by <em>WhatsApp, paper and word of mouth</em></h2>
-  <div class="body split-wide" style="grid-template-columns: 1.5fr 1fr; margin-top:36px">
-    <div class="stack">
-      <div class="card rv" style="--i:2"><span class="num">01 · OVERLAPPING RESERVATIONS</span><p>The same room or device is booked by several people at once.</p><span class="cite">Wang &amp; Bie (2019) · Murin et al. (2021)</span></div>
-      <div class="card rv" style="--i:3"><span class="num">02 · SPLIT WORKFLOW</span><p>Rooms go through the Admin Department, equipment through the IT Unit, on paper forms that get misplaced.</p></div>
-      <div class="card rv" style="--i:4"><span class="num">03 · NO USAGE DATA</span><p>Usage reports and capacity tracking are almost impossible.</p><span class="cite">Zakarija et al. (2025)</span></div>
-      <p class="note rv" style="--i:5">Evidence: observation and interviews during industrial training, RAC IT Unit (completed February 2026).</p>
+<section class="slide theme-light slide-problem" data-time="90" aria-label="Slide 2: Background and problem statement">
+  <header class="pb-head rv" style="--i:0">
+    <div>
+      <p class="pb-kicker">02 · Background of Study</p>
+      <h2 class="pb-title">Stakeholder Context, Booking Problems &amp; Root Causes</h2>
     </div>
-    <figure class="fig rv" style="--i:3; height: 690px">
-      <div class="frame" style="height: 640px"><img src="assets/fig-1-1-current-process.svg" alt="Activity diagram of the current manual process: staff choose a booking type, the Admin checks room availability or IT checks equipment stock, then approve or reject" width="641" height="851"></div>
-      <figcaption>Figure 1.1 · Current manual reservation flow</figcaption>
-    </figure>
+    <span class="pb-tag">Background &amp; Problem Context</span>
+  </header>
+
+  <div class="pb-context rv" style="--i:1">
+    <h3 class="pb-process">Current Business Process:<span>Manual Resource Booking</span></h3>
+    <p><strong>Railway Assets Corporation (RAC)</strong> is a statutory body that manages, maintains and stores national railway assets. At its headquarters, staff share <strong>meeting rooms and IT equipment</strong> daily. Today, every booking goes through <strong>WhatsApp, paper forms or verbal requests</strong>, handled separately by the <strong>Admin Department</strong> (rooms) and the <strong>IT Unit</strong> (equipment), with <strong>no central system</strong> to check availability.</p>
+  </div>
+
+  <div class="pb-grid">
+    <p class="pb-sec rv" style="--i:2">1. Why the booking process breaks (problem statement)</p>
+    <p class="pb-sec rv" style="--i:2">2. Root causes &amp; possible solution</p>
+
+    <article class="pb-card rv" style="--i:3">
+      <div class="pb-stat"><span class="pb-label">Overlap</span><strong>Double</strong></div>
+      <div class="pb-body"><p><b>Overlapping Reservations:</b> With no central place to check availability, the same meeting room or IT equipment is often booked by several people at once.</p><span class="pb-cite">Interview with Pn Wan Norfaktiah (IT Executive) · Observation</span></div>
+    </article>
+    <article class="pb-card pb-cause rv" style="--i:4">
+      <span class="pb-num">01</span>
+      <div class="pb-body"><h4>Information Asymmetry &amp; No Central Database</h4><p>Manual reservation methods leave users <b>unable to see whether a resource is free or occupied</b>, which lowers booking efficiency (Wang &amp; Bie, 2019). Without a central database, there is <b>no automatic timeslot allocation</b> to block overlaps (Murin et al., 2021).</p></div>
+    </article>
+
+    <article class="pb-card rv" style="--i:5">
+      <div class="pb-stat"><span class="pb-label">Workflow</span><strong>2 Depts</strong></div>
+      <div class="pb-body"><p><b>Split Booking Process:</b> Staff must go to the IT Unit for equipment and the Admin Department for rooms, so the two schedules are coordinated manually and often don't match.</p><span class="pb-cite">Observation during Industrial Training (2026)</span></div>
+    </article>
+    <article class="pb-card pb-cause rv" style="--i:6">
+      <span class="pb-num">02</span>
+      <div class="pb-body"><h4>Fragmented Departments &amp; No Reporting Tool</h4><p><b>Unclear booking procedures</b> and <b>communication barriers between departments</b> make resource sharing hard to coordinate (Otčenášková et al., 2014). Without digital records, utilization reports must be <b>compiled by hand</b>, if at all (Zakarija et al., 2025).</p></div>
+    </article>
+
+    <article class="pb-card rv" style="--i:7">
+      <div class="pb-stat"><span class="pb-label">Records</span><strong>Paper</strong></div>
+      <div class="pb-body"><p><b>Lost Records, No Usage Data:</b> IT bookings are recorded on Borang Pinjaman Barangan IT, which gets misplaced. Management can't tell which resources are over- or under-used.</p><span class="pb-cite">Borang Pinjaman Barangan IT · Interview</span></div>
+    </article>
+    <article class="pb-card pb-solution rv" style="--i:8">
+      <span class="pb-num" aria-hidden="true">→</span>
+      <div class="pb-body"><h4>Possible Solution: Centralized Web Reservation System</h4><p>One web platform for <b>meeting rooms and IT equipment</b>, with <b>real-time availability checking</b>, an <b>automated approval workflow</b> and <b>usage reports</b> for management. To make this happen, <b>RO1 to RO3</b> and a clear scope are defined next.</p></div>
+    </article>
   </div>
   <footer class="slide-footer"><span></span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Semasa latihan industri di Unit IT ibu pejabat RAC, yang tamat Februari 2026, saya perhatikan tempahan bilik dan peralatan IT dibuat secara manual: melalui WhatsApp, borang kertas atau cakap mulut. Rajah 1.1 tunjuk aliran semasa. Bilik diurus oleh Admin, peralatan oleh Unit IT, dan kedua-duanya semak kekosongan secara manual.</p>
-    <p>Ada tiga masalah utama. <strong>Pertama</strong>, tempahan bertindih: bilik atau peralatan yang sama ditempah oleh lebih daripada seorang. <strong>Kedua</strong>, aliran kerja terpecah antara dua jabatan, dan rekod Unit IT atas kertas yang mudah hilang. <strong>Ketiga</strong>, tiada data yang teratur, jadi laporan penggunaan hampir mustahil dijana. Wang dan Bie 2019, Murin 2021 dan Zakarija 2025 menyokong masalah ini.</p>
-    <p><em>Peralihan:</em> Jadi, apakah matlamat projek ini?</p>
+    <p>RAC ialah badan berkanun yang mengurus, menyelenggara dan menyimpan aset kereta api negara. Di ibu pejabat, staf berkongsi bilik mesyuarat dan peralatan IT setiap hari. Sekarang semua tempahan dibuat melalui WhatsApp, borang kertas atau secara lisan, dan diurus berasingan oleh Jabatan Pentadbiran untuk bilik dan Unit IT untuk peralatan.</p>
+    <p>Ada tiga masalah. <strong>Pertama</strong>, tempahan bertindih kerana tiada tempat untuk semak kekosongan. <strong>Kedua</strong>, proses terpecah antara dua jabatan dan jadualnya diselaraskan secara manual. <strong>Ketiga</strong>, rekod atas Borang Pinjaman Barangan IT mudah hilang, jadi pengurusan tiada data penggunaan.</p>
+    <p>Puncanya dua: maklumat tidak telus dan tiada pangkalan data pusat (Wang dan Bie 2019, Murin 2021), serta jabatan yang terpecah tanpa alat laporan (Otčenášková 2014, Zakarija 2025). Penyelesaian yang mungkin ialah satu sistem tempahan web berpusat.</p>
+    <p><em>Peralihan:</em> Untuk merealisasikannya, saya tetapkan tiga objektif dan skop.</p>
   </aside>
 </section>
 
