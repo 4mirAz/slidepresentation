@@ -384,8 +384,9 @@ aside.speaker-notes { display: none; }
 .cover-prog { margin: 6px 0 0; font-size: 19px; line-height: 1.4; color: #d9ddf2; max-width: 440px; }
 .cover-card-foot {
   width: 100%; margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18);
-  display: flex; justify-content: center; align-items: center; gap: 14px; font: 500 17px/1 var(--font-mono); color: #eef0f8;
+  display: grid; justify-items: center; gap: 8px; font: 500 18px/1.2 var(--font-body); color: #d9ddf2;
 }
+.cover-card-foot strong { font: 700 24px/1.2 var(--font-display); color: #fff; }
 .cover-card-foot .label { margin: 0; }
 .slide-cover .slide-footer { border-top-color: transparent; }
 @media print { .cover-h1 .grad { color: var(--rac-blue); background: none; } }

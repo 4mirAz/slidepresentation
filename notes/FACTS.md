@@ -21,6 +21,8 @@ Order of trust when sources disagree: C4, then PRD, then C3, C2, C1. Each disagr
 |---|---|
 | Title: Development of a Shared Resource Reservation System for Railway Assets Corporation (RAC) | C4 cover |
 | Student: Muhammad Amir Azib bin Masri, 2025101653 | C1–C4 cover |
+| Programme code: CDCS2666A | Owner, 16 Dec 2026 |
+| Stakeholder: Miss Wan Norfaktiah, IT Executive, RAC (name shown on slide 1 at owner request) | Owner, 16 Dec 2026 |
 | Programme: Bachelor of Information Systems (Hons.) Information Systems Engineering | C1–C4 cover |
 | Faculty: Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA | C1–C4 cover |
 | Supervisor: Dr. Nor Shahida binti Mohamad Yusop | C1–C4 cover |
