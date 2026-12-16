@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261216j">
+<link rel="stylesheet" href="style.css?v=20261216k">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -173,32 +173,52 @@
 </section>
 
 <!-- 04 · Literature review -->
-<section class="slide theme-light" data-time="60" aria-label="Slide 4: Literature review">
-  <p class="kicker rv" style="--i:0">04 · Literature Review</p>
-  <h2 class="headline rv" style="--i:1">Existing systems serve one resource type or the public, <em>not an internal office</em></h2>
-  <div class="body" style="grid-template-columns: 1.7fr 1fr; margin-top:34px">
-    <table class="data compact rv" style="--i:2">
-      <thead><tr><th>Feature</th><th>Scheduling &amp; Room Mapping</th><th>WORQ</th><th>FlySpaces</th><th>RAC system</th></tr></thead>
+<section class="slide theme-light slide-lit" data-time="60" aria-label="Slide 4: Literature review">
+  <header class="pb-head rv" style="--i:0">
+    <div>
+      <p class="pb-kicker">04 · Literature Review Table</p>
+      <h2 class="pb-title">Resource Sharing, Reservation &amp; <span class="pb-accent">Centralized Database Studies</span></h2>
+    </div>
+    <span class="pb-tag">Chapter 2 · Literature Review</span>
+  </header>
+  <div class="lr-wrap rv" style="--i:1">
+    <table class="lr-table">
+      <colgroup><col style="width:23%"><col style="width:17%"><col style="width:44%"><col style="width:16%"></colgroup>
+      <thead><tr><th>Name of paper</th><th>Paper area</th><th>Summary &amp; relevance to SRRS</th><th class="lr-ref-h">References</th></tr></thead>
       <tbody>
-        <tr><td>Users</td><td>Admin, lecturers, students</td><td>Admin, clients, members</td><td>Admin, providers, customers</td><td>RAC Staff, Admin</td></tr>
-        <tr><td>Availability checking</td><td class="c yes">Yes</td><td class="c yes">Yes</td><td class="c yes">Yes</td><td class="c yes">Yes</td></tr>
-        <tr><td>Calendar visualisation</td><td class="c no">No</td><td class="c yes">Yes</td><td class="c yes">Yes</td><td class="c yes">Yes</td></tr>
-        <tr><td>Report generation</td><td class="c no">No</td><td class="c yes">Yes</td><td class="c no">No</td><td class="c yes">Yes</td></tr>
-        <tr><td>Notifications</td><td class="c no">No</td><td class="c">Push</td><td class="c">Push</td><td class="c">In-system*</td></tr>
-        <tr><td>Payment integration</td><td class="c no">No</td><td class="c yes">Yes</td><td class="c yes">Yes</td><td class="c no">Out of scope</td></tr>
+        <tr class="rv" style="--i:2">
+          <td class="lr-name"><span class="lr-no">01</span>Sharing of Resources: Theoretical Background and a Case Study</td>
+          <td class="lr-area"><span class="lr-tag t-share">Resource Sharing</span><span>Organizational Sharing of Facilities, Equipment &amp; Technology</span></td>
+          <td class="lr-sum"><ul><li>Sharing internal resources <b>reduces operational cost</b>, avoids unnecessary purchases and optimizes asset usage.</li><li>Common challenges are <b>unclear booking procedures</b>, <b>communication barriers between departments</b> and poor schedule coordination.</li><li><b>Relevance:</b> Explains RAC's split booking between the IT Unit and Admin Department.</li></ul></td>
+          <td class="lr-ref"><strong>Otčenášková, T. et al.<br>(2014)</strong><span>Procedia – Social and Behavioral Sciences</span></td>
+        </tr>
+        <tr class="rv" style="--i:3">
+          <td class="lr-name"><span class="lr-no">02</span>Analysis and Design of Training Room Reservation Management System Based on SSH Framework</td>
+          <td class="lr-area"><span class="lr-tag t-manual">Manual vs Digital</span><span>Reservation Management System</span></td>
+          <td class="lr-sum"><ul><li>Manual reservation methods lead to <b>low reservation efficiency</b> and <b>information asymmetry</b>: users can't tell if a resource is free or occupied.</li><li>Manual tasks make it hard to uniformly manage and track resource data.</li><li><b>Relevance:</b> Core justification for RAC's problem statement.</li></ul></td>
+          <td class="lr-ref"><strong>Wang, T. &amp; Bie, C.<br>(2019)</strong><span>Journal of Physics: Conference Series</span></td>
+        </tr>
+        <tr class="rv" style="--i:4">
+          <td class="lr-name"><span class="lr-no">03</span>Design and Implementation of a Web-Based Reservation System for Paragon Hotel</td>
+          <td class="lr-area"><span class="lr-tag t-web">Web System</span><span>Web-Based Reservation with Centralized DBMS</span></td>
+          <td class="lr-sum"><ul><li>An online reservation system serves as a <b>search database for users</b> and a <b>management tool for admins</b>.</li><li>Saves time, improves service quality and reduces paper usage; a <b>single centralized database</b> minimizes data duplication.</li><li><b>Relevance:</b> Supports role-based access (staff vs admin) and the centralized database in SRRS.</li></ul></td>
+          <td class="lr-ref"><strong>Adams, Y.<br>(2023)</strong><span>Newport Int. Journal of Engineering &amp; Physical Sciences</span></td>
+        </tr>
+        <tr class="rv" style="--i:5">
+          <td class="lr-name"><span class="lr-no">04</span>Advanced Reservation System</td>
+          <td class="lr-area"><span class="lr-tag t-db">Database Design</span><span>Centralized Database &amp; Schedule Synchronization</span></td>
+          <td class="lr-sum"><ul><li>A <b>central database design</b> is key to good reservation software: every update is reflected across the organization.</li><li><b>Automated timeslot allocation</b> prevents overlapping reservations.</li><li><b>Relevance:</b> Directly guides SRRS's single source of truth for room and equipment schedules.</li></ul></td>
+          <td class="lr-ref"><strong>Murin, M. et al.<br>(2021)</strong><span>IEEE Conference (ICETA)</span></td>
+        </tr>
       </tbody>
     </table>
-    <div class="stack">
-      <div class="card rv" style="--i:3"><span class="num">THE GAP</span><p>Rooms <strong>and</strong> IT equipment in one internal platform, with real-time checks and reports.</p><span class="cite">Chapter 2 §2.7.1</span></div>
-      <div class="card stat rv" style="--i:4"><span class="value"><span data-count="80">80</span>%</span><span class="label">end-to-end online government services, the 2025 target</span><span class="src">MyDIGITAL (Economic Planning Unit, 2021)</span></div>
-    </div>
   </div>
-  <p class="note rv" style="--i:5; margin-top:14px; font-size:17px">Rows condensed from Table 2.2 (Muttaqien et al., 2024; WORQ, 2024; FlySpaces, 2024). *Table 2.2 lists push notifications; the built system uses in-system notifications only.</p>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 2</span><span class="count"></span></footer>
+  <footer class="slide-footer"><span></span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Dalam Chapter 2, saya mengkaji tiga sistem sedia ada: Scheduling and Room Mapping Application oleh Muttaqien et al. 2024, WORQ dan FlySpaces. Jadual ini meringkaskan perbandingan ciri. Aplikasi Muttaqien fokus pada bilik praktikal universiti dan tiada kalendar atau laporan. WORQ untuk ruang coworking, manakala FlySpaces ialah pasaran awam.</p>
-    <p>Jadi jurangnya jelas: <strong>tiada satu pun yang menguruskan bilik dan peralatan IT dalam satu platform dalaman</strong>, dengan semakan masa nyata dan laporan. Ini selari dengan sasaran MyDIGITAL, iaitu 80 peratus perkhidmatan kerajaan dalam talian menjelang 2025.</p>
-    <p><em>Peralihan:</em> Bagaimana saya membangunkannya? Melalui RAD.</p>
+    <p>Ini empat kajian utama daripada Chapter 2. <strong>Otčenášková 2014</strong> menunjukkan perkongsian sumber dalaman menjimatkan kos, tetapi cabarannya ialah prosedur tempahan yang tidak jelas dan halangan komunikasi antara jabatan. Ini menerangkan tempahan RAC yang terpecah antara Unit IT dan Jabatan Pentadbiran.</p>
+    <p><strong>Wang dan Bie 2019</strong> menunjukkan tempahan manual menyebabkan kecekapan rendah dan maklumat tidak telus. Ini justifikasi utama pernyataan masalah saya.</p>
+    <p><strong>Adams 2023</strong> menyokong akses ikut peranan, staf dan admin, dengan satu pangkalan data berpusat. <strong>Murin 2021</strong> pula menunjukkan pangkalan data pusat dan peruntukan slot masa automatik menghalang tempahan bertindih, dan ini panduan terus untuk sistem saya.</p>
+    <p><em>Peralihan:</em> Seterusnya, metodologi yang saya guna.</p>
   </aside>
 </section>
 
