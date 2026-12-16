@@ -605,19 +605,3 @@ aside.speaker-notes { display: none; }
 .ph-step strong { font: 700 20px/1.2 var(--font-display); }
 .ph-do { font-size: 16px; line-height: 1.3; color: #c3c8de; }
 .ph-ro { font: 600 14.5px/1.3 var(--font-body); color: #9fe3bf; }
-
-/* ---------- Slide 6: Table 3.1 project methodology ---------- */
-.mt-table td { padding: 12px 16px; }
-.mt-phase { font: 700 20px/1.25 var(--font-display); color: var(--ink); }
-.mt-list ol, .mt-list ul { margin: 0; padding-left: 22px; display: grid; gap: 1px; }
-.mt-list li { font-size: 16.5px; line-height: 1.32; color: var(--ink-soft); }
-.mt-list ol li::marker { color: var(--rac-orange-ink); font-weight: 700; }
-.mt-tools ul li::marker { color: var(--rac-blue); }
-.mt-list b { color: var(--ink); }
-.mt-objcell { vertical-align: top; }
-.lr-ref .mt-obj { display: inline-block; margin-top: 0; padding: 5px 11px; border-radius: 999px; font: 600 13.5px/1 var(--font-mono); }
-.mt-obj.found { background: #e5e7ef; color: var(--ink-soft); }
-.mt-obj.o1 { background: #e7f6ee; color: #067647; }
-.mt-obj.o2 { background: #fff1e0; color: #9a4f00; }
-.mt-obj.o3 { background: #e9edf8; color: var(--rac-blue); }
-.lr-ref .mt-otext { display: block; margin-top: 10px; font: 600 16px/1.35 var(--font-body); color: var(--ink); }
