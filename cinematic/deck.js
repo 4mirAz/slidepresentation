@@ -127,6 +127,7 @@
     return (sec < 0 ? "-" : "") + pad(Math.floor(s / 60)) + ":" + pad(s % 60);
   }
   function renderTimer() {
+    if (!timerBtn) return; // pemasa dibuang dari paparan (permintaan pemilik)
     timerBtn.textContent = fmt(remaining) + (running ? "" : " ❚❚");
     timerBtn.classList.toggle("is-amber", remaining <= 120 && remaining > 30);
     timerBtn.classList.toggle("is-red", remaining <= 30);
@@ -154,6 +155,7 @@
   function renderPace() {
     if (!notesPanel.classList.contains("is-open")) return;
     var slide = all[current];
+    if (!notesPace) return;
     if (slide.classList.contains("appendix")) { notesPace.textContent = "Backup slide · not in the time plan"; notesPace.classList.remove("is-behind"); return; }
     var elapsed = slotSeconds - remaining;
     var target = plan[current];
@@ -224,8 +226,6 @@
       case "End": show(main.length - 1); break;
       case "s": case "S": toggleNotes(); break;
       case "f": case "F": toggleFullscreen(); break;
-      case "t": if (!e.shiftKey) toggleTimer(); break;
-      case "T": if (e.shiftKey) resetTimer(); else toggleTimer(); break;
       case "b": case "B": toggleAppendix(); break;
       case "?": toggleHelp(); break;
       case "Escape": toggleHelp(false); toggleNotes(false); break;
