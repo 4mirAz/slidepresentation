@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261216h">
+<link rel="stylesheet" href="style.css?v=20261216i">
 </head>
 <body>
 <a class="skip-link" href="#stage">Skip to slides</a>
@@ -110,29 +110,65 @@
 </section>
 
 <!-- 03 · Aim, objectives and scope -->
-<section class="slide theme-soft" data-time="60" aria-label="Slide 3: Aim, objectives and scope">
-  <p class="kicker rv" style="--i:0">03 · Aim, Objectives &amp; Scope</p>
-  <h2 class="headline rv" style="--i:1">One web platform, three objectives, <em>one RAD phase each</em></h2>
-  <p class="lead rv" style="--i:2">Aim: one centralised web system for room and IT equipment reservation at RAC.</p>
-  <div class="body" style="grid-template-columns: 1.25fr 1fr; margin-top:36px">
-    <table class="data rv" style="--i:3">
-      <thead><tr><th>Objective</th><th>Phase</th></tr></thead>
-      <tbody>
-        <tr><td><strong>O1</strong> · Identify the requirements</td><td>Phase 2 · Requirement Gathering &amp; Analysis</td></tr>
-        <tr><td><strong>O2</strong> · Design the system</td><td>Phase 3 · User Design</td></tr>
-        <tr><td><strong>O3</strong> · Develop the system</td><td>Phase 4 · Construction</td></tr>
-      </tbody>
-    </table>
-    <div class="stack">
-      <div class="card rv" style="--i:4"><h3>In scope</h3><p>RAC HQ staff, Kuala Lumpur · 10 rooms + shared IT equipment · Staff and Admin · desktop and mobile web · BM / EN</p></div>
-      <div class="card rv" style="--i:5"><h3>Out of scope</h3><p>Payment · native app · email, SMS or WhatsApp alerts · public bookings · maintenance</p></div>
+<section class="slide theme-light slide-scope" data-time="60" aria-label="Slide 3: Aim, objectives and scope">
+  <header class="pb-head rv" style="--i:0">
+    <div>
+      <p class="pb-kicker">03 · Aim, Objectives &amp; Scope</p>
+      <h2 class="pb-title">Three Research Objectives, <span class="pb-accent">One Clear Scope</span></h2>
+    </div>
+    <span class="pb-tag">Objectives &amp; Scope</span>
+  </header>
+
+  <div class="sc-grid">
+    <aside class="ob-box rv" style="--i:1" aria-label="Project objectives">
+      <p class="ob-label">Project Objectives</p>
+      <ol class="ob-list">
+        <li><span class="ob-badge">RO1</span><p>To <b>identify the requirements</b> for a Shared Resource Reservation System for Railway Assets Corporation.</p></li>
+        <li><span class="ob-badge">RO2</span><p>To <b>design</b> a Shared Resource Reservation System for Railway Assets Corporation.</p></li>
+        <li><span class="ob-badge">RO3</span><p>To <b>develop</b> a Shared Resource Reservation System for Railway Assets Corporation.</p></li>
+      </ol>
+      <div class="ob-aim">
+        <p class="ob-label">Core Aim</p>
+        <p>Digitalize RAC's manual booking of meeting rooms and IT equipment into <b>one centralized web platform</b>, so staff can <b>see availability instantly</b>, <b>double bookings are prevented</b>, and management can <b>track resource usage</b>.</p>
+      </div>
+    </aside>
+
+    <div class="sc-side">
+      <p class="pb-sec rv" style="--i:2">Project Scope</p>
+      <div class="sc-cards">
+      <article class="sc-card rv" style="--i:3">
+        <div class="sc-top"><span class="sc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.5.2 4.3 1.8 4.8 4.8"/></svg></span><span class="sc-label">01 · Target Users Scope</span></div>
+        <h4>RAC Headquarters Staff Only</h4>
+        <p>Built exclusively for internal staff at RAC Headquarters, with three user roles that each have their own permissions.</p>
+        <div class="sc-foot"><b>Roles:</b> Staff (Requester) · Meeting Room Admin · IT Personnel</div>
+      </article>
+      <article class="sc-card rv" style="--i:4">
+        <div class="sc-top"><span class="sc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span class="sc-label">02 · Resource Scope</span></div>
+        <h4>Meeting Rooms &amp; IT Equipment</h4>
+        <p>Covers only two resource types: booking internal meeting rooms and borrowing shared IT equipment.</p>
+        <div class="sc-foot"><b>Excludes:</b> facility maintenance, vehicles, external logistics assets</div>
+      </article>
+      <article class="sc-card rv" style="--i:5">
+        <div class="sc-top"><span class="sc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></span><span class="sc-label">03 · System Boundary Scope</span></div>
+        <h4>Internal Web Platform Only</h4>
+        <p>A fully web-based internal tool with real-time availability, an approval workflow, in-system notifications and usage reports.</p>
+        <div class="sc-foot">No mobile app · No payment gateway or billing</div>
+      </article>
+      <article class="sc-card rv" style="--i:6">
+        <div class="sc-top"><span class="sc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></span><span class="sc-label">04 · Technology Scope</span></div>
+        <h4>Modern Web Stack</h4>
+        <p>Frontend built with Next.js and TypeScript, database and authentication on Supabase (PostgreSQL), and deployment on Vercel.</p>
+        <div class="sc-foot">Developed using RAD methodology</div>
+      </article>
+      </div>
     </div>
   </div>
-  <footer class="slide-footer"><span>Shared Resource Reservation System · RAC · CSP650 · source: Chapter 1 §1.3–1.5, Chapter 4 Table 4.1</span><span class="count"></span></footer>
+  <footer class="slide-footer"><span></span><span class="count"></span></footer>
   <aside class="speaker-notes">
-    <p>Matlamat projek ini ialah membangunkan sistem tempahan berpusat berasaskan web untuk RAC. Ada tiga objektif: <strong>mengenal pasti keperluan, mereka bentuk sistem, dan membangunkan sistem</strong>. Setiap objektif dipetakan kepada satu fasa RAD: objektif satu di Fasa 2, objektif dua di Fasa 3, dan objektif tiga di Fasa 4.</p>
-    <p>Skopnya staf ibu pejabat RAC di Kuala Lumpur, sepuluh bilik mesyuarat dan peralatan IT kongsi, dengan dua peranan. Chapter 1 asalnya ada tiga peranan, tetapi selepas analisis keperluan ia menjadi Staff dan Admin. Bayaran, aplikasi mudah alih native, dan notifikasi emel atau SMS berada di luar skop.</p>
-    <p><em>Peralihan:</em> Seterusnya, apa kata literatur?</p>
+    <p>Matlamat utama projek ini ialah mendigitalkan tempahan bilik mesyuarat dan peralatan IT di RAC ke dalam satu platform web berpusat, supaya staf nampak kekosongan serta-merta, tempahan bertindih dapat dielakkan, dan pengurusan boleh menjejak penggunaan sumber.</p>
+    <p>Ada tiga objektif: <strong>RO1</strong> mengenal pasti keperluan, <strong>RO2</strong> mereka bentuk sistem, dan <strong>RO3</strong> membangunkan sistem.</p>
+    <p>Skopnya empat. Pengguna: staf ibu pejabat RAC sahaja. Sumber: bilik mesyuarat dan peralatan IT sahaja. Sempadan sistem: platform web dalaman, tiada aplikasi mudah alih dan tiada bayaran. Teknologi: Next.js dan TypeScript, Supabase PostgreSQL, dan Vercel, dibangunkan dengan metodologi RAD.</p>
+    <p><em>Peralihan:</em> Seterusnya, kajian literatur tentang sistem yang sedia ada.</p>
   </aside>
 </section>
 
